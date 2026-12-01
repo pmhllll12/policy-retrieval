@@ -1,0 +1,14 @@
+# 캐시·실험 산출물
+cache/
+__pycache__/
+.claude/
+*.log
+t_*.json
+exp_*.json
+cmp_*.json
+d_*.json
+chunks_*.json
+debug_top*.json
+disagree_pick.json
+pages_raw.txt
+submission_v*.json
