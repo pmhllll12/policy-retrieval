@@ -184,8 +184,23 @@ def parse_args():
     ap.add_argument("--generic-main-w", type=float, default=0.8, help="--generic-rider 시 주계약 가중치")
     ap.add_argument("--max-overlap", type=float, default=0.5,
                     help="같은 조의 윈도우끼리 겹치는 비율이 이 값을 넘으면 상위 5개에서 제외 (1이면 끔)")
+    ap.add_argument("--head-beta", type=float, default=0.0,
+                    help="윈도우 첫 문장만 따로 리랭킹한 점수의 비중 (정답 문장이 윈도우 앞쪽에서 시작하는 윈도우 우대, 0이면 끔)")
+    ap.add_argument("--head-top", type=int, default=15, help="첫 문장 점수를 계산할 상위 윈도우 수")
+    ap.add_argument("--top-k", type=int, default=TOP_K, help="출력할 passage 수 (LLM 리랭킹용 후보를 뽑을 땐 10 등)")
     ap.add_argument("--out", default=OUT)
     return ap.parse_known_args()[0]  # --chunks= 등 다른 인자는 무시
+
+
+HEAD_BOUND = re.compile(r"(?<=다\.)|(?<=[.。])\s|\n|\s(?=[②-⑳])|\s(?=\d+\.\s?[가-힣])")
+
+
+def head_text(text, min_len=40, max_len=250):
+    """윈도우의 첫 문장(또는 첫 항). 너무 짧으면 다음 경계까지 이어 붙임."""
+    for m in HEAD_BOUND.finditer(text):
+        if m.end() >= min_len:
+            return text[:min(m.end(), max_len)].strip()
+    return text[:max_len].strip()
 
 
 def md5(*parts):
@@ -295,7 +310,19 @@ def main():
             fs = rrf([rr_order, bo_c, do_c], weights=[args.rerank_w, 1.0, 1.0])
             final = np.array([fs.get(i, 0.0) for i in cand])
         ranked = [cand[j] for j in np.argsort(-final)]
-        order = select_diverse(ranked, chunks, args.max_overlap) if args.max_overlap < 1 else ranked[:TOP_K]
+        if args.head_beta > 0:
+            # 상위 윈도우마다 첫 문장만 리랭킹 -> 정답 문장이 윈도우 앞부분(500자 안)에 통째로 들어간 윈도우를 위로
+            top = ranked[:args.head_top]
+            heads = [f"[{chunks[i]['section']}] {chunks[i]['title']}\n{head_text(chunks[i]['text'])}" for i in top]
+            hs = reranker.scores(text, heads)
+            if extra_rerankers:
+                hs = np.mean([hs] + [r.scores(text, heads) for r in extra_rerankers], axis=0)
+            pos = {i: j for j, i in enumerate(cand)}
+            for i, h in zip(top, hs):
+                final[pos[i]] = final[pos[i]] + args.head_beta * h * w[i]
+            ranked = [cand[j] for j in np.argsort(-final)]
+        order = (select_diverse(ranked, chunks, args.max_overlap, args.top_k) if args.max_overlap < 1
+                 else ranked[:args.top_k])
 
         results.append({"id": q["id"], "question": text,
                         "contexts": [chunks[i]["text"] for i in order]})
