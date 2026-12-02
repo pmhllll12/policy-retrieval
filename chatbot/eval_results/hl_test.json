@@ -1,0 +1,482 @@
+{
+ "args": {
+  "single": false,
+  "limit": 0,
+  "only": "S10_표준하체_생략,S1_보험료납입흐름",
+  "backend": "headless",
+  "no_answer_cache": false,
+  "model": "claude-haiku-5-5",
+  "effort": "low",
+  "judge": false,
+  "tag": "hl_test"
+ },
+ "summary": {
+  "turns": 7,
+  "errors": 0,
+  "base_hit": 0.5,
+  "retr_hit": 0.0,
+  "cite_hit": 0.0,
+  "cite_valid": 0.0,
+  "type_ok": null,
+  "followup_base_hit": 0.4,
+  "followup_retr_hit": 0.0,
+  "avg_tool_calls": 2.0,
+  "avg_sec": 11.8,
+  "input_tokens": 36,
+  "output_tokens": 10540,
+  "cache_read_input_tokens": 91328,
+  "cache_creation_input_tokens": 42098
+ },
+ "rows": [
+  {
+   "dialog": "S1_보험료납입흐름",
+   "turn": 0,
+   "user": "보험료를 미리 몇 달치 한꺼번에 낼 수도 있나요?",
+   "gold": "q016",
+   "sec": 19.4,
+   "error": null,
+   "tool_calls": [
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "보험료를 미리 몇 달치 한꺼번에 내는 선납 보험료 납입 방법",
+      "section": "자동"
+     },
+     "result_ids": []
+    },
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "보험료 납입 주기 월납 선납 기간 약정",
+      "section": "자동"
+     },
+     "result_ids": []
+    }
+   ],
+   "usage": {
+    "input_tokens": 4,
+    "output_tokens": 827,
+    "cache_read_input_tokens": 4236,
+    "cache_creation_input_tokens": 9847,
+    "answer_cache_hit": false
+   },
+   "answer": "네, 가능합니다. 주계약 제25조 제2항에 따라 계약자는 당월분을 제외하고 6개월분 이하의 보험료를 미리 낼 수 있습니다[1]. 다만 선납보험료는 약정한 보험료의 배수(예: 월 보험료의 2배, 3배 등 정수배)로 내야 합니다[1]. 보험료 납입기일 이전에 내더라도 제2회 이후 보험료 납입 의무 자체는 그대로 유지됩니다. 실제 선납 신청 절차와 가능 여부는 계약 상태에 따라 달라질 수 있으니 회사에 확인하시기 바랍니다.",
+   "answer_type": "answered",
+   "citations": [
+    {
+     "chunk_id": "c00246",
+     "quote": "계약자는 당월분을 제외하여 6개월분 이하의 보험료를 선납할 수 있으며, 선납보험료는 약정한 보험료의 배수로 납입하여야 합니다.",
+     "status": "unknown_id",
+     "section": "",
+     "title": "",
+     "pages": [],
+     "text": ""
+    }
+   ],
+   "cite_valid": 0.0,
+   "base_hit": true,
+   "retr_hit": false,
+   "cite_hit": false
+  },
+  {
+   "dialog": "S1_보험료납입흐름",
+   "turn": 1,
+   "user": "반대로 보험료를 계속 못 내면 회사가 어떻게 하고 언제 계약이 끝나요?",
+   "gold": "q162",
+   "sec": 10.2,
+   "error": null,
+   "tool_calls": [
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "보험료를 납입하지 않으면 계약이 해지되는 납입연체 유예기간과 해지 절차",
+      "section": "주계약(ThePride신한우리아이치아보험PlusIII)"
+     },
+     "result_ids": []
+    },
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "제2회 이후 보험료 납입 연체 시 계약의 효력 상실과 납입최고 기간"
+     },
+     "result_ids": []
+    },
+    {
+     "name": "read_clause",
+     "input": {
+      "chunk_id": "c00252"
+     },
+     "result_ids": []
+    }
+   ],
+   "usage": {
+    "input_tokens": 6,
+    "output_tokens": 1402,
+    "cache_read_input_tokens": 16688,
+    "cache_creation_input_tokens": 6147,
+    "answer_cache_hit": false
+   },
+   "answer": "제2회 이후 보험료가 납입기일까지 내지 않아 연체되면, 회사는 14일 이상(보험기간 1년 미만이면 7일 이상)의 납입최고(독촉)기간을 정해 계약자에게 서면, 전화(음성녹음), 전자문서 등으로 알려드립니다[1]. 그 기간 안에 연체보험료를 내지 않으면, 납입최고기간이 끝나는 날의 다음 날에 계약이 해지됩니다[1]. 이때 해지 전에 발생한 보험금 지급사유는 그대로 보장되며, 해지 시 해약환급금에서 보험계약대출 원금과 이자가 차감될 수 있습니다[1]. 해지된 뒤에도 해약환급금을 받지 않았다면 해지일부터 3년 이내에 회사가 정한 절차로 부활(효력회복)을 청약할 수 있고, 이때 연체보험료에 이자를 더해 내야 합니다[2]. 실제 해지 시점과 환급금액은 납입 상황과 심사에 따라 달라질 수 있으니 회사에 확인하시기 바랍니다.",
+   "answer_type": "answered",
+   "citations": [
+    {
+     "chunk_id": "c00252",
+     "quote": "납입최고(독촉)기간이 끝나는 날까지 보험료를 납입하지 않을 경우 납입최고(독촉)기간이 끝나는 날의 다음 날에 계약이 해지된다는 내용",
+     "status": "unknown_id",
+     "section": "",
+     "title": "",
+     "pages": [],
+     "text": ""
+    },
+    {
+     "chunk_id": "c00261",
+     "quote": "계약자는 해지된 날부터 3년 이내에 회사가 정한 절차에 따라 계약의 부활(효력회복)을 청약할 수 있습니다.",
+     "status": "unknown_id",
+     "section": "",
+     "title": "",
+     "pages": [],
+     "text": ""
+    }
+   ],
+   "cite_valid": 0.0,
+   "base_hit": true,
+   "retr_hit": false,
+   "cite_hit": false
+  },
+  {
+   "dialog": "S1_보험료납입흐름",
+   "turn": 2,
+   "user": "그렇게 끝난 계약은 몇 년 안에 되살릴 수 있어요?",
+   "gold": "q201",
+   "sec": 8.7,
+   "error": null,
+   "tool_calls": [
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "해지된 계약을 부활(효력회복)할 수 있는 기간은 해지일부터 몇 년 이내인가"
+     },
+     "result_ids": []
+    },
+    {
+     "name": "read_clause",
+     "input": {
+      "chunk_id": "c00261"
+     },
+     "result_ids": []
+    }
+   ],
+   "usage": {
+    "input_tokens": 6,
+    "output_tokens": 1061,
+    "cache_read_input_tokens": 17868,
+    "cache_creation_input_tokens": 5085,
+    "answer_cache_hit": false
+   },
+   "answer": "해지된 날부터 3년 이내에 부활(효력회복)을 청약할 수 있습니다. 다만 해약환급금을 받은 경우에는 부활이 되지 않으며, 부활 시에는 회사가 정한 절차에 따라 심사를 거쳐 승낙 여부가 결정됩니다. 회사가 승낙하면 부활 청약일까지의 연체보험료에 「평균공시이율+1%」 범위 내에서 회사가 정한 이율로 계산한 금액을 더해 내셔야 합니다[1]. 부활 시 계약 전 알릴 의무 등 일부 조항이 준용되며, 해지 전 발생한 보험금 지급사유를 이유로 부활을 거절하지는 않습니다[2]. 실제 승낙 여부와 금액은 심사 결과에 따라 달라질 수 있으니 회사에 확인하시기 바랍니다.",
+   "answer_type": "answered",
+   "citations": [
+    {
+     "chunk_id": "c00261",
+     "quote": "계약자는 해지된 날부터 3년 이내에 회사가 정한 절차에 따라 계약의 부활(효력회복)을 청약할 수 있습니다.",
+     "status": "unknown_id",
+     "section": "",
+     "title": "",
+     "pages": [],
+     "text": ""
+    },
+    {
+     "chunk_id": "c00261",
+     "quote": "해지 전 발생한 보험금 지급사유를 이유로 부활(효력회복)을 거절하지 않습니다.",
+     "status": "unknown_id",
+     "section": "",
+     "title": "",
+     "pages": [],
+     "text": ""
+    }
+   ],
+   "cite_valid": 0.0,
+   "base_hit": true,
+   "retr_hit": false,
+   "cite_hit": false
+  },
+  {
+   "dialog": "S1_보험료납입흐름",
+   "turn": 3,
+   "user": "그때 특약은 따로 말 안 하면 어떻게 돼요?",
+   "gold": "q243",
+   "sec": 11.5,
+   "error": null,
+   "tool_calls": [
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "계약이 부활(효력회복)될 때 특약을 따로 청약하지 않으면 특약은 어떻게 되는가",
+      "section": "자동"
+     },
+     "result_ids": []
+    },
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "해지된 계약의 부활 시 특약의 부활 여부와 특약 부활 청약 방법",
+      "section": "주계약(ThePride신한우리아이치아보험PlusIII)"
+     },
+     "result_ids": []
+    }
+   ],
+   "usage": {
+    "input_tokens": 4,
+    "output_tokens": 1958,
+    "cache_read_input_tokens": 10844,
+    "cache_creation_input_tokens": 4061,
+    "answer_cache_hit": false
+   },
+   "answer": "특약을 따로 신청하지 않으면, 주계약을 부활(효력회복)할 때 해지된 특약도 함께 부활을 청약한 것으로 봅니다[1][2]. 다만 특약은 주계약이 부활 승낙을 받은 경우에만 함께 부활되며[3], 특약별 부활 조건이 따로 적용될 수 있습니다. 예를 들어 보철치료보장특약A10과 크라운치료보장특약A10은 특약의 해약환급금을 받지 않은 경우에 한해 해지일부터 3년 이내 특약 부활을 청약할 수 있다고 정하고 있습니다[4][5]. 실제 부활 여부는 회사 심사에 따라 달라질 수 있으니, 특약만 제외하고 싶다면 부활 신청 전에 회사에 확인하시기 바랍니다.",
+   "answer_type": "partial",
+   "citations": [
+    {
+     "chunk_id": "c00768",
+     "quote": "주계약의 부활(효력회복)을 청약할 때 계약자로부터 별도의 신청이 없을 때에는 이 특약도 동시에 부활(효력회복)을 청약한 것으로 봅니다.",
+     "status": "unknown_id",
+     "section": "",
+     "title": "",
+     "pages": [],
+     "text": ""
+    },
+    {
+     "chunk_id": "c00419",
+     "quote": "주계약의 부활(효력회복)청약시 계약자로부터 별도의 신청이 없을 때에는 이 특약도 동시에 부활(효력회복)을 청약한 것으로 봅니다.",
+     "status": "unknown_id",
+     "section": "",
+     "title": "",
+     "pages": [],
+     "text": ""
+    },
+    {
+     "chunk_id": "c00768",
+     "quote": "회사는 이 특약의 부활(효력회복)청약을 받은 경우에는 주계약의 부활(효력회복)을 승낙한 경우에 한하여 주계약 약관의 부활(효력회복) 규정에 따라 주계약과 동시에 이 특약의 부활(효력회복)을 취급합니다.",
+     "status": "unknown_id",
+     "section": "",
+     "title": "",
+     "pages": [],
+     "text": ""
+    },
+    {
+     "chunk_id": "c00419",
+     "quote": "계약자는 해지된 날부터 3년 이내에 회사가 정한 절차에 따라 이 특약의 부활(효력회복)을 청약할 수 있습니다.",
+     "status": "unknown_id",
+     "section": "",
+     "title": "",
+     "pages": [],
+     "text": ""
+    },
+    {
+     "chunk_id": "c00556",
+     "quote": "특약의 해약환급금을 받지 않은 경우(보험계약대출 등에 따라 해약환급금이 차감되었으나 받지 않은 경우 또는 해약환급금이 없는 경우를 포함합니다) 계약자는 해지된 날부터 3년 이내에 회사가 정한 절차에 따라 이 특약의 부활(효력회복)을 청약할 수 있습니다.",
+     "status": "unknown_id",
+     "section": "",
+     "title": "",
+     "pages": [],
+     "text": ""
+    }
+   ],
+   "cite_valid": 0.0,
+   "base_hit": false,
+   "retr_hit": false,
+   "cite_hit": false
+  },
+  {
+   "dialog": "S10_표준하체_생략",
+   "turn": 0,
+   "user": "표준하체인수특약이 붙으면 뭐가 달라지는 거예요?",
+   "gold": null,
+   "sec": 14.4,
+   "error": null,
+   "tool_calls": [
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "표준하체인수특약이 적용되면 보장 내용이 어떻게 달라지는지",
+      "section": "표준하체인수특약"
+     },
+     "result_ids": []
+    },
+    {
+     "name": "read_clause",
+     "input": {
+      "chunk_id": "c00878"
+     },
+     "result_ids": []
+    }
+   ],
+   "usage": {
+    "input_tokens": 8,
+    "output_tokens": 2547,
+    "cache_read_input_tokens": 23235,
+    "cache_creation_input_tokens": 6978,
+    "answer_cache_hit": false
+   },
+   "answer": "표준하체인수특약이 붙으면, 건강상태가 회사 기준에 못 미치는 피보험자에게 계약 조건이 추가로 적용됩니다. 약관상 방법은 ①할증보험료법, ②보험금감액법, ③나이가산법 중 하나로 부가하며, 나이가산법과 보험금감액법은 함께 적용할 수도 있습니다[1]. 보험금감액법이 적용되면 계약일부터 정해진 삭감기간(5년 이내) 안에 재해 이외의 원인으로 보험금 지급사유가 생겼을 때 보험금을 전부가 아닌 일부만 지급합니다. 계단식은 경과기간에 따라 15%~100%, 평준식은 50% 이상의 비율이 적용됩니다[2][3]. 다만 재해로 인한 경우에는 삭감하지 않고 원래 보험금을 지급합니다[3]. 갱신계약의 삭감기간은 최초 계약일을 기준으로 산정합니다[2]. 실제 적용 조건과 할증 보험료는 심사 결과에 따라 달라집니다.",
+   "answer_type": "answered",
+   "citations": [
+    {
+     "chunk_id": "c00878",
+     "quote": "이 중 한가지의 방법으로 부가합니다.",
+     "status": "unknown_id",
+     "section": "",
+     "title": "",
+     "pages": [],
+     "text": ""
+    },
+    {
+     "chunk_id": "c00885",
+     "quote": "삭감기간의 산정은 최초 계약일을 기준으로 합니다",
+     "status": "unknown_id",
+     "section": "",
+     "title": "",
+     "pages": [],
+     "text": ""
+    },
+    {
+     "chunk_id": "c00880",
+     "quote": "재해를 직접적인 원인으로 “해당계약”의 삭감대상 보험금 지급사유가 발생하였을 경우에는 삭감된 보험금을 지급하지 않고",
+     "status": "unknown_id",
+     "section": "",
+     "title": "",
+     "pages": [],
+     "text": ""
+    }
+   ],
+   "cite_valid": 0.0
+  },
+  {
+   "dialog": "S10_표준하체_생략",
+   "turn": 1,
+   "user": "그게 붙은 계약은 나중에 못 바꾸는 내용도 있어요?",
+   "gold": "q073",
+   "sec": 9.2,
+   "error": null,
+   "tool_calls": [
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "표준하체인수특약이 부가된 계약의 계약 후 변경 또는 갱신 시 적용되는 제한 사항",
+      "section": "표준하체인수특약"
+     },
+     "result_ids": []
+    },
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "표준하체인수특약 부가 계약의 계약자 변경 또는 보장 내용 변경 제한",
+      "section": "표준하체인수특약"
+     },
+     "result_ids": []
+    }
+   ],
+   "usage": {
+    "input_tokens": 4,
+    "output_tokens": 1325,
+    "cache_read_input_tokens": 8602,
+    "cache_creation_input_tokens": 5960,
+    "answer_cache_hit": false
+   },
+   "answer": "네, 표준하체인수특약이 부가되면 주계약의 일부 내용을 바꿀 수 없습니다. 약관 제6조①에 따르면 이 특약이 붙은 경우 ①보험종목 변경, ②보험기간 또는 보험료 납입기간 변경, ③감액완납보험 또는 연장정기보험으로의 변경은 할 수 없습니다[1]. 다만 보험가입금액을 감액하는 것은 가능하며, 이때 이 특약도 같은 내용으로 함께 감액됩니다[2]. 또한 특약만 따로 해지할 수는 없고 계약을 해지할 때 함께 해지되며, 건강상태가 좋아져 특약 없이 가입할 수 있게 되면 회사 승낙을 얻어 해지할 수 있습니다[3]. 실제 가능 여부와 조건은 회사 심사에 따라 달라질 수 있습니다.",
+   "answer_type": "answered",
+   "citations": [
+    {
+     "chunk_id": "c00891",
+     "quote": "이 특약이 부가된 경우에는 다음에 정한 “해당계약”의 계약내용을 변경할 수 없습니다.",
+     "status": "unknown_id",
+     "section": "",
+     "title": "",
+     "pages": [],
+     "text": ""
+    },
+    {
+     "chunk_id": "c00891",
+     "quote": "계약자가 회사가 정하는 바에 따라 “해당계약”의 보험가입금액을 감액할 때에는 이 특약도 동일 내용으로 감액하여 드립니다.",
+     "status": "unknown_id",
+     "section": "",
+     "title": "",
+     "pages": [],
+     "text": ""
+    },
+    {
+     "chunk_id": "c00895",
+     "quote": "계약자는 “해당계약”을 해지하는 경우에 한하여 “해당계약”과 함께 이 특약을 해지할 수 있으며 이 특약을 단독으로 해지할 수 없습니다.",
+     "status": "unknown_id",
+     "section": "",
+     "title": "",
+     "pages": [],
+     "text": ""
+    }
+   ],
+   "cite_valid": 0.0,
+   "base_hit": false,
+   "retr_hit": false,
+   "cite_hit": false
+  },
+  {
+   "dialog": "S10_표준하체_생략",
+   "turn": 2,
+   "user": "초기 기간에 병으로 보험금 받을 일이 생기면 원래랑 어떻게 다르게 줘요?",
+   "gold": "q054",
+   "sec": 8.9,
+   "error": null,
+   "tool_calls": [
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "표준하체인수특약 보험금감액법 삭감기간 중 재해 이외의 원인으로 보험금 지급사유가 발생한 경우 지급 비율",
+      "section": "표준하체인수특약"
+     },
+     "result_ids": []
+    }
+   ],
+   "usage": {
+    "input_tokens": 4,
+    "output_tokens": 1420,
+    "cache_read_input_tokens": 9855,
+    "cache_creation_input_tokens": 4020,
+    "answer_cache_hit": false
+   },
+   "answer": "표준하체인수특약의 보험금감액법이 적용되면, 계약일부터 삭감기간 안에 재해 이외의 원인(병)으로 보험금 지급사유가 생겼을 때 보험금을 원래보다 적게 줍니다. 계단식은 경과기간에 따라 지급비율이 달라집니다. 예를 들어 삭감기간 5년 중 1년 미만에 발생하면 해당 계약의 원래 보험금의 50%(삭감기간 3년이면 25%, 5년이면 15%)만 지급됩니다[1]. 경과기간이 길어질수록 비율은 올라가고, 4년 이상 5년 미만부터는 100%, 5년 이후는 100%입니다[1]. 평준식을 택한 경우에는 경과기간과 관계없이 50% 이상에서 회사가 정한 동일한 비율이 적용됩니다[2]. 반면 재해를 직접적인 원인으로 한 경우에는 삭감하지 않고 원래 약관대로 지급합니다[2]. 실제 지급 비율과 금액은 계약 시 정한 삭감기간과 심사 결과에 따라 달라집니다.",
+   "answer_type": "answered",
+   "citations": [
+    {
+     "chunk_id": "c00879",
+     "quote": "계단식 보험금감액법경과기간기준삭감 기간별 보험금 지급비율1년2년3년4년5년1년미만해당계약에서 정한 보험금50%30%25%20%15%",
+     "status": "unknown_id",
+     "section": "",
+     "title": "",
+     "pages": [],
+     "text": ""
+    },
+    {
+     "chunk_id": "c00881",
+     "quote": "나. 평준식 보험금감액법경과기간에 상관없이 전 삭감기간동안 50%이상의 범위 내에서 회사가 정한 동일한 보험금지급비율을 적용하여 보험금을 지급합니다.",
+     "status": "unknown_id",
+     "section": "",
+     "title": "",
+     "pages": [],
+     "text": ""
+    },
+    {
+     "chunk_id": "c00883",
+     "quote": "다. “가” 및 “나”에도 불구하고, 피보험자가 재해를 직접적인 원인으로 “해당계약”의 삭감대상 보험금 지급사유가 발생하였을 경우에는 삭감된 보험금을 지급하지 않고 “해당계약” 약관의 규정에 따른 보험금을 지급합니다.",
+     "status": "unknown_id",
+     "section": "",
+     "title": "",
+     "pages": [],
+     "text": ""
+    }
+   ],
+   "cite_valid": 0.0,
+   "base_hit": false,
+   "retr_hit": false,
+   "cite_hit": false
+  }
+ ]
+}
