@@ -86,11 +86,14 @@ def main():
     ap.add_argument("--backend", choices=["api", "headless"], default="headless")
     ap.add_argument("--no-answer-cache", action="store_true", help="headless 답변 캐시 끄기")
     ap.add_argument("--layout", choices=["stable", "naive"], default="stable", help="headless 기록 배치 (캐시 비교 실험)")
-    ap.add_argument("--model", default=MODEL)
+    ap.add_argument("--model", default=None, help="기본: headless=claude-haiku-5-5, api=claude-opus-5-5")
     ap.add_argument("--effort", default="medium")
     ap.add_argument("--judge", action="store_true")
     ap.add_argument("--tag", default="")
     args = ap.parse_args()
+    if args.model is None:
+        from headless import MODEL as HEADLESS_MODEL
+        args.model = HEADLESS_MODEL if args.backend == "headless" else MODEL
 
     gold = {g["id"]: g for g in json.load(open(os.path.join(ROOT, "gold.json"), encoding="utf-8"))}
     dialogs = load_dialogs(args)

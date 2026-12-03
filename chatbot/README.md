@@ -3,11 +3,11 @@
 대회에서 만든 약관 검색 시스템(BM25 + bge-m3 + ko-reranker) 위에 Claude(`claude-opus-5-5`)를 얹은 상담 챗봇.
 
 ## 실행
-기본 백엔드는 **headless**(API 키 없이 Claude Code 구독, 아래 "헤드리스 백엔드" 참고).
+기본 백엔드는 **headless**(API 키 없이 Claude Code 구독, 아래 "헤드리스 백엔드" 참고), 기본 모델은 headless=Haiku 5.5 / api=Opus 5.5.
 ```bash
-python chatbot/cli.py --model=claude-haiku-5-5 --debug   # 터미널
+python chatbot/cli.py --debug              # 터미널 (기본 모델: Haiku 5.5, --model 로 변경)
 streamlit run chatbot/app.py                             # 웹 UI
-python chatbot/eval_chat.py --model=claude-haiku-5-5 --effort=low   # 멀티턴 시나리오 평가
+python chatbot/eval_chat.py --effort=low   # 멀티턴 시나리오 평가
 ```
 API 키 버전은 `--backend=api`를 붙인다 (LLM 심사 `--judge`는 API 키 버전에서만).
 ```bash
@@ -47,9 +47,9 @@ python chatbot/eval_chat.py --backend=api --single --limit=30 --judge   # gold.j
 ## 헤드리스 백엔드 (API 키 없이, Claude Code 구독)
 
 ```bash
-python chatbot/cli.py --model=claude-haiku-5-5 --debug
+python chatbot/cli.py --debug
 streamlit run chatbot/app.py
-python chatbot/eval_chat.py --model=claude-haiku-5-5 --effort=low
+python chatbot/eval_chat.py --effort=low
 ```
 검색 MCP 서버(`mcp_server.py`, http://127.0.0.1:8765/mcp)는 없으면 자동으로 뜬다(모델 로딩 ~40초, 로그 `cache/mcp_server.log`).
 ※ 구독 로그인은 본인 개발·시연용. 다른 사람이 쓰는 서비스로 배포하려면 API 키 버전을 쓸 것.

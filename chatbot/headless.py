@@ -38,7 +38,7 @@ sys.path.insert(0, HERE)
 
 from bot import ANSWER_SCHEMA, SYSTEM_TEMPLATE, FinalAnswer, TurnResult, verify_citations  # noqa: E402
 
-MODEL = os.environ.get("CHATBOT_MODEL", "claude-opus-5-5")
+MODEL = os.environ.get("CHATBOT_MODEL", "claude-haiku-5-5")   # 헤드리스 기본: Haiku (평가에서 Opus와 비슷, 더 빠름)
 PORT = int(os.environ.get("POLICY_MCP_PORT", "8765"))
 TOOL_PREFIX = "mcp__policy__"
 MAX_VERBATIM = 6          # 원문 그대로 둘 최대 턴 수

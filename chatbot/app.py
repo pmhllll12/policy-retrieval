@@ -32,7 +32,7 @@ def make_bot(effort):
     r = get_retriever()
     if BACKEND == "headless":
         from headless import HeadlessPolicyChatbot
-        return HeadlessPolicyChatbot(model=MODEL, effort=effort)
+        return HeadlessPolicyChatbot(effort=effort)   # 모델 기본값은 headless.MODEL (Haiku)
     return PolicyChatbot(r, model=MODEL, effort=effort)
 
 
