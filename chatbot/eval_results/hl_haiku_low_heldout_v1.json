@@ -1,0 +1,3559 @@
+{
+ "args": {
+  "single": true,
+  "limit": 0,
+  "only": "q001,q008,q009,q017,q020,q021,q024,q038,q041,q049,q057,q065,q067,q081,q089,q105,q112,q114,q121,q129,q133,q138,q139,q140,q145,q147,q153,q155,q161,q166,q172,q174,q177,q182,q193,q195,q198,q209,q215,q216,q217,q225,q234,q241,q249",
+  "backend": "headless",
+  "no_answer_cache": false,
+  "layout": "stable",
+  "model": "claude-haiku-5-5",
+  "effort": "low",
+  "judge": false,
+  "tag": "hl_haiku_low_heldout_v1"
+ },
+ "summary": {
+  "turns": 45,
+  "errors": 0,
+  "base_hit": 0.956,
+  "retr_hit": 1.0,
+  "cite_hit": 1.0,
+  "cite_valid": 1.0,
+  "type_ok": null,
+  "followup_base_hit": 0.956,
+  "followup_retr_hit": 1.0,
+  "avg_tool_calls": 1.93,
+  "avg_sec": 10.3,
+  "input_tokens": 192,
+  "output_tokens": 64769,
+  "cache_read_input_tokens": 398611,
+  "cache_creation_input_tokens": 260489
+ },
+ "rows": [
+  {
+   "dialog": "q001",
+   "turn": 0,
+   "user": "특정임플란트치조골이식술치료보장특약A10에서 질병이 원인이라면 가입 후 몇 년까지 보험금이 반으로 깎여 나오나요?",
+   "gold": "q001",
+   "sec": 9.9,
+   "error": null,
+   "tool_calls": [
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "특정임플란트치조골이식술치료보장특약에서 질병이 원인인 경우 가입 후 기간에 따라 보험금이 감액되는 지급률",
+      "section": "특정임플란트치조골이식술치료보장특약A10"
+     },
+     "result_ids": [
+      "c00734",
+      "c00643",
+      "c00737",
+      "c01399",
+      "c00645"
+     ]
+    }
+   ],
+   "usage": {
+    "input_tokens": 4,
+    "output_tokens": 1179,
+    "cache_read_input_tokens": 4268,
+    "cache_creation_input_tokens": 6819,
+    "answer_cache_hit": false
+   },
+   "answer": "치아관련 질병이 원인이면, 최초계약의 계약일부터 2년 미만인 기간에 발생한 보험금은 해당 보험금의 50%만 지급됩니다. 즉 가입 후 2년이 되는 시점의 계약해당일 전날까지가 감액 대상입니다[1]. 2년이 지난 뒤에는 감액 없이 지급되며, 갱신계약도 삭감 없이 지급됩니다[2]. 재해가 직접적인 원인이면 2년 미만이어도 삭감되지 않습니다[2]. 감액 여부는 영구치 발치일을 기준으로 계산합니다[2]. 실제 지급액은 심사 결과에 따라 달라질 수 있습니다.",
+   "answer_type": "answered",
+   "citations": [
+    {
+     "chunk_id": "c00734",
+     "quote": "최초계약의 계약일부터 2년 미만에 치아관련 질병을 직접적인 원인으로 지급사유가 발생한 경우 특약보험가입금액의 0.5%를 지급함",
+     "status": "exact",
+     "section": "특정임플란트치조골이식술치료보장특약A10",
+     "title": "제23조 주계약 약관 규정의 준용",
+     "pages": [
+      177,
+      178,
+      179
+     ],
+     "text": ""
+    },
+    {
+     "chunk_id": "c00643",
+     "quote": "최초계약의 계약일부터 2년 미만에 특정임플란트치조골이식술치료보험금의 지급사유가 발생하였을 때에는 해당 보험금의 50%를 지급합니다. 다만, 특약보험기간 중 발생한 재해를 직접적인 원인으로 보험금의 지급사유가 발생한 경우 또는 갱신계약의 경우에는 삭감없이 해당 보험금을 지급하며",
+     "status": "exact",
+     "section": "특정임플란트치조골이식술치료보장특약A10",
+     "title": "제4조  보험금 지급에 관한 세부규정",
+     "pages": [
+      157,
+      158,
+      159,
+      160,
+      161
+     ],
+     "text": ""
+    }
+   ],
+   "cite_valid": 1.0,
+   "base_hit": true,
+   "retr_hit": true,
+   "cite_hit": true
+  },
+  {
+   "dialog": "q008",
+   "turn": 0,
+   "user": "상품 광고용 정보 제공에 동의하지 않아도 가입은 할 수 있다는데, 그러면 아무 불이익도 없는 건가요?",
+   "gold": "q008",
+   "sec": 10.6,
+   "error": null,
+   "tool_calls": [
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "상품 광고용 정보 제공에 동의하지 않은 경우 보험 가입 시 불이익이 있는지",
+      "section": "자동"
+     },
+     "result_ids": [
+      "c00001",
+      "c00046",
+      "c00279",
+      "c00065",
+      "c00079"
+     ]
+    },
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "광고성 정보 제공 동의를 거부해도 보험계약 체결에 제한이 없다는 내용",
+      "section": "자동"
+     },
+     "result_ids": [
+      "c00001",
+      "c00279",
+      "c00067",
+      "c00069",
+      "c00080"
+     ]
+    }
+   ],
+   "usage": {
+    "input_tokens": 4,
+    "output_tokens": 1295,
+    "cache_read_input_tokens": 7715,
+    "cache_creation_input_tokens": 5778,
+    "answer_cache_hit": false
+   },
+   "answer": "약관상 상품소개 목적 등의 정보 제공에 동의하지 않아도 금융거래 체결과 서비스 이용에는 영향이 없습니다. 다만 제휴, 마케팅 또는 신한금융그룹사 등에 정보 제공을 동의하지 않으면, 제휴 또는 부가서비스와 신상품 안내 등을 받지 못할 수 있습니다[1]. 즉 가입 자체나 보장에 대한 불이익은 약관에서 확인되지 않지만, 부가서비스와 안내 혜택은 받지 못할 수 있습니다. 구체적으로 어떤 혜택이 제외되는지는 약관에서 확인되지 않으니 가입 전 상담원에게 확인하시기 바랍니다.",
+   "answer_type": "answered",
+   "citations": [
+    {
+     "chunk_id": "c00001",
+     "quote": "고객님께서는 상품소개 목적 등의 동의여부와 관계없이 금융거래체결 및 해당 금융서비스를 이용하실 수 있습니다.",
+     "status": "exact",
+     "section": "안내자료(주계약 약관 앞부분)",
+     "title": "3쪽",
+     "pages": [
+      3
+     ],
+     "text": ""
+    },
+    {
+     "chunk_id": "c00001",
+     "quote": "다만, 제휴, 마케팅 또는 신한금융그룹사 등에 정보제공 동의를 하지 않으실 경우, 제휴 또는 부가서비스, 신상품 안내 등은 제공받지 못할 수도 있습니다.",
+     "status": "exact",
+     "section": "안내자료(주계약 약관 앞부분)",
+     "title": "3쪽",
+     "pages": [
+      3
+     ],
+     "text": ""
+    }
+   ],
+   "cite_valid": 1.0,
+   "base_hit": true,
+   "retr_hit": true,
+   "cite_hit": true
+  },
+  {
+   "dialog": "q009",
+   "turn": 0,
+   "user": "해지된 계약을 되살리려고 할 때 회사가 거절하거나 일부 보장만 해줄 수도 있나요?",
+   "gold": "q009",
+   "sec": 13.8,
+   "error": null,
+   "tool_calls": [
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "해지된 계약을 부활(효력회복)할 때 회사가 승낙을 거절하거나 조건을 달 수 있는지",
+      "section": "자동"
+     },
+     "result_ids": [
+      "c00071",
+      "c00262",
+      "c00265",
+      "c00202",
+      "c00194"
+     ]
+    },
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "계약 부활 시 보장 일부 제한 또는 계약 전 알릴 의무 위반에 따른 부활 거절",
+      "section": "자동"
+     },
+     "result_ids": [
+      "c00195",
+      "c00263",
+      "c00377",
+      "c00515",
+      "c00191"
+     ]
+    }
+   ],
+   "usage": {
+    "input_tokens": 6,
+    "output_tokens": 2318,
+    "cache_read_input_tokens": 17405,
+    "cache_creation_input_tokens": 7917,
+    "answer_cache_hit": false
+   },
+   "answer": "네, 회사가 부활(효력회복)을 거절하거나 보장의 일부만 제한할 수 있습니다. 다만 보험료 미납으로 해지된 계약을 해지된 날부터 3년 이내에 청약하는 경우에 해당하고, 해약환급금을 받지 않은 계약이어야 합니다(일시납 계약은 해당 없음). 회사는 건강상태, 직업 등에 따라 승낙 여부를 정하며, 합리적인 사유가 있으면 부활을 거절하거나 보장의 일부를 제한할 수 있습니다[1]. 부활 시에는 계약 전 알릴 의무 규정이 준용되며, 부활을 청약할 때 알릴 의무를 위반하면 보장 제한 등이 적용될 수 있습니다[2]. 단, 해지 전에 이미 발생한 보험금 지급사유를 이유로 부활을 거절하지는 않습니다[2]. 실제 부활 가능 여부와 제한 내용은 회사 심사 결과에 따라 달라지므로, 정확한 내용은 회사에 확인하시기 바랍니다.",
+   "answer_type": "answered",
+   "citations": [
+    {
+     "chunk_id": "c00071",
+     "quote": "합리적인 사유가 있는 경우 부활(효력회복)을 거절하거나 보장의 일부를 제한할 수 있습니다.",
+     "status": "exact",
+     "section": "안내자료(주계약 약관 앞부분)",
+     "title": "25쪽",
+     "pages": [
+      25
+     ],
+     "text": ""
+    },
+    {
+     "chunk_id": "c00262",
+     "quote": "이 때 회사는 해지 전 발생한 보험금 지급사유를 이유로 부활(효력회복)을 거절하지 않습니다.",
+     "status": "exact",
+     "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)",
+     "title": "제28조 보험료의 납입을 연체하여 해지된 계약의 부활(효력회복)",
+     "pages": [
+      69,
+      70
+     ],
+     "text": ""
+    }
+   ],
+   "cite_valid": 1.0,
+   "base_hit": true,
+   "retr_hit": true,
+   "cite_hit": true
+  },
+  {
+   "dialog": "q017",
+   "turn": 0,
+   "user": "갱신 때마다 보험료가 오를 수 있다고 안내된 계약 중 주계약 말고 어떤 특약 세 가지가 꼽혀 있나요?",
+   "gold": "q017",
+   "sec": 8.7,
+   "error": null,
+   "tool_calls": [
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "갱신 시 보험료가 인상될 수 있는 특약 목록 (주계약 외 특약)",
+      "section": "자동"
+     },
+     "result_ids": [
+      "c00060",
+      "c00291",
+      "c00108",
+      "c00106",
+      "c00288"
+     ]
+    },
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "갱신 때마다 보험료가 오를 수 있는 특약 보험료 인상 안내",
+      "section": "안내자료(주계약 약관 앞부분)"
+     },
+     "result_ids": [
+      "c00060",
+      "c00052",
+      "c00059",
+      "c00054",
+      "c00048"
+     ]
+    }
+   ],
+   "usage": {
+    "input_tokens": 4,
+    "output_tokens": 1118,
+    "cache_read_input_tokens": 7720,
+    "cache_creation_input_tokens": 6025,
+    "answer_cache_hit": false
+   },
+   "answer": "주계약 외에 갱신 시 보험료가 인상될 수 있다고 안내된 특약은 세 가지입니다. 보철치료보장특약A10, 크라운치료보장특약A10, 특정임플란트치조골이식술치료보장특약A10입니다[1]. 이 특약들은 모두 무배당 갱신형이며, 갱신할 때마다 연령 증가와 위험률 변동 등으로 보험료가 오를 수 있습니다[2]. 실제 인상 여부와 금액은 갱신 시점의 심사와 조건에 따라 달라질 수 있습니다.",
+   "answer_type": "answered",
+   "citations": [
+    {
+     "chunk_id": "c00060",
+     "quote": "갱신 시 보험료가 인상될 수 있는 계약ThePride신한우리아이치아보험PlusⅢ(무배당, 갱신형)보철치료보장특약A10(무배당, 갱신형)크라운치료보장특약A10(무배당, 갱신형)특정임플란트치조골이식술치료보장특약A10(무배당, 갱신형)",
+     "status": "exact",
+     "section": "안내자료(주계약 약관 앞부분)",
+     "title": "20쪽",
+     "pages": [
+      20
+     ],
+     "text": ""
+    },
+    {
+     "chunk_id": "c00052",
+     "quote": "갱신형: 보험계약 갱신시 연령의 증가, 위험률 변동 등으로 보험료가 인상될 수 있습니다.",
+     "status": "exact",
+     "section": "안내자료(주계약 약관 앞부분)",
+     "title": "17쪽",
+     "pages": [
+      17
+     ],
+     "text": ""
+    }
+   ],
+   "cite_valid": 1.0,
+   "base_hit": true,
+   "retr_hit": true,
+   "cite_hit": true
+  },
+  {
+   "dialog": "q020",
+   "turn": 0,
+   "user": "약관을 받지 못했거나 설명을 못 들었다면 계약이 성립한 뒤 얼마 이내에 계약을 없던 일로 돌릴 수 있나요?",
+   "gold": "q020",
+   "sec": 10.1,
+   "error": null,
+   "tool_calls": [
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "약관을 받지 못했거나 설명을 듣지 못한 경우 계약 성립 후 일정 기간 내 청약을 철회할 수 있는 기간",
+      "section": "자동"
+     },
+     "result_ids": [
+      "c00063",
+      "c00210",
+      "c00213",
+      "c00203",
+      "c01351"
+     ]
+    },
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "청약 철회 가능 기간 계약자 약관 교부 받은 날로부터 일 이내 청약 철회",
+      "section": "자동"
+     },
+     "result_ids": [
+      "c00062",
+      "c00203",
+      "c01351",
+      "c00205",
+      "c00213"
+     ]
+    }
+   ],
+   "usage": {
+    "input_tokens": 4,
+    "output_tokens": 1453,
+    "cache_read_input_tokens": 7723,
+    "cache_creation_input_tokens": 6412,
+    "answer_cache_hit": false
+   },
+   "answer": "네, 계약이 성립한 날부터 3개월 이내에 계약을 취소할 수 있습니다. 약관을 받지 못했거나 약관의 중요한 내용을 설명 듣지 못한 경우가 해당하며, 청약서에 자필서명(전자서명 포함)을 하지 않은 경우에도 같은 기간이 적용됩니다[1][2]. 이 경우 회사는 실제 납입한 보험료 누계액을 돌려드리고, 보험료를 받은 기간에 대해서는 보험계약대출이율을 연단위 복리로 계산한 금액을 더해 지급합니다[1]. 다만 이는 '취소'에 해당하는 기간이며, 보험증권을 받은 날부터 15일 이내의 '청약철회'와는 별개의 규정입니다. 실제 적용 여부와 환급 금액은 사실관계에 따라 달라질 수 있으니 확인이 필요합니다.",
+   "answer_type": "answered",
+   "citations": [
+    {
+     "chunk_id": "c00213",
+     "quote": "계약자는 계약이 성립한 날부터 3개월 이내에 계약을 취소할 수 있습니다.",
+     "status": "exact",
+     "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)",
+     "title": "제18조 약관교부 및 설명의무 등",
+     "pages": [
+      58,
+      59
+     ],
+     "text": ""
+    },
+    {
+     "chunk_id": "c00063",
+     "quote": "보험계약자는 다음의 경우 계약이 성립한 날부터 3개월 이내에 계약을 취소할 수 있습니다.",
+     "status": "exact",
+     "section": "안내자료(주계약 약관 앞부분)",
+     "title": "22쪽",
+     "pages": [
+      22
+     ],
+     "text": ""
+    }
+   ],
+   "cite_valid": 1.0,
+   "base_hit": true,
+   "retr_hit": true,
+   "cite_hit": true
+  },
+  {
+   "dialog": "q021",
+   "turn": 0,
+   "user": "개인정보를 다른 곳에 넘기는 데 동의했다가 마음이 바뀌어서 거둬 달라고 요청하면, 회사가 그 일을 끝내기까지 최대 얼마나 걸리나요?",
+   "gold": "q021",
+   "sec": 10.3,
+   "error": null,
+   "tool_calls": [
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "개인정보 제3자 제공 동의 철회 요청 처리 기간",
+      "section": "자동"
+     },
+     "result_ids": [
+      "c00009",
+      "c00014",
+      "c00063",
+      "c01351",
+      "c00019"
+     ]
+    },
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "개인정보 수집이용 동의 철회 시 회사의 조치 기간 및 파기",
+      "section": "자동"
+     },
+     "result_ids": [
+      "c00008",
+      "c00063",
+      "c00006",
+      "c00206",
+      "c00204"
+     ]
+    }
+   ],
+   "usage": {
+    "input_tokens": 4,
+    "output_tokens": 1338,
+    "cache_read_input_tokens": 7740,
+    "cache_creation_input_tokens": 6377,
+    "answer_cache_hit": false
+   },
+   "answer": "약관에 따르면 개인신용정보 제공 동의 철회 청구를 받은 날부터 1개월 이내에 처리를 완료하고, 그 결과를 고객님께 알리도록 되어 있습니다[1]. 다만 이 기준은 신용도 평가 목적 외의 개인신용정보 제공 동의 철회에 해당하며, 철회하면 계약유지관리·업무위탁 등의 용역을 받지 못할 수 있다는 점을 회사에 명확히 밝혀야 합니다. 또한 신규거래 고객은 계약체결일로부터 3개월간은 이 철회를 신청할 수 없고, 마케팅 동의 철회는 가능합니다. 실제 처리 기간과 조건은 접수 내용과 계약 상황에 따라 달라질 수 있으니, 구체적인 대상(예: 어떤 기관에 제공한 동의인지)은 콜센터(1588-5580)에 확인하시는 것이 정확합니다.",
+   "answer_type": "answered",
+   "citations": [
+    {
+     "chunk_id": "c00008",
+     "quote": "신한라이프는 동의철회 등의 청구를 받은 날부터 1개월 이내에 처리를 완료하고, 고객님에게 서면, 전자우편, 휴대전화, 문자메시지, 인터넷 홈페이지, 전화 등을 통해 고지합니다.",
+     "status": "exact",
+     "section": "안내자료(주계약 약관 앞부분)",
+     "title": "3쪽",
+     "pages": [
+      3
+     ],
+     "text": ""
+    },
+    {
+     "chunk_id": "c00009",
+     "quote": "신규거래 고객의 경우 계약체결일로부터 3개월간은 신청할 수 없으며, 마케팅 동의 철회는 가능",
+     "status": "exact",
+     "section": "안내자료(주계약 약관 앞부분)",
+     "title": "3쪽",
+     "pages": [
+      3
+     ],
+     "text": ""
+    }
+   ],
+   "cite_valid": 1.0,
+   "base_hit": true,
+   "retr_hit": true,
+   "cite_hit": true
+  },
+  {
+   "dialog": "q024",
+   "turn": 0,
+   "user": "보험 중간에 그냥 그만두고 싶으면 아무 때나 해도 되나요?",
+   "gold": "q024",
+   "sec": 8.2,
+   "error": null,
+   "tool_calls": [
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "계약자가 보험계약을 중도에 해지(해약)할 수 있는 조건과 해지환급금",
+      "section": "자동"
+     },
+     "result_ids": [
+      "c00060",
+      "c00266",
+      "c00268",
+      "c00269",
+      "c00271"
+     ]
+    },
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "계약자는 언제든지 이 계약을 해지할 수 있다는 계약의 해지 조항",
+      "section": "주계약(ThePride신한우리아이치아보험PlusIII)"
+     },
+     "result_ids": []
+    }
+   ],
+   "usage": {
+    "input_tokens": 4,
+    "output_tokens": 1175,
+    "cache_read_input_tokens": 7693,
+    "cache_creation_input_tokens": 3413,
+    "answer_cache_hit": false
+   },
+   "answer": "네, 계약자는 계약이 소멸하기 전이라면 언제든지 계약을 해지(해약)할 수 있습니다. 이 경우 회사는 해약환급금을 지급합니다. 다만 해약환급금은 이미 낸 보험료보다 적거나 없을 수 있습니다. 위험보장에 쓰이는 보험료, 계약체결비용, 계약관리비용을 뺀 나머지가 적립되기 때문입니다[1][2]. 실제 환급 금액은 약관의 해약환급금 규정(제33조)에 따라 계산되므로, 해지 전에 확인하시는 것이 좋습니다.",
+   "answer_type": "answered",
+   "citations": [
+    {
+     "chunk_id": "c00266",
+     "quote": "계약자는 계약이 소멸하기 전에 언제든지 계약을 해지할 수 있으며, 이 경우 회사는 제33조(해약환급금) 제1항에 따른 해약환급금을 계약자에게 지급합니다.",
+     "status": "exact",
+     "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)",
+     "title": "제30조 계약자의 임의해지",
+     "pages": [
+      71
+     ],
+     "text": ""
+    },
+    {
+     "chunk_id": "c00060",
+     "quote": "해약환급금은 이미 납입한 보험료보다 적거나 없을 수 있습니다.* 납입한 보험료 중 위험보장을 위한 보험료, 계약체결비용 및 계약관리비용을 차감한 후 운용․적립되기 때문입니다.",
+     "status": "exact",
+     "section": "안내자료(주계약 약관 앞부분)",
+     "title": "20쪽",
+     "pages": [
+      20
+     ],
+     "text": ""
+    }
+   ],
+   "cite_valid": 1.0,
+   "base_hit": true,
+   "retr_hit": true,
+   "cite_hit": true
+  },
+  {
+   "dialog": "q038",
+   "turn": 0,
+   "user": "만 65세 이상인 분이 전화나 인터넷으로 가입한 경우 청약 철회가 안 되는 날짜 기준은 청약일로부터 며칠 초과인가요?",
+   "gold": "q038",
+   "sec": 7.7,
+   "error": null,
+   "tool_calls": [
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "만 65세 이상 전화 또는 인터넷으로 가입한 경우 청약 철회 가능 기간 청약일로부터 며칠 초과 시 철회 불가",
+      "section": "자동"
+     },
+     "result_ids": [
+      "c00063",
+      "c01349",
+      "c00204",
+      "c00210",
+      "c00008"
+     ]
+    }
+   ],
+   "usage": {
+    "input_tokens": 4,
+    "output_tokens": 983,
+    "cache_read_input_tokens": 7726,
+    "cache_creation_input_tokens": 3590,
+    "answer_cache_hit": false
+   },
+   "answer": "만 65세 이상인 계약자가 전화·인터넷 등 통신수단으로 체결한 계약이라면, 청약일로부터 45일을 초과한 경우 청약을 철회할 수 없습니다. 일반 계약은 30일이 기준입니다. 청약철회 가능 기간은 보험증권을 받은 날부터 15일 이내이며, 그 기간이 청약한 날부터 30일(통신판매 65세 이상은 45일)을 넘으면 청약한 날부터 30일(또는 45일)까지로 제한됩니다[1][2]. 철회하면 회사는 접수일로부터 3영업일 이내에 납입 보험료를 돌려드립니다[3]. 실제 철회 가능 여부는 청약일과 증권 수령일에 따라 달라지므로 확인이 필요합니다.",
+   "answer_type": "answered",
+   "citations": [
+    {
+     "chunk_id": "c00204",
+     "quote": "청약한 날부터 30일(만 65세 이상인 계약자가 체결한 통신판매계약의 경우에는 45일로 합니다)이 초과된 계약은 청약을 철회할 수 없습니다.",
+     "status": "exact",
+     "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)",
+     "title": "제17조 청약의 철회",
+     "pages": [
+      56,
+      57,
+      58
+     ],
+     "text": ""
+    },
+    {
+     "chunk_id": "c01349",
+     "quote": "※ [사례2] 부분에서 “30일”은 만 65세 이상인 계약자가 체결한 통신판매계약의 경우에는 “45일”로 합니다.",
+     "status": "exact",
+     "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)",
+     "title": "제17조 청약의 철회 [용어설명]",
+     "pages": [
+      57
+     ],
+     "text": ""
+    },
+    {
+     "chunk_id": "c00204",
+     "quote": "계약자가 청약을 철회한 때에는 회사는 청약의 철회를 접수한 날부터 3영업일 이내에 납입한 보험료를 돌려드리며",
+     "status": "exact",
+     "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)",
+     "title": "제17조 청약의 철회",
+     "pages": [
+      56,
+      57,
+      58
+     ],
+     "text": ""
+    }
+   ],
+   "cite_valid": 1.0,
+   "base_hit": true,
+   "retr_hit": true,
+   "cite_hit": true
+  },
+  {
+   "dialog": "q041",
+   "turn": 0,
+   "user": "만기에 새 계약으로 넘어가지 못하는 상황은 구체적으로 어떤 때인가요?",
+   "gold": "q041",
+   "sec": 10.3,
+   "error": null,
+   "tool_calls": [
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "만기에 갱신 또는 새 계약으로 넘어가지 못하는 경우 (갱신 거절, 계속 보장 불가 사유)",
+      "section": "자동"
+     },
+     "result_ids": [
+      "c00221",
+      "c00200",
+      "c00072",
+      "c00386",
+      "c00224"
+     ]
+    },
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "계약 갱신 시 갱신이 되지 않는 조건과 갱신 거절 사유",
+      "section": "주계약(ThePride신한우리아이치아보험PlusIII)"
+     },
+     "result_ids": []
+    }
+   ],
+   "usage": {
+    "input_tokens": 4,
+    "output_tokens": 1641,
+    "cache_read_input_tokens": 7699,
+    "cache_creation_input_tokens": 4233,
+    "answer_cache_hit": false
+   },
+   "answer": "만기가 되었을 때 계약이 갱신되지 않는 경우는 크게 세 가지입니다. 첫째, 피보험자가 80세 계약해당일에 도달해 이 계약의 보험기간 만료일이 최종갱신계약의 만료일과 같아진 경우에는 더 이상 갱신할 수 없습니다. 둘째, 계약이 이미 소멸(해지 등)된 경우에도 갱신되지 않습니다. 셋째, 계약자가 보험기간 만료일 15일 전까지 계속 유지하지 않겠다고 회사에 통지하지 않으면 자동 갱신되지만, 납입최고(독촉) 기간 안에 갱신 전 계약의 보험료와 갱신계약의 제1회 보험료를 내지 않으면 갱신되지 않습니다. 실제 적용 여부는 해당 시점의 계약 상태에 따라 달라지니 정확한 확인은 회사에 문의하시기 바랍니다.",
+   "answer_type": "answered",
+   "citations": [
+    {
+     "chunk_id": "c00224",
+     "quote": "⑤ 제2항에도 불구하고 다음 중 어느 한 가지에 해당하는 경우에는 이 계약을 갱신할 수 없습니다. 1. 이 계약의 보험기간 만료일이 제3항에서 정한 최종갱신계약의 보험기간 만료일과 같은 경우 2. 제23조(계약의 소멸)에 따라 이 계약이 소멸된 경우",
+     "status": "exact",
+     "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)",
+     "title": "제21조 계약의 보험기간 및 갱신",
+     "pages": [
+      61,
+      62
+     ],
+     "text": ""
+    },
+    {
+     "chunk_id": "c00221",
+     "quote": "③ 최종갱신계약의 보험기간 만료일은 피보험자의 80세 계약해당일로 합니다.",
+     "status": "exact",
+     "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)",
+     "title": "제21조 계약의 보험기간 및 갱신",
+     "pages": [
+      61,
+      62
+     ],
+     "text": ""
+    },
+    {
+     "chunk_id": "c00221",
+     "quote": "계약자가 이 계약의 보험기간 만료일 15일 전까지 이 계약을 계속 유지하지 않는다는 뜻을 회사에 통지하지 않으면, 이 계약은 갱신되어 계속 유지되는 것으로 합니다. 다만, 제27조[보험료의 납입이 연체되는 경우 납입최고(독촉)와 계약의 해지]에서 정한 납입최고(독촉)기간 내에 갱신전 계약의 보험료 및 갱신계약의 제1회 보험료를 납입하지 않으면 이 계약은 갱신되지 않습니다.",
+     "status": "exact",
+     "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)",
+     "title": "제21조 계약의 보험기간 및 갱신",
+     "pages": [
+      61,
+      62
+     ],
+     "text": ""
+    }
+   ],
+   "cite_valid": 1.0,
+   "base_hit": true,
+   "retr_hit": true,
+   "cite_hit": true
+  },
+  {
+   "dialog": "q049",
+   "turn": 0,
+   "user": "환자가 연명치료를 중단하기로 한 경우에도 끝까지 해줘야 하는 처치에는 어떤 것들이 있나요?",
+   "gold": "q049",
+   "sec": 9.4,
+   "error": null,
+   "tool_calls": [
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "환자가 연명치료를 중단한 경우에도 계속 시행해야 하는 처치",
+      "section": "자동"
+     },
+     "result_ids": [
+      "c00969",
+      "c00705",
+      "c00399",
+      "c00231",
+      "c00537"
+     ]
+    }
+   ],
+   "usage": {
+    "input_tokens": 4,
+    "output_tokens": 1259,
+    "cache_read_input_tokens": 7712,
+    "cache_creation_input_tokens": 3523,
+    "answer_cache_hit": false
+   },
+   "answer": "연명의료를 중단하더라도 계속 시행해야 하는 처치는 통증 완화를 위한 의료행위, 영양분 공급, 물 공급, 산소의 단순 공급입니다. 이는 약관 별첨1에 인용된 「호스피스·완화의료 및 임종과정에 있는 환자의 연명의료 결정에 관한 법률」 제19조 제2항의 내용입니다[1]. 이 조항은 이 처치들을 \"시행하지 아니하거나 중단되어서는 아니 된다\"고 정하고 있습니다. 다만 이 내용은 보험 약관이 아닌 법령 인용이므로, 보험금 지급 여부와는 별개입니다. 보험금 지급과 관련해서는 연명의료중단 결정과 관계없이 지급 조건은 해당 조항에 따른다는 내용이 확인됩니다[2].",
+   "answer_type": "partial",
+   "citations": [
+    {
+     "chunk_id": "c00969",
+     "quote": "연명의료중단등결정 이행 시 통증 완화를 위한 의료행위와 영양분 공급, 물 공급, 산소의 단순 공급은 시행하지 아니하거나 중단되어서는 아니 된다.",
+     "status": "exact",
+     "section": "[별첨1] 법 관련 인용 조문",
+     "title": "「연명의료중단등결정 및 그 이행」",
+     "pages": [
+      241
+     ],
+     "text": ""
+    },
+    {
+     "chunk_id": "c00231",
+     "quote": "「호스피스·완화의료 및 임종과정에 있는 환자의 연명의료 결정에 관한 법률」에 따른 「연명의료중단등결정 및 그 이행」과 관계없이 지급금은 제2항에 해당하는 경우 해당 조항에 따라 지급합니다.",
+     "status": "exact",
+     "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)",
+     "title": "제23조 계약의 소멸",
+     "pages": [
+      63,
+      64,
+      65
+     ],
+     "text": ""
+    }
+   ],
+   "cite_valid": 1.0,
+   "base_hit": true,
+   "retr_hit": true,
+   "cite_hit": true
+  },
+  {
+   "dialog": "q057",
+   "turn": 0,
+   "user": "보험 때문에 법정 싸움이 생기면 어느 동네 법원에서 하나요?",
+   "gold": "q057",
+   "sec": 16.7,
+   "error": null,
+   "tool_calls": [
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "보험계약에 관한 소송의 관할 법원은 어디인가 (보험계약자 주소지 관할 법원)",
+      "section": "자동"
+     },
+     "result_ids": [
+      "c00274",
+      "c00031",
+      "c00937",
+      "c00965",
+      "c00067"
+     ]
+    },
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "보험 분쟁 소송 관할 합의 법원 지정",
+      "section": "자동"
+     },
+     "result_ids": [
+      "c00274",
+      "c00030",
+      "c00273",
+      "c01362",
+      "c00184"
+     ]
+    }
+   ],
+   "usage": {
+    "input_tokens": 4,
+    "output_tokens": 1016,
+    "cache_read_input_tokens": 7693,
+    "cache_creation_input_tokens": 5277,
+    "answer_cache_hit": false
+   },
+   "answer": "이 보험계약에 관한 소송과 민사조정은 '계약자의 주소지를 관할하는 법원'에서 하는 것이 원칙입니다. 다만 회사와 계약자가 합의하면 다른 법원으로 정할 수 있습니다[1]. 즉 \"어느 동네 법원\"인지는 계약자(보험료를 내고 계약을 맺은 분)가 사는 곳 기준으로 정해집니다. 구체적으로 어느 법원에서 재판을 하게 될지는 사건과 계약 내용에 따라 달라질 수 있어 개별 상황은 전문가와 확인하시는 것이 안전합니다. 참고로 소송 전에 금융감독원장에게 분쟁 조정을 신청할 수도 있습니다[2].",
+   "answer_type": "answered",
+   "citations": [
+    {
+     "chunk_id": "c00274",
+     "quote": "이 계약에 관한 소송 및 민사조정 계약자의 주소지를 관할하는 법원으로 합니다. 다만, 회사와 계약자가 합의하여 관할법원을 달리 정할 수 있습니다.",
+     "status": "exact",
+     "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)",
+     "title": "제37조 관할법원",
+     "pages": [
+      74
+     ],
+     "text": ""
+    },
+    {
+     "chunk_id": "c00273",
+     "quote": "계약에 관하여 분쟁이 있는 경우 분쟁 당사자 또는 기타 이해관계인과 회사는 금융감독원장에게 조정을 신청할 수 있으며",
+     "status": "exact",
+     "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)",
+     "title": "제36조 분쟁의 조정",
+     "pages": [
+      74
+     ],
+     "text": ""
+    }
+   ],
+   "cite_valid": 1.0,
+   "base_hit": true,
+   "retr_hit": true,
+   "cite_hit": true
+  },
+  {
+   "dialog": "q065",
+   "turn": 0,
+   "user": "금융회사가 계약을 잘못 팔았다며 해지를 요구하면 보험사는 며칠 안에 받아들일지 답해야 하나요?",
+   "gold": "q065",
+   "sec": 12.9,
+   "error": null,
+   "tool_calls": [
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "금융회사가 계약을 잘못 판매한 경우 보험사가 계약 해지 요구를 며칠 안에 회신하거나 처리하는지",
+      "section": "자동"
+     },
+     "result_ids": [
+      "c00996",
+      "c00267",
+      "c00063",
+      "c00203",
+      "c01351"
+     ]
+    },
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "계약 체결 과정의 불완전판매 또는 모집 과정 잘못으로 인한 계약 취소 또는 해지 요청 처리 기한",
+      "section": "자동"
+     },
+     "result_ids": [
+      "c00267",
+      "c00996",
+      "c00210",
+      "c00064",
+      "c00213"
+     ]
+    }
+   ],
+   "usage": {
+    "input_tokens": 4,
+    "output_tokens": 1198,
+    "cache_read_input_tokens": 7714,
+    "cache_creation_input_tokens": 6646,
+    "answer_cache_hit": false
+   },
+   "answer": "네, 약관에 따르면 보험사는 해지 요구를 받은 날부터 10일 이내에 수락 여부를 계약자에게 통지해야 합니다. 거절하는 경우에는 거절 사유도 함께 알려야 합니다[1]. 해지를 요구할 수 있는 기간은 계약체결일부터 5년 이내이며, 위반 사실을 안 날부터 1년 이내에 계약해지요구서에 증빙서류를 첨부해 요구해야 합니다[2]. 보험사가 정당한 사유 없이 요구를 따르지 않으면 계약자는 직접 해지할 수 있고, 이때 해약환급금을 받게 됩니다[2]. 다만 실제 수락 여부와 환급 금액은 심사 결과에 따라 달라질 수 있습니다.",
+   "answer_type": "answered",
+   "citations": [
+    {
+     "chunk_id": "c00267",
+     "quote": "회사는 해지요구를 받은 날부터 10일 이내에 수락여부를 계약자에 통지하여야 하며, 거절할 때에는 거절 사유를 함께 통지하여야 합니다.",
+     "status": "exact",
+     "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)",
+     "title": "제30조의2 위법계약의 해지",
+     "pages": [
+      71
+     ],
+     "text": ""
+    },
+    {
+     "chunk_id": "c00267",
+     "quote": "계약체결일부터 5년 이내의 범위에서 계약자가 위반사항을 안 날부터 1년 이내에 계약해지요구서에 증빙서류를 첨부하여 위법계약의 해지를 요구할 수 있습니다.",
+     "status": "exact",
+     "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)",
+     "title": "제30조의2 위법계약의 해지",
+     "pages": [
+      71
+     ],
+     "text": ""
+    }
+   ],
+   "cite_valid": 1.0,
+   "base_hit": true,
+   "retr_hit": true,
+   "cite_hit": true
+  },
+  {
+   "dialog": "q067",
+   "turn": 0,
+   "user": "건강검진 없이 가입하는 방식에서 실제로 검진을 안 받은 채 사고가 났으면 보장이 안 되나요? 사고 종류에 따라 다른가요?",
+   "gold": "q067",
+   "sec": 18.8,
+   "error": null,
+   "tool_calls": [
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "건강검진 없이 가입하는 경우 계약 전 검진을 받지 않았을 때 사고 보장 여부",
+      "section": "자동"
+     },
+     "result_ids": [
+      "c00081",
+      "c00235",
+      "c00198",
+      "c00238",
+      "c00842"
+     ]
+    },
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "건강검진 없이 가입 시 보험금 지급 제한 사고 종류별 면책 또는 보장 차이",
+      "section": "자동"
+     },
+     "result_ids": [
+      "c00840",
+      "c00842",
+      "c00054",
+      "c01088",
+      "c00082"
+     ]
+    }
+   ],
+   "usage": {
+    "input_tokens": 6,
+    "output_tokens": 3501,
+    "cache_read_input_tokens": 17653,
+    "cache_creation_input_tokens": 8661,
+    "answer_cache_hit": false
+   },
+   "answer": "약관에는 '진단계약'(건강진단을 받아야 하는 계약)에서 진단을 받지 않은 경우에 대한 규정이 있고, 사고 종류에 따라 결과가 다릅니다. 진단을 받지 않으면 질병으로 인한 보험금 지급사유는 보장하지 않는 것이 원칙이지만, 재해(사고)로 보험금 지급사유가 생기면 보장합니다[1]. 다만 이 규정은 진단계약에 대한 것이며, 건강검진 없이 가입하는 계약에도 그대로 적용되는지는 약관에서 명확히 확인되지 않습니다. 또한 승낙 전 사고는 계약 전 알릴 의무 위반 여부 등 다른 조건에 따라 달라질 수 있으므로, 실제 지급 여부는 심사 결과에 따라 결정됩니다[2]. 정확한 판단을 위해 가입하신 계약이 진단계약인지 확인이 필요합니다.",
+   "answer_type": "partial",
+   "citations": [
+    {
+     "chunk_id": "c00238",
+     "quote": "진단계약에서 보험금 지급사유가 발생할 때까지 진단을 받지 않은 경우. 다만, 진단계약에서 진단을 받지 않은 경우라도 재해로 보험금 지급사유가 발생하는 경우에는 보장을 해드립니다.",
+     "status": "exact",
+     "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)",
+     "title": "제24조 제1회 보험료 및 회사의 보장개시",
+     "pages": [
+      65,
+      66,
+      67
+     ],
+     "text": ""
+    },
+    {
+     "chunk_id": "c00198",
+     "quote": "회사는 계약의 청약을 받고 제1회 보험료를 받은 경우에 건강진단을 받지 않는 계약은 청약일, 진단계약은 진단일(재진단의 경우에는 최종 진단일)부터 30일 이내에 승낙 또는 거절하여야 하며",
+     "status": "exact",
+     "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)",
+     "title": "제16조 보험계약의 성립",
+     "pages": [
+      55,
+      56
+     ],
+     "text": ""
+    }
+   ],
+   "cite_valid": 1.0,
+   "base_hit": false,
+   "retr_hit": true,
+   "cite_hit": true
+  },
+  {
+   "dialog": "q081",
+   "turn": 0,
+   "user": "치료가 끝난 뒤 일시적으로만 나타나는 장해가 5년 이상 가면 지급률을 어떻게 잡나요?",
+   "gold": "q081",
+   "sec": 8.8,
+   "error": null,
+   "tool_calls": [
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "치료가 끝난 뒤 일시적으로만 나타나는 장해가 5년 이상 지속될 때 장해 지급률 산정 기준",
+      "section": "자동"
+     },
+     "result_ids": [
+      "c00138",
+      "c00135",
+      "c01093",
+      "c00342",
+      "c00472"
+     ]
+    },
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "일시적 장해 5년 이상 지속 시 영구장해로 보는 지급률 판정 기준",
+      "section": "[별첨2] 장해분류표"
+     },
+     "result_ids": [
+      "c01092",
+      "c01256",
+      "c01159",
+      "c01294",
+      "c01224"
+     ]
+    }
+   ],
+   "usage": {
+    "input_tokens": 4,
+    "output_tokens": 1097,
+    "cache_read_input_tokens": 7711,
+    "cache_creation_input_tokens": 6361,
+    "answer_cache_hit": false
+   },
+   "answer": "치료가 끝난 뒤 영구히 고정되지는 않았지만 한시적으로 나타나는 장해(한시장해)가 그 기간이 5년 이상이면, 해당 장해지급률의 20%를 한시장해의 장해지급률로 정합니다. 예를 들어 원래 장해지급률이 50%라면 10%로 계산됩니다. 이 규정은 주계약 제4조와 장해분류표 '장해의 정의'에 있으며, 보철·크라운 등 특약의 보험금 지급 규정에도 같은 내용이 있습니다. 치료 종결 후 악화된 상태가 보장 기간 내에 확인되면 악화된 장해상태를 기준으로 다시 정해지므로 실제 지급액은 심사 결과에 따라 달라질 수 있습니다.",
+   "answer_type": "answered",
+   "citations": [
+    {
+     "chunk_id": "c00138",
+     "quote": "치료 종결 후 한시적으로 나타나는 장해(이하 “한시장해”라 합니다)에 대하여는 그 기간이 5년 이상인 경우 해당 장해지급률의 20%를 한시장해의 장해지급률로 정합니다.",
+     "status": "exact",
+     "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)",
+     "title": "제4조  보험금 지급에 관한 세부규정",
+     "pages": [
+      41,
+      42,
+      43,
+      44,
+      45
+     ],
+     "text": ""
+    },
+    {
+     "chunk_id": "c01093",
+     "quote": "5) 위 4)에 따라 장해지급률이 결정되었으나 그 이후 보장받을 수 있는 기간(계약의 효력이 없어진 경우에는 보험기간이 10년 이상인 계약은 상해 발생일 또는 질병의 진단확정일부터 2년 이내로 하고",
+     "status": "exact",
+     "section": "[별첨2] 장해분류표",
+     "title": "1. 장해의 정의",
+     "pages": [
+      265
+     ],
+     "text": ""
+    }
+   ],
+   "cite_valid": 1.0,
+   "base_hit": true,
+   "retr_hit": true,
+   "cite_hit": true
+  },
+  {
+   "dialog": "q089",
+   "turn": 0,
+   "user": "약관 내용이 궁금한데 잘 모르겠으면 어디로 문의하면 되나요?",
+   "gold": "q089",
+   "sec": 8.3,
+   "error": null,
+   "tool_calls": [
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "약관 내용에 대해 문의할 수 있는 고객센터 또는 연락처 안내",
+      "section": "자동"
+     },
+     "result_ids": [
+      "c00044",
+      "c00017",
+      "c00011",
+      "c00082",
+      "c00022"
+     ]
+    },
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "보험약관 설명 및 상담 문의 방법 회사 연락처",
+      "section": "안내자료(주계약 약관 앞부분)"
+     },
+     "result_ids": [
+      "c00045",
+      "c00082",
+      "c00037",
+      "c00022",
+      "c00079"
+     ]
+    }
+   ],
+   "usage": {
+    "input_tokens": 4,
+    "output_tokens": 1037,
+    "cache_read_input_tokens": 7695,
+    "cache_creation_input_tokens": 5957,
+    "answer_cache_hit": false
+   },
+   "answer": "약관 내용이 어려우시면 신한라이프 고객 콜센터(1588-5580)로 문의하시면 됩니다. 약관 안내 자료에도 기타 문의사항은 당사 홈페이지(www.shinhanlife.co.kr) 또는 고객 콜센터(1588-5580)로 하라고 나와 있습니다[1]. 보험금 청구 절차나 구비서류도 콜센터 또는 담당 설계사에게 문의하면 자세히 안내받을 수 있습니다[2]. 약관 본문 중 어려운 보험용어는 약관 뒤쪽의 '용어해설'(295쪽)을 먼저 참고하시면 이해에 도움이 됩니다[3].",
+   "answer_type": "answered",
+   "citations": [
+    {
+     "chunk_id": "c00044",
+     "quote": "기타 문의사항은 당사 홈페이지(www.shinhanlife.co.kr), 고객 콜센터(1588-5580)로 문의 가능",
+     "status": "exact",
+     "section": "안내자료(주계약 약관 앞부분)",
+     "title": "14쪽",
+     "pages": [
+      14
+     ],
+     "text": ""
+    },
+    {
+     "chunk_id": "c00082",
+     "quote": "구비서류 및 청구절차는 콜센터(1588-5580) 또는 담당 설계사분께 문의하시면 자세히 안내받으실 수 있습니다.",
+     "status": "exact",
+     "section": "안내자료(주계약 약관 앞부분)",
+     "title": "30쪽",
+     "pages": [
+      30
+     ],
+     "text": ""
+    },
+    {
+     "chunk_id": "c00044",
+     "quote": "약관 내용 중 어려운 보험용어는 ‘용어해설’을 참고하시면 약관 이해에 도움이 됩니다. ➡ 용어 해설 P295",
+     "status": "exact",
+     "section": "안내자료(주계약 약관 앞부분)",
+     "title": "14쪽",
+     "pages": [
+      14
+     ],
+     "text": ""
+    }
+   ],
+   "cite_valid": 1.0,
+   "base_hit": true,
+   "retr_hit": true,
+   "cite_hit": true
+  },
+  {
+   "dialog": "q105",
+   "turn": 0,
+   "user": "빗장뼈나 갈비뼈, 어깨뼈에 뚜렷한 기형이 있다고 보려면 엑스선으로 측정한 각 변형이 몇 도 이상이어야 하나요?",
+   "gold": "q105",
+   "sec": 8.0,
+   "error": null,
+   "tool_calls": [
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "빗장뼈 갈비뼈 어깨뼈 기형 판정 엑스선 측정 각도 기준",
+      "section": "[별첨2] 장해분류표"
+     },
+     "result_ids": [
+      "c01196",
+      "c01172",
+      "c01254",
+      "c01174",
+      "c01187"
+     ]
+    },
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "빗장뼈 갈비뼈 어깨뼈 뚜렷한 기형 장해 판정 기준 각도",
+      "section": "자동"
+     },
+     "result_ids": [
+      "c01196",
+      "c01172",
+      "c01203",
+      "c01187",
+      "c01190"
+     ]
+    }
+   ],
+   "usage": {
+    "input_tokens": 4,
+    "output_tokens": 902,
+    "cache_read_input_tokens": 7734,
+    "cache_creation_input_tokens": 6698,
+    "answer_cache_hit": false
+   },
+   "answer": "약관에서는 빗장뼈(쇄골), 가슴뼈(흉골), 갈비뼈(늑골), 어깨뼈(견갑골)에 뚜렷한 기형이 남았다고 보려면 방사선 검사로 측정한 각(角) 변형이 20° 이상이어야 합니다. 이 네 부위는 약관에서 '체간골'로 같은 부위로 취급됩니다. 다만 실제 장해 지급 여부와 지급률은 심사 결과에 따라 달라질 수 있습니다.",
+   "answer_type": "answered",
+   "citations": [
+    {
+     "chunk_id": "c01196",
+     "quote": "‘빗장뼈(쇄골), 가슴뼈(흉골), 갈비뼈(늑골), 어깨뼈(견갑골)에 뚜렷한 기형이 남은 때’라 함은 방사선 검사로 측정한 각(角) 변형이 20° 이상인 경우를 말한다.",
+     "status": "exact",
+     "section": "[별첨2] 장해분류표",
+     "title": "7. 체간골의 장해",
+     "pages": [
+      276,
+      277
+     ],
+     "text": ""
+    }
+   ],
+   "cite_valid": 1.0,
+   "base_hit": true,
+   "retr_hit": true,
+   "cite_hit": true
+  },
+  {
+   "dialog": "q112",
+   "turn": 0,
+   "user": "대체휴일로 정한 날이 하필 토요일이면 그럼 언제 쉬어요?",
+   "gold": "q112",
+   "sec": 10.8,
+   "error": null,
+   "tool_calls": [
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "대체휴일이 토요일인 경우 휴일과 영업일의 정의",
+      "section": "자동"
+     },
+     "result_ids": [
+      "c00932",
+      "c00927",
+      "c00109",
+      "c01047",
+      "c00546"
+     ]
+    },
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "공휴일 대체공휴일 처리 기준 보험금 지급 기한",
+      "section": "자동"
+     },
+     "result_ids": [
+      "c00932",
+      "c00173",
+      "c00083",
+      "c00928",
+      "c00300"
+     ]
+    }
+   ],
+   "usage": {
+    "input_tokens": 4,
+    "output_tokens": 1438,
+    "cache_read_input_tokens": 7694,
+    "cache_creation_input_tokens": 6282,
+    "answer_cache_hit": false
+   },
+   "answer": "약관에 직장이나 개인의 휴무일을 정하는 내용은 없고, 「관공서의 공휴일에 관한 규정」 제3조에 따르면 대체공휴일이 토요일이면 그 다음의 첫 번째 비공휴일이 대체공휴일이 됩니다. 보통은 다음 월요일이 되는 셈입니다[1]. 약관에서는 이 날짜를 '영업일' 계산에 씁니다. 영업일은 토요일, 근로자의 날, 공휴일 및 대체공휴일을 뺀 날입니다[2]. 실제 휴무는 근무처의 규정을 따르세요.",
+   "answer_type": "partial",
+   "citations": [
+    {
+     "chunk_id": "c00932",
+     "quote": "③ 제1항 및 제2항에 따른 대체공휴일이 토요일인 경우에는 그 다음의 첫 번째 비공휴일을 대체공휴일로 한다.",
+     "status": "exact",
+     "section": "[별첨1] 법 관련 인용 조문",
+     "title": "5. 관공서의 공휴일에 관한 규정",
+     "pages": [
+      236,
+      237
+     ],
+     "text": ""
+    },
+    {
+     "chunk_id": "c00109",
+     "quote": "라. 영업일 : 회사가 영업점에서 정상적으로 영업하는 날을 말하며, 토요일, 근로자의 날, “관공서의 공휴일에 관한 규정”(<별첨1> 참조)에 따른 공휴일 및 대체공휴일을 제외합니다.",
+     "status": "exact",
+     "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)",
+     "title": "[치아치료 및 파노라마촬영 보장개시일 예시]",
+     "pages": [
+      36
+     ],
+     "text": ""
+    }
+   ],
+   "cite_valid": 1.0,
+   "base_hit": true,
+   "retr_hit": true,
+   "cite_hit": true
+  },
+  {
+   "dialog": "q114",
+   "turn": 0,
+   "user": "중간에 해약하면 낸 돈이 그대로 안 돌아올 수도 있다던데 왜 그런 거예요?",
+   "gold": "q114",
+   "sec": 9.4,
+   "error": null,
+   "tool_calls": [
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "중도해지 시 해약환급금이 납입한 보험료보다 적어질 수 있는 이유",
+      "section": "자동"
+     },
+     "result_ids": [
+      "c00060",
+      "c00061",
+      "c00077",
+      "c01353",
+      "c00892"
+     ]
+    },
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "해약환급금 계산 방법 및 해지 시 환급금 지급 기준",
+      "section": "자동"
+     },
+     "result_ids": [
+      "c01353",
+      "c00270",
+      "c00897",
+      "c00423",
+      "c00687"
+     ]
+    }
+   ],
+   "usage": {
+    "input_tokens": 4,
+    "output_tokens": 1021,
+    "cache_read_input_tokens": 7704,
+    "cache_creation_input_tokens": 5963,
+    "answer_cache_hit": false
+   },
+   "answer": "중도에 해지하면 해약환급금이 이미 낸 보험료보다 적거나 없을 수 있습니다. 약관에 따르면 납입한 보험료 중 위험보장을 위한 보험료, 계약체결비용, 계약관리비용을 뺀 나머지만 적립·운용되기 때문입니다. 즉 보장을 받는 데 쓰인 비용과 가입·관리 비용은 돌려받지 못하는 구조입니다[1]. 해약환급금은 산출방법서에 따라 계산되며, 해지 시 보험회사가 경과기간별 환급금표를 제공합니다[2]. 실제 환급금은 해지 시점에 따라 달라지므로 정확한 금액은 회사에 문의해 확인하시는 것이 좋습니다.",
+   "answer_type": "answered",
+   "citations": [
+    {
+     "chunk_id": "c00060",
+     "quote": "해약환급금은 이미 납입한 보험료보다 적거나 없을 수 있습니다.* 납입한 보험료 중 위험보장을 위한 보험료, 계약체결비용 및 계약관리비용을 차감한 후 운용․적립되기 때문입니다.",
+     "status": "exact",
+     "section": "안내자료(주계약 약관 앞부분)",
+     "title": "20쪽",
+     "pages": [
+      20
+     ],
+     "text": ""
+    },
+    {
+     "chunk_id": "c00270",
+     "quote": "이 약관에 따른 해약환급금은 이 계약의 산출방법서에 따라 계산합니다.",
+     "status": "exact",
+     "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)",
+     "title": "제33조 해약환급금",
+     "pages": [
+      73
+     ],
+     "text": ""
+    }
+   ],
+   "cite_valid": 1.0,
+   "base_hit": true,
+   "retr_hit": true,
+   "cite_hit": true
+  },
+  {
+   "dialog": "q121",
+   "turn": 0,
+   "user": "가입한 보험을 증권 받은 뒤 되돌릴 수 있다는데, 보장 기간이 짧거나 특정 계약자가 맺은 경우에도 가능한가요?",
+   "gold": "q121",
+   "sec": 9.5,
+   "error": null,
+   "tool_calls": [
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "보험증권을 받은 날부터 일정 기간 내 청약 철회 가능 여부와 보험기간이 짧거나 계약자가 특정인인 경우 청약 철회 적용",
+      "section": "자동"
+     },
+     "result_ids": [
+      "c00203",
+      "c00062",
+      "c01351",
+      "c00205",
+      "c00199"
+     ]
+    },
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "청약철회 기간 보험증권 수령일로부터 며칠 이내 청약을 철회할 수 있다",
+      "section": "주계약(ThePride신한우리아이치아보험PlusIII)"
+     },
+     "result_ids": []
+    }
+   ],
+   "usage": {
+    "input_tokens": 4,
+    "output_tokens": 1284,
+    "cache_read_input_tokens": 7726,
+    "cache_creation_input_tokens": 4108,
+    "answer_cache_hit": false
+   },
+   "answer": "결론부터 말하면, 보험증권을 받은 날부터 15일 이내라도 보장 기간이 짧거나 계약자가 전문금융소비자인 경우에는 청약을 철회할 수 없습니다. 보험기간이 90일 이내인 계약은 철회가 안 되고, 전문금융소비자(국가, 금융회사, 주권상장법인 등)가 체결한 계약도 마찬가지입니다[1]. 또한 청약한 날부터 30일(만 65세 이상 계약자의 통신판매계약은 45일)이 지난 계약도 철회할 수 없습니다[1]. 철회는 전화나 서면, 전자우편, 문자 등으로 의사를 발송한 때 효력이 생기며, 회사는 접수일부터 3영업일 이내에 납입한 보험료를 돌려줍니다[2]. 실제 가능 여부는 가입 내용에 따라 달라지니 증권의 보험기간과 계약자 구분을 확인해 주세요.",
+   "answer_type": "answered",
+   "citations": [
+    {
+     "chunk_id": "c00203",
+     "quote": "계약자는 보험증권을 받은 날부터 15일 이내에 그 청약을 철회할 수 있습니다. 다만, 보험기간이 90일 이내인 계약 또는 전문금융소비자가 체결한 계약은 청약을 철회할 수 없습니다.",
+     "status": "exact",
+     "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)",
+     "title": "제17조 청약의 철회",
+     "pages": [
+      56,
+      57,
+      58
+     ],
+     "text": ""
+    },
+    {
+     "chunk_id": "c00205",
+     "quote": "계약자가 청약을 철회한 때에는 회사는 청약의 철회를 접수한 날부터 3영업일 이내에 납입한 보험료를 돌려드리며",
+     "status": "exact",
+     "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)",
+     "title": "제17조 청약의 철회",
+     "pages": [
+      56,
+      57,
+      58
+     ],
+     "text": ""
+    }
+   ],
+   "cite_valid": 1.0,
+   "base_hit": true,
+   "retr_hit": true,
+   "cite_hit": true
+  },
+  {
+   "dialog": "q129",
+   "turn": 0,
+   "user": "갱신한 뒤 장해 합계가 절반 이상이 됐는데 예전에 면제받았던 원인과 같다면 보험료 납입이 면제되나요?",
+   "gold": "q129",
+   "sec": 7.5,
+   "error": null,
+   "tool_calls": [
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "ThePride신한우리아이치아보험PlusIII 갱신 후 장해 합계가 절반 이상이 되어 보험료 납입이 면제되는 조건",
+      "section": "주계약(ThePride신한우리아이치아보험PlusIII)"
+     },
+     "result_ids": []
+    },
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "보험료 납입 면제 장해 합계 50% 이상 동일 원인 면제받은 경우"
+     },
+     "result_ids": [
+      "c00128",
+      "c00288",
+      "c00285",
+      "c00331",
+      "c00460"
+     ]
+    }
+   ],
+   "usage": {
+    "input_tokens": 4,
+    "output_tokens": 896,
+    "cache_read_input_tokens": 7719,
+    "cache_creation_input_tokens": 4220,
+    "answer_cache_hit": false
+   },
+   "answer": "아니요, 이 경우에는 보험료 납입이 면제되지 않습니다. 갱신계약에서 여러 신체부위의 장해지급률을 더하여 50% 이상인 장해상태가 된 원인이, 최초계약의 보장개시일 이후 이미 보험료 납입을 면제받은 장해상태의 원인과 같으면 면제하지 않는다고 약관에 정해져 있습니다[1]. 다만 장해 원인이 다르다면 요건을 충족할 때 면제 대상이 될 수 있고, 실제 지급 여부는 심사 결과에 따라 달라질 수 있습니다.",
+   "answer_type": "answered",
+   "citations": [
+    {
+     "chunk_id": "c00128",
+     "quote": "※ 갱신계약에서 피보험자가 여러 신체부위의 장해지급률을 더하여 50%이상인 장해상태가 된 원인이 최초계약의 보장개시일 이후 이미 보험료의 납입을 면제한 장해상태가 된 원인과 동일한 경우",
+     "status": "exact",
+     "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)",
+     "title": "제4조  보험금 지급에 관한 세부규정",
+     "pages": [
+      41,
+      42,
+      43,
+      44,
+      45
+     ],
+     "text": ""
+    }
+   ],
+   "cite_valid": 1.0,
+   "base_hit": true,
+   "retr_hit": true,
+   "cite_hit": true
+  },
+  {
+   "dialog": "q133",
+   "turn": 0,
+   "user": "가입자가 세상을 떠나면 이 계약은 어떻게 되고 쌓인 돈은 어떻게 처리되나요?",
+   "gold": "q133",
+   "sec": 9.2,
+   "error": null,
+   "tool_calls": [
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "피보험자가 사망한 경우 계약의 효력과 해지환급금 처리 방법",
+      "section": "자동"
+     },
+     "result_ids": [
+      "c00227",
+      "c00395",
+      "c00533",
+      "c00696",
+      "c00393"
+     ]
+    },
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "피보험자 사망 시 보험계약이 소멸되는 조건과 적립금 또는 해지환급금 지급",
+      "section": "주계약(ThePride신한우리아이치아보험PlusIII)"
+     },
+     "result_ids": []
+    }
+   ],
+   "usage": {
+    "input_tokens": 4,
+    "output_tokens": 1392,
+    "cache_read_input_tokens": 7707,
+    "cache_creation_input_tokens": 4204,
+    "answer_cache_hit": false
+   },
+   "answer": "피보험자가 보험기간 중 사망하면 이 계약은 그 시점부터 효력이 없어 소멸합니다[1]. 이때 회사가 적립해 둔 사망 당시의 계약자적립액(쌓인 적립금)은 계약자에게 지급합니다[1]. 적립액의 금액은 약관이 정한 '보험료 및 해약환급금 산출방법서'에 따라 정해지므로 실제 금액은 계약 상황에 따라 달라집니다. 보철·크라운·임플란트 등 치아 관련 특약도 피보험자가 특약 보험기간 중 사망하면 같은 방식으로 사망 당시 계약자적립액을 계약자에게 지급하고 효력이 없어집니다[2]. 지급 청구 시에는 계약자가 관련 서류를 제출해야 합니다[1].",
+   "answer_type": "answered",
+   "citations": [
+    {
+     "chunk_id": "c00227",
+     "quote": "보험기간 중 피보험자가 사망한 경우 ② 제1항 제1호의 경우에는 “보험료 및 해약환급금 산출방법서”(이하 “산출방법서”라 합니다)에서 정하는 바에 따라 회사가 적립한 사망당시의 계약자적립액을 계약자에게 지급하며, 이 계약은 그때부터 효력이 없습니다.",
+     "status": "approx",
+     "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)",
+     "title": "제23조 계약의 소멸",
+     "pages": [
+      63,
+      64,
+      65
+     ],
+     "text": ""
+    },
+    {
+     "chunk_id": "c00393",
+     "quote": "이 특약의 피보험자가 특약보험기간 중 사망한 경우에는 이 특약의 “보험료 및 해약환급금 산출방법서”(이하 “산출방법서”라 합니다)에서 정하는 바에 따라 회사가 적립한 사망 당시의 계약자적립액을 계약자에게 지급하며, 이 특약은 그때부터 효력이 없습니다.",
+     "status": "exact",
+     "section": "보철치료보장특약A10",
+     "title": "제17조 특약의 소멸",
+     "pages": [
+      104,
+      105
+     ],
+     "text": ""
+    }
+   ],
+   "cite_valid": 1.0,
+   "base_hit": true,
+   "retr_hit": true,
+   "cite_hit": true
+  },
+  {
+   "dialog": "q138",
+   "turn": 0,
+   "user": "이 보험은 몇 년 뒤 다시 이어갈 때 내는 돈이 지금과 달라질 수 있나요?",
+   "gold": "q138",
+   "sec": 8.5,
+   "error": null,
+   "tool_calls": [
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "갱신형 보험에서 갱신 시점에 보험료가 변경되어 달라질 수 있는 내용",
+      "section": "자동"
+     },
+     "result_ids": [
+      "c00060",
+      "c00052",
+      "c00223",
+      "c00102",
+      "c00215"
+     ]
+    },
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "갱신 시 보험료 인상 및 갱신 후 보험료 계산 방법",
+      "section": "주계약(ThePride신한우리아이치아보험PlusIII)"
+     },
+     "result_ids": []
+    }
+   ],
+   "usage": {
+    "input_tokens": 4,
+    "output_tokens": 1308,
+    "cache_read_input_tokens": 7705,
+    "cache_creation_input_tokens": 4077,
+    "answer_cache_hit": false
+   },
+   "answer": "네, 달라질 수 있습니다. 이 보험은 갱신형이라 갱신할 때마다 연령의 증가, 위험률 변동 등으로 보험료가 인상될 수 있습니다[1]. 갱신계약의 보험료는 갱신 시점의 나이와 보험료 산출 기초율을 적용해 계산하므로 변동될 수 있습니다[2]. 또한 갱신 시 보험료가 인상될 수 있는 계약에는 주계약과 보철·크라운·특정임플란트치조골이식술치료 특약이 포함됩니다[1]. 갱신은 피보험자의 80세 계약해당일까지 이루어지며, 갱신 전 보험료와 갱신계약 제1회 보험료를 납입기간 내에 내지 않으면 갱신되지 않습니다[2]. 정확한 갱신 보험료는 갱신 시점의 나이와 기초율에 따라 정해지므로 실제 금액은 그때 안내를 받아 확인하시기 바랍니다.",
+   "answer_type": "answered",
+   "citations": [
+    {
+     "chunk_id": "c00060",
+     "quote": "갱신형 계약은 갱신할 때 마다 연령의 증가, 위험률 변동 등으로 보험료가 인상될 수 있으니 주의하시기 바랍니다.",
+     "status": "exact",
+     "section": "안내자료(주계약 약관 앞부분)",
+     "title": "20쪽",
+     "pages": [
+      20
+     ],
+     "text": ""
+    },
+    {
+     "chunk_id": "c00223",
+     "quote": "갱신계약의 보험료, 계약자적립액 및 해약환급금은 갱신시점의 나이 및 보험료 산출에 관한 기초율을 적용하여 계산하므로 변동될 수 있습니다.",
+     "status": "exact",
+     "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)",
+     "title": "제21조 계약의 보험기간 및 갱신",
+     "pages": [
+      61,
+      62
+     ],
+     "text": ""
+    }
+   ],
+   "cite_valid": 1.0,
+   "base_hit": true,
+   "retr_hit": true,
+   "cite_hit": true
+  },
+  {
+   "dialog": "q139",
+   "turn": 0,
+   "user": "약관 문장이 헷갈려서 해석이 갈릴 땐 누구 쪽으로 봐주나요?",
+   "gold": "q139",
+   "sec": 8.8,
+   "error": null,
+   "tool_calls": [
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "보험 약관 문구 해석이 다를 때 고객에게 유리하게 해석한다는 규정",
+      "section": "자동"
+     },
+     "result_ids": [
+      "c00276",
+      "c00277",
+      "c01362",
+      "c00045",
+      "c00075"
+     ]
+    },
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "약관의 뜻이 불분명한 경우 계약자 또는 피보험자에게 유리하게 해석한다",
+      "section": "자동"
+     },
+     "result_ids": [
+      "c00276",
+      "c00277",
+      "c00211",
+      "c00184",
+      "c00070"
+     ]
+    }
+   ],
+   "usage": {
+    "input_tokens": 4,
+    "output_tokens": 937,
+    "cache_read_input_tokens": 7700,
+    "cache_creation_input_tokens": 5468,
+    "answer_cache_hit": false
+   },
+   "answer": "약관의 뜻이 명백하지 않아 해석이 갈릴 때는 계약자에게 유리하게 해석합니다. 회사는 신의성실의 원칙에 따라 공정하게 해석하고 계약자에 따라 다르게 해석하지 않습니다[1]. 또한 보험금을 지급하지 않는 사유처럼 계약자나 피보험자에게 불리한 내용은 확대해서 해석하지 않습니다[1]. 다만 실제 보험금 지급 여부는 심사 결과에 따라 달라질 수 있으니, 구체적인 사안은 고객센터(1588-5580)로 확인하시는 것이 좋습니다[2].",
+   "answer_type": "answered",
+   "citations": [
+    {
+     "chunk_id": "c00276",
+     "quote": "회사는 약관의 뜻이 명백하지 않은 경우에는 계약자에게 유리하게 해석합니다.",
+     "status": "exact",
+     "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)",
+     "title": "제39조 약관의 해석",
+     "pages": [
+      75
+     ],
+     "text": ""
+    },
+    {
+     "chunk_id": "c00045",
+     "quote": "※ 기타 문의사항은 당사 홈페이지(www.shinhanlife.co.kr), 고객 콜센터(1588-5580)로 문의 가능",
+     "status": "exact",
+     "section": "안내자료(주계약 약관 앞부분)",
+     "title": "14쪽",
+     "pages": [
+      14
+     ],
+     "text": ""
+    }
+   ],
+   "cite_valid": 1.0,
+   "base_hit": true,
+   "retr_hit": true,
+   "cite_hit": true
+  },
+  {
+   "dialog": "q140",
+   "turn": 0,
+   "user": "정신적 질환 중 불안장애나 우울증, 조현병 같은 건 장해 보상 대상인가요?",
+   "gold": "q140",
+   "sec": 12.1,
+   "error": null,
+   "tool_calls": [
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "정신질환(불안장애, 우울증, 조현병)이 장해분류표에서 장해 보상 대상이 되는지",
+      "section": "[별첨2] 장해분류표"
+     },
+     "result_ids": [
+      "c01311",
+      "c01308",
+      "c01297",
+      "c01300",
+      "c01306"
+     ]
+    },
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "정신행동장애 또는 정신질환으로 인한 장해는 보험금 지급 대상에서 제외되는지",
+      "section": "자동"
+     },
+     "result_ids": [
+      "c01297",
+      "c01308",
+      "c01311",
+      "c01300",
+      "c01153"
+     ]
+    }
+   ],
+   "usage": {
+    "input_tokens": 4,
+    "output_tokens": 1724,
+    "cache_read_input_tokens": 7700,
+    "cache_creation_input_tokens": 6627,
+    "answer_cache_hit": false
+   },
+   "answer": "결론부터 말씀드리면, 불안장애·우울증(반응성)·조현병은 이 약관에서 장해 보상 대상이 아닙니다. 약관은 외상후 스트레스장애, 우울증(반응성), 정신분열증(조현병), 편집증, 조울증, 불안장애, 전환장애, 공포장애, 강박장애 등 각종 신경증과 각종 인격장애를 \"보상의 대상이 되지 않는다\"고 명시하고 있습니다[1]. 보상되는 것은 \"각종 기질성 정신장해와 외상후 뇌전증\"으로 제한되어 있습니다[1]. 이 경우에도 정신건강의학과에서 1년 이상 지속적으로 치료받은 뒤 장해가 고착되고, GAF 점수 등 기준을 충족해야 장해로 인정됩니다[2]. 실제 지급 여부는 심사 결과에 따라 달라질 수 있습니다.",
+   "answer_type": "answered",
+   "citations": [
+    {
+     "chunk_id": "c01311",
+     "quote": "각종 신경증 및 각종 인격장애는 보상의 대상이 되지 않는다.",
+     "status": "exact",
+     "section": "[별첨2] 장해분류표",
+     "title": "13. 신경계․정신행동 장해",
+     "pages": [
+      287,
+      288,
+      289,
+      290,
+      291
+     ],
+     "text": ""
+    },
+    {
+     "chunk_id": "c01311",
+     "quote": "각종 기질성 정신장해와 외상후 뇌전증에 한하여 보상한다.",
+     "status": "exact",
+     "section": "[별첨2] 장해분류표",
+     "title": "13. 신경계․정신행동 장해",
+     "pages": [
+      287,
+      288,
+      289,
+      290,
+      291
+     ],
+     "text": ""
+    },
+    {
+     "chunk_id": "c01306",
+     "quote": "‘정신행동에 극심한 장해를 남긴 때’라 함은 장해판정 직전 1년 이상 지속적인 정신건강의학과의 치료를 받았으며 GAF 30점 이하인 상태를 말한다.",
+     "status": "approx",
+     "section": "[별첨2] 장해분류표",
+     "title": "13. 신경계․정신행동 장해",
+     "pages": [
+      287,
+      288,
+      289,
+      290,
+      291
+     ],
+     "text": ""
+    }
+   ],
+   "cite_valid": 1.0,
+   "base_hit": true,
+   "retr_hit": true,
+   "cite_hit": true
+  },
+  {
+   "dialog": "q145",
+   "turn": 0,
+   "user": "거래관계가 끝나서 정보를 지워 달라고 해도 회사가 지울 수 없는 사정에는 어떤 것들이 있나요?",
+   "gold": "q145",
+   "sec": 9.8,
+   "error": null,
+   "tool_calls": [
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "거래관계 종료 후 개인정보 삭제 요청에도 회사가 삭제할 수 없는 법령상 보존 사유",
+      "section": "자동"
+     },
+     "result_ids": [
+      "c00018",
+      "c00279",
+      "c00015",
+      "c00955",
+      "c00020"
+     ]
+    },
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "개인정보 파기 요청을 거절할 수 있는 경우 법령에 따라 보존해야 하는 정보",
+      "section": "자동"
+     },
+     "result_ids": [
+      "c00003",
+      "c00001",
+      "c00279",
+      "c01007",
+      "c00021"
+     ]
+    }
+   ],
+   "usage": {
+    "input_tokens": 4,
+    "output_tokens": 1267,
+    "cache_read_input_tokens": 7713,
+    "cache_creation_input_tokens": 5764,
+    "answer_cache_hit": false
+   },
+   "answer": "약관에 따르면 거래관계가 끝나고 보유기간이 지나도 회사가 삭제할 수 없는 경우는 세 가지입니다. ① 다른 법률에 따른 의무를 이행하기 위해 불가피한 경우, ② 개인의 급박한 생명·신체·재산 이익을 위해 필요하다고 인정되는 경우, ③ 보험금 지급 등 신용정보법에서 정한 사항인 경우입니다[1]. 참고로 보유기간은 거래 설정·유지에 필수적인 정보는 5년, 그 밖의 정보는 3개월입니다[1]. 삭제되지 않은 정보는 다른 고객 정보와 분리되어 업무상 필수인원만 접근하도록 통제됩니다[1]. 실제 처리 결과는 상황에 따라 달라질 수 있으니 콜센터(1588-5580)로 확인하시기 바랍니다.",
+   "answer_type": "answered",
+   "citations": [
+    {
+     "chunk_id": "c00018",
+     "quote": "다만, 다른 법률에 따른 의무 이행을 위하여 불가피한 경우, 개인의 급박한 생명, 신체, 재산의 이익을 위하여 필요하다고 인정되는 경우 및 보험금 지급 등 신용정보법에서 규정하고 있는 사항일 경우에는 제외되며",
+     "status": "exact",
+     "section": "안내자료(주계약 약관 앞부분)",
+     "title": "4쪽",
+     "pages": [
+      4
+     ],
+     "text": ""
+    }
+   ],
+   "cite_valid": 1.0,
+   "base_hit": true,
+   "retr_hit": true,
+   "cite_hit": true
+  },
+  {
+   "dialog": "q147",
+   "turn": 0,
+   "user": "주계약 약관 기준으로 입 전체 방사선 촬영 보험금은 어떤 경우에 얼마나 자주 받을 수 있나요?",
+   "gold": "q147",
+   "sec": 13.5,
+   "error": null,
+   "tool_calls": [
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "주계약에서 입 전체 방사선 촬영(파노라마 촬영) 보험금의 지급 조건과 지급 횟수",
+      "section": "주계약(ThePride신한우리아이치아보험PlusIII)"
+     },
+     "result_ids": []
+    },
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "파노라마 방사선 촬영 보험금 지급 기준 및 연간 횟수 제한",
+      "section": "주계약(ThePride신한우리아이치아보험PlusIII)"
+     },
+     "result_ids": []
+    },
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "주계약에서 입 전체 방사선 촬영(파노라마 촬영) 보험금의 지급 조건과 지급 횟수",
+      "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)"
+     },
+     "result_ids": [
+      "c00285",
+      "c00157",
+      "c00127",
+      "c00122",
+      "c00283"
+     ]
+    },
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "파노라마 방사선 촬영 보험금 지급 기준 및 연간 횟수 제한",
+      "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)"
+     },
+     "result_ids": [
+      "c00285",
+      "c00157",
+      "c00154",
+      "c00127",
+      "c00283"
+     ]
+    }
+   ],
+   "usage": {
+    "input_tokens": 6,
+    "output_tokens": 2162,
+    "cache_read_input_tokens": 13062,
+    "cache_creation_input_tokens": 7579,
+    "answer_cache_hit": false
+   },
+   "answer": "파노라마 촬영 보험금은 치과에서 국민건강보험 또는 의료급여 항목에 해당하는 파노라마 촬영을 받았을 때 지급되며, 촬영 1회당 가입금액의 0.05%이고 연간 1회를 한도로 합니다[1]. 지급 조건은 파노라마촬영보장개시일 이후에 파노라마 촬영을 진단확정 받고, 보험기간 중 의료법상 의료기관(치과)에서 해당 촬영을 받는 것입니다[2]. 파노라마 촬영은 국민건강보험 등에서 촬영이 필요하다고 인정한 기준에 해당해야 합니다[3]. 연간은 계약일부터 매 1년 단위로 도래하는 계약해당일 전일까지를 뜻합니다[4]. 실제 지급 여부와 금액은 심사 결과에 따라 달라질 수 있습니다.",
+   "answer_type": "answered",
+   "citations": [
+    {
+     "chunk_id": "c00285",
+     "quote": "촬영 1회당, 연간 1회를 한도로 함)보험가입금액의 0.05%",
+     "status": "exact",
+     "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)",
+     "title": "부표1｜보험금 지급기준표",
+     "pages": [
+      78,
+      79,
+      80,
+      81
+     ],
+     "text": ""
+    },
+    {
+     "chunk_id": "c00127",
+     "quote": "파노라마촬영보장개시일 이후에 파노라마촬영을 진단확정 받고, 보험기간 중 의료법 제3조(의료기관)에서 규정(<별첨1> 참조)한 의료기관 중 치과에서 국민건강보험법에 정한 보험급여 또는 의료급여법에 정한 의료급여 항목에 해당하는 파노라마 촬영」을 받았을 때 : 파노라마 촬영보험금 (연간 1회 한도)",
+     "status": "exact",
+     "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)",
+     "title": "제3조  보험금의 지급사유",
+     "pages": [
+      40,
+      41
+     ],
+     "text": ""
+    },
+    {
+     "chunk_id": "c00122",
+     "quote": "“국민건강보험법에서 정한 보험급여 또는 의료급여법에서 정한 의료급여”에서 파노라마 촬영이 필요하다고 인정한 기준(이하 “파노라마 촬영 급여 인정 기준”이라고 합니다)에 해당하는 경우로써",
+     "status": "exact",
+     "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)",
+     "title": "제2조의10 “파노라마 촬영”의 정의",
+     "pages": [
+      39,
+      40
+     ],
+     "text": ""
+    },
+    {
+     "chunk_id": "c00154",
+     "quote": "“연간”이란 계약일부터 매1년 단위로 도래하는 계약해당일 전일까지의 기간을 의미하며",
+     "status": "exact",
+     "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)",
+     "title": "제4조  보험금 지급에 관한 세부규정",
+     "pages": [
+      41,
+      42,
+      43,
+      44,
+      45
+     ],
+     "text": ""
+    }
+   ],
+   "cite_valid": 1.0,
+   "base_hit": true,
+   "retr_hit": true,
+   "cite_hit": true
+  },
+  {
+   "dialog": "q153",
+   "turn": 0,
+   "user": "특약 보장 기간 밖에서 일어난 사고는 보험금이나 납입면제에 어떻게 영향을 주나요?",
+   "gold": "q153",
+   "sec": 9.9,
+   "error": null,
+   "tool_calls": [
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "특약 보장 기간 밖에서 발생한 사고는 보험금 지급 대상에서 제외되는가",
+      "section": "자동"
+     },
+     "result_ids": [
+      "c00465",
+      "c00335",
+      "c01389",
+      "c00333",
+      "c00622"
+     ]
+    },
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "보장 개시일 전 또는 보장 종료 후 발생한 사고에 대한 납입면제 적용 여부",
+      "section": "자동"
+     },
+     "result_ids": [
+      "c00128",
+      "c00287",
+      "c00850",
+      "c00289",
+      "c00430"
+     ]
+    }
+   ],
+   "usage": {
+    "input_tokens": 4,
+    "output_tokens": 1407,
+    "cache_read_input_tokens": 7706,
+    "cache_creation_input_tokens": 5963,
+    "answer_cache_hit": false
+   },
+   "answer": "약관에 따르면 보장 기간(보험기간 또는 특약보험기간) 밖에서 발생한 **재해**는 보험금을 지급하지 않으며, 그 재해와 관련된 보험료 납입도 면제되지 않습니다. 주계약 약관은 \"재해는 보험기간 중 발생한 재해에 한하며\"라고 정하고 있고, 보험금 지급사유와 보험료 납입면제사유 모두 해당 재해와 관련된 부분이 적용되지 않습니다[1]. 보철·크라운 등 특약도 같은 취지로 \"특약보험기간 중 발생한 재해에 한하며\"라고 정합니다[2]. 다만 이는 재해에 관한 규정이므로, 질병으로 인한 보험금·납입면제 적용 여부는 이 조항만으로 판단할 수 없고 개별 사안을 확인해야 합니다. 실제 지급 여부와 금액은 심사 결과에 따라 달라질 수 있습니다.",
+   "answer_type": "partial",
+   "citations": [
+    {
+     "chunk_id": "c00128",
+     "quote": "재해는 보험기간 중 발생한 재해에 한하며, 보험기간 중 발생한 재해가 아닌 경우에는 보험금 지급사유 중 해당 재해와 관련한 보험금을 지급하지 않고, 보험료 납입면제사유 중 해당 재해와 관련한 보험료납입을 면제하지 않습니다.",
+     "status": "exact",
+     "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)",
+     "title": "제4조  보험금 지급에 관한 세부규정",
+     "pages": [
+      41,
+      42,
+      43,
+      44,
+      45
+     ],
+     "text": ""
+    },
+    {
+     "chunk_id": "c00465",
+     "quote": "재해는 특약보험기간 중 발생한 재해에 한하며, 특약보험기간 중 발생한 재해가 아닌 경우에는 보험금 지급사유 중 해당 재해와 관련한 보험금을 지급하지 않고, 보험료 납입면제사유 중 해당 재해와 관련한 보험료 납입을 면제하지 않습니다.",
+     "status": "exact",
+     "section": "크라운치료보장특약A10",
+     "title": "제4조  보험금 지급에 관한 세부규정",
+     "pages": [
+      123,
+      124,
+      125,
+      126,
+      127
+     ],
+     "text": ""
+    }
+   ],
+   "cite_valid": 1.0,
+   "base_hit": true,
+   "retr_hit": true,
+   "cite_hit": true
+  },
+  {
+   "dialog": "q155",
+   "turn": 0,
+   "user": "이 보험 들면 해마다 이익 나눠주는 돈 같은 것도 받나요?",
+   "gold": "q155",
+   "sec": 7.2,
+   "error": null,
+   "tool_calls": [
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "ThePride신한우리아이치아보험PlusIII 계약자배당금 지급 여부",
+      "section": "자동"
+     },
+     "result_ids": [
+      "c00272",
+      "c00051",
+      "c00287",
+      "c00230",
+      "c00047"
+     ]
+    },
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "무배당 보험으로 배당금이 지급되지 않는다는 내용",
+      "section": "자동"
+     },
+     "result_ids": [
+      "c00272",
+      "c00052",
+      "c00055",
+      "c00059",
+      "c00057"
+     ]
+    }
+   ],
+   "usage": {
+    "input_tokens": 4,
+    "output_tokens": 804,
+    "cache_read_input_tokens": 7693,
+    "cache_creation_input_tokens": 5333,
+    "answer_cache_hit": false
+   },
+   "answer": "아니요, 이 상품은 무배당 보험이라 해마다 이익을 나눠주는 배당금(계약자배당금)이 없습니다. 약관 제35조에 \"이 계약은 무배당보험이므로 계약자배당금이 없습니다.\"라고 적혀 있고, 안내자료에도 무배당은 \"계약자에게 배당을 하지 않는 상품\"이라고 설명되어 있습니다. 참고로 이 상품은 갱신형이라 갱신 시 연령 증가 등으로 보험료가 오를 수 있습니다.",
+   "answer_type": "answered",
+   "citations": [
+    {
+     "chunk_id": "c00272",
+     "quote": "이 계약은 무배당보험이므로 계약자배당금이 없습니다.",
+     "status": "exact",
+     "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)",
+     "title": "제35조 배당금의 지급",
+     "pages": [
+      74
+     ],
+     "text": ""
+    },
+    {
+     "chunk_id": "c00052",
+     "quote": "➋ 무배당: 계약자에게 배당을 하지 않는 상품입니다.",
+     "status": "exact",
+     "section": "안내자료(주계약 약관 앞부분)",
+     "title": "17쪽",
+     "pages": [
+      17
+     ],
+     "text": ""
+    }
+   ],
+   "cite_valid": 1.0,
+   "base_hit": false,
+   "retr_hit": true,
+   "cite_hit": true
+  },
+  {
+   "dialog": "q161",
+   "turn": 0,
+   "user": "누가 실종돼서 법원에서 선고가 나면 언제 돌아가신 걸로 계산해요? 홍수 같은 재난이면요?",
+   "gold": "q161",
+   "sec": 9.8,
+   "error": null,
+   "tool_calls": [
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "실종선고를 받은 사람의 사망 시점은 언제로 보는가",
+      "section": "자동"
+     },
+     "result_ids": [
+      "c00704",
+      "c00229",
+      "c00890",
+      "c01380",
+      "c00397"
+     ]
+    },
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "재난 등 위난으로 실종된 사람의 사망 시점 간주 기준",
+      "section": "자동"
+     },
+     "result_ids": [
+      "c00704",
+      "c00890",
+      "c01380",
+      "c00855",
+      "c01394"
+     ]
+    }
+   ],
+   "usage": {
+    "input_tokens": 4,
+    "output_tokens": 1343,
+    "cache_read_input_tokens": 7712,
+    "cache_creation_input_tokens": 6014,
+    "answer_cache_hit": false
+   },
+   "answer": "실종선고를 받은 경우에는 법원이 인정한 실종기간이 끝나는 때에 사망한 것으로 봅니다[1]. 재난(수해, 화재 등)으로 관공서가 사망을 조사해 사망으로 통보한 경우에는 가족관계등록부에 기재된 사망연월일을 기준으로 합니다[2]. 다만 이 내용은 주계약 제23조 ⑤ 본문에서 실종선고 항목까지만 확인되고, 재난 항목은 표준하체인수특약 등 특약 조항에서 확인되었습니다. 실제 지급이나 계약 처리는 심사 결과와 서류에 따라 달라질 수 있습니다.",
+   "answer_type": "answered",
+   "citations": [
+    {
+     "chunk_id": "c00229",
+     "quote": "1. 실종선고를 받은 경우 : 법원에서 인정한 실종기간이 끝나는 때에 사망한 것으로 봅니다.",
+     "status": "exact",
+     "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)",
+     "title": "제23조 계약의 소멸",
+     "pages": [
+      63,
+      64,
+      65
+     ],
+     "text": ""
+    },
+    {
+     "chunk_id": "c00890",
+     "quote": "2. 관공서에서 수해, 화재나 그 밖의 재난을 조사하고 사망한 것으로 통보하는 경우 : 가족관계등록부에 기재된 사망연월일을 기준으로 합니다.",
+     "status": "exact",
+     "section": "표준하체인수특약",
+     "title": "제5조  특약의 소멸",
+     "pages": [
+      226,
+      227
+     ],
+     "text": ""
+    }
+   ],
+   "cite_valid": 1.0,
+   "base_hit": true,
+   "retr_hit": true,
+   "cite_hit": true
+  },
+  {
+   "dialog": "q166",
+   "turn": 0,
+   "user": "다친 다리 길이가 짧아진 건 뭘로 재서 판단하나요?",
+   "gold": "q166",
+   "sec": 9.2,
+   "error": null,
+   "tool_calls": [
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "장해 판정에서 다리 길이가 짧아진 경우 어떤 방법으로 측정하여 판단하는지",
+      "section": "[별첨2] 장해분류표"
+     },
+     "result_ids": [
+      "c01252",
+      "c01254",
+      "c01229",
+      "c01225",
+      "c01236"
+     ]
+    },
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "하지 장해에서 다리 길이 단축을 줄자로 측정하는 기준"
+     },
+     "result_ids": [
+      "c01254",
+      "c01252",
+      "c01228",
+      "c01223",
+      "c01232"
+     ]
+    }
+   ],
+   "usage": {
+    "input_tokens": 4,
+    "output_tokens": 1084,
+    "cache_read_input_tokens": 7690,
+    "cache_creation_input_tokens": 6472,
+    "answer_cache_hit": false
+   },
+   "answer": "다리 길이가 짧아졌는지는 '스캐노그램(scanogram)'으로 측정해서 판단합니다. 스캐노그램은 환부를 촬영한 X레이나 CT 이미지를 말합니다[1]. 장해 등급은 단축 정도에 따라 나뉘며, 약관에는 한 다리가 1cm, 3cm, 5cm 이상 짧아지거나 길어진 경우가 장해 분류로 정해져 있습니다[2]. 다만 실제 지급률과 장해 해당 여부는 심사 결과에 따라 달라질 수 있으니, 정확한 판정은 보험사 심사를 통해 확인하셔야 합니다.",
+   "answer_type": "answered",
+   "citations": [
+    {
+     "chunk_id": "c01254",
+     "quote": "다리 길이의 단축 또는 과신장은 스캐노그램(scanogram)을 통하여 측정한다.",
+     "status": "exact",
+     "section": "[별첨2] 장해분류표",
+     "title": "9. 다리의 장해",
+     "pages": [
+      280,
+      281,
+      282
+     ],
+     "text": ""
+    },
+    {
+     "chunk_id": "c01223",
+     "quote": "10) 한 다리가 5cm 이상 짧아지거나 길어진 때 11) 한 다리가 3cm 이상 짧아지거나 길어진 때 12) 한 다리가 1cm 이상 짧아지거나 길어진 때",
+     "status": "exact",
+     "section": "[별첨2] 장해분류표",
+     "title": "9. 다리의 장해",
+     "pages": [
+      280,
+      281,
+      282
+     ],
+     "text": ""
+    }
+   ],
+   "cite_valid": 1.0,
+   "base_hit": true,
+   "retr_hit": true,
+   "cite_hit": true
+  },
+  {
+   "dialog": "q172",
+   "turn": 0,
+   "user": "심장 이식을 받으면 장해로 쳐주나요? 신장이나 간 이식은요?",
+   "gold": "q172",
+   "sec": 11.0,
+   "error": null,
+   "tool_calls": [
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "심장 이식 수술을 받은 경우 장해로 인정되는지 장해분류표 기준",
+      "section": "[별첨2] 장해분류표"
+     },
+     "result_ids": [
+      "c01277",
+      "c01104",
+      "c01259",
+      "c01267",
+      "c01099"
+     ]
+    },
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "신장 이식 또는 간 이식을 받은 경우 장해 판정 기준",
+      "section": "[별첨2] 장해분류표"
+     },
+     "result_ids": [
+      "c01274",
+      "c01281",
+      "c01285",
+      "c01099",
+      "c01104"
+     ]
+    }
+   ],
+   "usage": {
+    "input_tokens": 4,
+    "output_tokens": 1705,
+    "cache_read_input_tokens": 7694,
+    "cache_creation_input_tokens": 6755,
+    "answer_cache_hit": false
+   },
+   "answer": "약관의 장해분류표상 심장 이식을 받으면 '심장 기능을 잃었을 때'에 해당해 장해로 인정됩니다. 지급률은 100%로 나열되어 있습니다[1][2]. 신장이나 간 이식도 장해로 인정됩니다. '폐, 신장, 또는 간장의 장기이식을 한 경우'는 '흉복부장기 또는 비뇨생식기 기능을 잃었을 때'에 해당하며, 지급률은 75%로 읽힙니다[3]. 다만 지급률 숫자는 목록 순서에 따라 맞춘 것이므로, 정확한 금액은 주계약의 보험금 지급기준표로 한 번 더 확인하시기 바랍니다. 실제 지급 여부와 금액은 심사 결과에 따라 달라질 수 있습니다.",
+   "answer_type": "partial",
+   "citations": [
+    {
+     "chunk_id": "c01277",
+     "quote": "1) ‘심장 기능을 잃었을 때’라 함은 심장 이식을 한 경우를 말한다.",
+     "status": "exact",
+     "section": "[별첨2] 장해분류표",
+     "title": "12. 흉․복부 장기 및 비뇨생식기의 장해",
+     "pages": [
+      285,
+      286
+     ],
+     "text": ""
+    },
+    {
+     "chunk_id": "c01274",
+     "quote": "1) 심장 기능을 잃었을 때 2) 흉복부장기 또는 비뇨생식기 기능을 잃었을 때 3) 흉복부장기 또는 비뇨생식기 기능에 심한 장해를 남긴 때 4) 흉복부장기 또는 비뇨생식기 기능에 뚜렷한 장해를 남긴 때 5) 흉복부장기 또는 비뇨생식기 기능에 약간의 장해를 남긴 때10075503015",
+     "status": "exact",
+     "section": "[별첨2] 장해분류표",
+     "title": "12. 흉․복부 장기 및 비뇨생식기의 장해",
+     "pages": [
+      285,
+      286
+     ],
+     "text": ""
+    },
+    {
+     "chunk_id": "c01274",
+     "quote": "가) 폐, 신장, 또는 간장의 장기이식을 한 경우",
+     "status": "exact",
+     "section": "[별첨2] 장해분류표",
+     "title": "12. 흉․복부 장기 및 비뇨생식기의 장해",
+     "pages": [
+      285,
+      286
+     ],
+     "text": ""
+    }
+   ],
+   "cite_valid": 1.0,
+   "base_hit": true,
+   "retr_hit": true,
+   "cite_hit": true
+  },
+  {
+   "dialog": "q174",
+   "turn": 0,
+   "user": "설계사가 병력을 말할 기회를 안 주거나 거짓으로 쓰라고 권했는데, 어차피 사실대로 안 썼을 사람이라면 해지될 수 있나요?",
+   "gold": "q174",
+   "sec": 12.1,
+   "error": null,
+   "tool_calls": [
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "계약 전 알릴 의무 위반 시 계약 해지 사유, 설계사가 병력을 고지하지 못하게 하거나 거짓 기재를 권유한 경우",
+      "section": "자동"
+     },
+     "result_ids": [
+      "c00190",
+      "c01345",
+      "c00188",
+      "c00065",
+      "c00186"
+     ]
+    },
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "보험설계사가 고지의무 사항을 고지하지 못하게 방해한 경우 보험계약자가 계약을 해지할 수 없거나 보험사가 책임지는 조항",
+      "section": "자동"
+     },
+     "result_ids": [
+      "c00190",
+      "c01345",
+      "c00188",
+      "c00372",
+      "c00509"
+     ]
+    }
+   ],
+   "usage": {
+    "input_tokens": 4,
+    "output_tokens": 1989,
+    "cache_read_input_tokens": 7730,
+    "cache_creation_input_tokens": 6376,
+    "answer_cache_hit": false
+   },
+   "answer": "설계사가 고지 기회를 막았거나 거짓·부실 고지를 권유한 경우에는 원칙적으로 회사가 계약을 해지할 수 없습니다 [1]. 다만 예외가 있습니다. 설계사의 그런 행위가 없었더라도 고객이 사실대로 고지하지 않았거나 부실하게 고지했다고 인정되면 회사는 계약을 해지하거나 보장을 제한할 수 있습니다 [2]. 질문하신 \"어차피 사실대로 안 썼을 사람\"이 바로 이 예외에 해당하는지가 핵심인데, 이는 실제 상황을 보고 회사가 판단하므로 결과를 확정해 드릴 수는 없습니다. 또한 회사는 해지나 보장 제한 시 위반 사실을 구체적으로 적어 서면 등으로 알려야 하며, 이의를 제기할 수 있습니다 [3]. 해지에는 최초 계약일부터 3년, 회사가 사실을 안 날부터 1개월 등의 기간 제한도 있습니다 [4].",
+   "answer_type": "answered",
+   "citations": [
+    {
+     "chunk_id": "c00188",
+     "quote": "5. 보험설계사 등이 계약자 또는 피보험자에게 고지할 기회를 주지 않았거나 계약자 또는 피보험자가 사실대로 고지하는 것을 방해한 경우, 계약자 또는 피보험자에게 사실대로 고지하지 않게 하였거나 부실한 고지를 권유했을 때.",
+     "status": "exact",
+     "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)",
+     "title": "제14조 계약 전 알릴 의무 위반의 효과",
+     "pages": [
+      53,
+      54
+     ],
+     "text": ""
+    },
+    {
+     "chunk_id": "c00190",
+     "quote": "다만, 보험설계사 등의 행위가 없었다 하더라도 계약자 또는 피보험자가 사실대로 고지하지 않거나 부실한 고지를 했다고 인정되는 경우에는 계약을 해지하거나 보장을 제한할 수 있습니다.",
+     "status": "exact",
+     "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)",
+     "title": "제14조 계약 전 알릴 의무 위반의 효과",
+     "pages": [
+      53,
+      54
+     ],
+     "text": ""
+    },
+    {
+     "chunk_id": "c00190",
+     "quote": "회사는 제1항에 따라 계약을 해지하거나 보장을 제한할 경우에는 계약 전 알릴 의무 위반사실(계약해지 등의 원인이 되는 위반사실을 구체적으로 명시) 뿐만 아니라",
+     "status": "exact",
+     "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)",
+     "title": "제14조 계약 전 알릴 의무 위반의 효과",
+     "pages": [
+      53,
+      54
+     ],
+     "text": ""
+    },
+    {
+     "chunk_id": "c00186",
+     "quote": "그러나 다음 중 한 가지에 해당되는 때에는 계약을 해지하거나 보장을 제한할 수 없습니다.",
+     "status": "exact",
+     "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)",
+     "title": "제14조 계약 전 알릴 의무 위반의 효과",
+     "pages": [
+      53,
+      54
+     ],
+     "text": ""
+    }
+   ],
+   "cite_valid": 1.0,
+   "base_hit": true,
+   "retr_hit": true,
+   "cite_hit": true
+  },
+  {
+   "dialog": "q177",
+   "turn": 0,
+   "user": "후각을 완전히 잃은 경우와 코로 숨을 못 쉬는 경우 중 어느 쪽의 장해지급률이 더 높고 각각 몇 퍼센트인가요?",
+   "gold": "q177",
+   "sec": 12.1,
+   "error": null,
+   "tool_calls": [
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "후각 상실 장해지급률 퍼센트",
+      "section": "[별첨2] 장해분류표"
+     },
+     "result_ids": [
+      "c01130",
+      "c01118",
+      "c01254",
+      "c01221",
+      "c01294"
+     ]
+    },
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "코로 숨을 쉬지 못하는 장해 비강 호흡장해 지급률 퍼센트",
+      "section": "[별첨2] 장해분류표"
+     },
+     "result_ids": [
+      "c01130",
+      "c01295",
+      "c01297",
+      "c01093",
+      "c01323"
+     ]
+    },
+    {
+     "name": "read_clause",
+     "input": {
+      "chunk_id": "c01130"
+     },
+     "result_ids": [
+      "c01130"
+     ]
+    }
+   ],
+   "usage": {
+    "input_tokens": 6,
+    "output_tokens": 1643,
+    "cache_read_input_tokens": 17549,
+    "cache_creation_input_tokens": 7332,
+    "answer_cache_hit": false
+   },
+   "answer": "약관 장해분류표 '3. 코의 장해'에서 코의 호흡기능을 완전히 잃은 경우가 후각기능을 완전히 잃은 경우보다 지급률이 높은 것으로 보입니다. 다만 약관 원문의 지급률 숫자가 깨져 있어, 호흡기능 상실은 15%, 후각기능 상실은 5%로 읽히는 것을 추정한 값입니다. 정확한 지급률은 원본 약관이나 보험사에 한 번 더 확인해 주세요. 두 항목 모두 의학적 검사로 기능 상실이 확인되어야 하며, 후각은 양쪽 모두 6개월 이상 고정된 완전 손실이어야 합니다. 후각감퇴(냄새가 약해진 정도)는 장해로 보지 않습니다. 실제 지급 여부와 금액은 심사 결과에 따라 달라질 수 있습니다.",
+   "answer_type": "partial",
+   "citations": [
+    {
+     "chunk_id": "c01130",
+     "quote": "1) 코의 호흡기능을 완전히 잃었을 때 2) 코의 후각기능을 완전히 잃었을 때155",
+     "status": "exact",
+     "section": "[별첨2] 장해분류표",
+     "title": "3. 코의 장해",
+     "pages": [
+      270
+     ],
+     "text": ""
+    },
+    {
+     "chunk_id": "c01130",
+     "quote": "후각감퇴는 장해의 대상으로 하지 않는다.",
+     "status": "exact",
+     "section": "[별첨2] 장해분류표",
+     "title": "3. 코의 장해",
+     "pages": [
+      270
+     ],
+     "text": ""
+    },
+    {
+     "chunk_id": "c01130",
+     "quote": "양쪽 코의 후각기능은 후각인지검사, 후각역치검사 등을 통해 6개월 이상 고정된 후각의 완전손실이 확인되어야 한다.",
+     "status": "exact",
+     "section": "[별첨2] 장해분류표",
+     "title": "3. 코의 장해",
+     "pages": [
+      270
+     ],
+     "text": ""
+    }
+   ],
+   "cite_valid": 1.0,
+   "base_hit": true,
+   "retr_hit": true,
+   "cite_hit": true
+  },
+  {
+   "dialog": "q182",
+   "turn": 0,
+   "user": "예뻐지려고 이를 하얗게 덧씌우거나 잇몸 모양을 다듬는 시술을 받아도 보장받을 수 있습니까?",
+   "gold": "q182",
+   "sec": 8.8,
+   "error": null,
+   "tool_calls": [
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "심미 목적의 치아 미백, 라미네이트(덧씌우기), 잇몸 성형 등 치료 목적이 아닌 시술은 보장되지 않는다",
+      "section": "자동"
+     },
+     "result_ids": [
+      "c00147",
+      "c00151",
+      "c00484",
+      "c00638",
+      "c00354"
+     ]
+    },
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "크라운치료 보장 대상이 되는 치아 질병과 보장하지 않는 치료 범위",
+      "section": "크라운치료보장특약A10"
+     },
+     "result_ids": [
+      "c00481",
+      "c00484",
+      "c00574",
+      "c00571",
+      "c00458"
+     ]
+    }
+   ],
+   "usage": {
+    "input_tokens": 4,
+    "output_tokens": 1126,
+    "cache_read_input_tokens": 7717,
+    "cache_creation_input_tokens": 6197,
+    "answer_cache_hit": false
+   },
+   "answer": "약관상 미용 목적의 시술은 보장되지 않습니다. 이를 하얗게 덧씌우는 치료(라미네이트 등)나 잇몸 모양을 다듬는 잇몸성형을 미용 목적으로 받는 경우는 보험금 지급 대상에서 제외됩니다[1]. 이 제외 규정은 크라운치료, 보철치료, 특정임플란트치조골이식술치료 특약에도 같은 방식으로 들어 있습니다[2]. 반면 치아 손상이나 치아관련 질병 치료 목적의 크라운치료는 크라운치료보장특약의 보장 대상이 될 수 있습니다[3]. 다만 실제 지급 여부와 금액은 심사 결과에 따라 달라질 수 있습니다.",
+   "answer_type": "answered",
+   "citations": [
+    {
+     "chunk_id": "c00151",
+     "quote": "7. 라미네이트, 잇몸성형 등 미용 상의 치료나 치아교정을 목적으로 치료하는 경우",
+     "status": "exact",
+     "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)",
+     "title": "제4조  보험금 지급에 관한 세부규정",
+     "pages": [
+      41,
+      42,
+      43,
+      44,
+      45
+     ],
+     "text": ""
+    },
+    {
+     "chunk_id": "c00484",
+     "quote": "5. 라미네이트, 잇몸성형 등 미용 상의 치료나 치아 교정을 목적으로 치료하는 경우",
+     "status": "exact",
+     "section": "크라운치료보장특약A10",
+     "title": "제4조  보험금 지급에 관한 세부규정",
+     "pages": [
+      123,
+      124,
+      125,
+      126,
+      127
+     ],
+     "text": ""
+    },
+    {
+     "chunk_id": "c00458",
+     "quote": "치아에 손상이 생겨 삭제량이 많은 경우 또는 신경치료로 인해 치아의 강도가 약해질 것이 예상되는 경우 등에 치아 전체를 금속 등의 재료로 씌우는 치료를 말합니다.",
+     "status": "exact",
+     "section": "크라운치료보장특약A10",
+     "title": "제2조의4 “크라운치료”의 정의",
+     "pages": [
+      123
+     ],
+     "text": ""
+    }
+   ],
+   "cite_valid": 1.0,
+   "base_hit": true,
+   "retr_hit": true,
+   "cite_hit": true
+  },
+  {
+   "dialog": "q193",
+   "turn": 0,
+   "user": "어지럼증 때문에 병원을 반년 동안 6번 넘게 다닌 경우, 평형장해 판정 점수표에서 치료이력 항목은 몇 점을 받나요?",
+   "gold": "q193",
+   "sec": 15.8,
+   "error": null,
+   "tool_calls": [
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "평형장해 판정 점수표에서 치료이력 항목의 점수",
+      "section": "[별첨2] 장해분류표"
+     },
+     "result_ids": [
+      "c01127",
+      "c01124",
+      "c01304",
+      "c01302",
+      "c01307"
+     ]
+    },
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "어지럼증 평형기능장해 치료 기간 및 병원 방문 횟수에 따른 점수 배점",
+      "section": "[별첨2] 장해분류표"
+     },
+     "result_ids": [
+      "c01129",
+      "c01125",
+      "c01119",
+      "c01305",
+      "c01299"
+     ]
+    }
+   ],
+   "usage": {
+    "input_tokens": 6,
+    "output_tokens": 2802,
+    "cache_read_input_tokens": 17733,
+    "cache_creation_input_tokens": 8501,
+    "answer_cache_hit": false
+   },
+   "answer": "반년 동안 6회 이상 통원하셨다면 평형장해 판정 점수표의 치료병력 항목에서 '단기 통원치료(6개월간 6회이상)'에 해당해 2점을 받습니다[1]. 표는 치료병력 항목을 장기 1년간 12회 이상(6점), 장기 1년간 6회 이상(4점), 단기 6개월간 6회 이상(2점), 단기 6개월간 6회 미만(0점) 순으로 나누고 있습니다. 다만 약관 표가 글자로 추출되어 점수 배열이 명확하지 않으므로, 점수 칸 대응은 원본 표로 한 번 더 확인하는 것이 안전합니다. 또 평형기능 장해는 합산점수가 30점 이상이고, 장해판정 직전 1년 이상 지속적인 치료 후 장해가 고착되었을 때 인정됩니다[2]. 실제 장해 여부와 지급액은 심사 결과에 따라 달라질 수 있습니다.",
+   "answer_type": "answered",
+   "citations": [
+    {
+     "chunk_id": "c01127",
+     "quote": "단기 통원치료(6개월간 6회이상)단기 통원치료(6개월간 6회미만)6420",
+     "status": "exact",
+     "section": "[별첨2] 장해분류표",
+     "title": "2. 귀의 장해",
+     "pages": [
+      268,
+      269,
+      270
+     ],
+     "text": ""
+    },
+    {
+     "chunk_id": "c01127",
+     "quote": "평형기능의 장해는 장해판정 직전 1년 이상 지속적인 치료 후 장해가 고착되었을 때 판정하며",
+     "status": "exact",
+     "section": "[별첨2] 장해분류표",
+     "title": "2. 귀의 장해",
+     "pages": [
+      268,
+      269,
+      270
+     ],
+     "text": ""
+    }
+   ],
+   "cite_valid": 1.0,
+   "base_hit": true,
+   "retr_hit": true,
+   "cite_hit": true
+  },
+  {
+   "dialog": "q195",
+   "turn": 0,
+   "user": "치료비를 부풀려 서류를 고쳐 청구했는데 이미 실제로 받을 수 있는 금액이 있었다면 그 부분은 어떻게 되나요?",
+   "gold": "q195",
+   "sec": 11.7,
+   "error": null,
+   "tool_calls": [
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "보험금 청구 시 사기로 치료비를 부풀려 허위 서류를 제출한 경우 보험금 지급하지 않는다"
+     },
+     "result_ids": [
+      "c00268",
+      "c00073",
+      "c00169",
+      "c00196",
+      "c00163"
+     ]
+    },
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "보험사기 부정 청구 시 이미 지급 가능한 보험금도 지급하지 않는 사기 무효 조항"
+     },
+     "result_ids": [
+      "c00196",
+      "c00159",
+      "c00038",
+      "c00083",
+      "c00262"
+     ]
+    }
+   ],
+   "usage": {
+    "input_tokens": 4,
+    "output_tokens": 1666,
+    "cache_read_input_tokens": 7723,
+    "cache_creation_input_tokens": 6022,
+    "answer_cache_hit": false
+   },
+   "answer": "약관에는 보험금 청구 서류에 고의로 사실과 다르게 기재하거나 서류·증거를 위조·변조한 경우 회사가 계약을 해지할 수 있다고 되어 있습니다. 다만 이미 보험금 지급사유가 발생한 경우에는 그 해당 보험금은 지급한다는 단서가 있습니다[1]. 따라서 실제로 발생해 받을 수 있었던 금액은 지급 대상이 될 수 있지만, 부풀린 치료비에 해당하는 부분은 실제 지급사유가 없으므로 지급되지 않는다고 보는 것이 자연스럽습니다. 회사는 사실을 안 날부터 1개월 이내에 해지할 수 있고, 해지하면 해약환급금을 지급합니다[1][2]. 실제 지급 여부와 금액은 회사의 심사 결과에 따라 달라질 수 있습니다.",
+   "answer_type": "partial",
+   "citations": [
+    {
+     "chunk_id": "c00268",
+     "quote": "계약자, 피보험자 또는 보험수익자가 보험금 청구에 관한 서류에 고의로 사실과 다른 것을 기재하였거나 그 서류 또는 증거를 위조 또는 변조한 경우. 다만, 이미 보험금 지급사유가 발생한 경우에는 해당 보험금을 지급합니다.",
+     "status": "exact",
+     "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)",
+     "title": "제31조 중대사유로 인한 해지",
+     "pages": [
+      72
+     ],
+     "text": ""
+    },
+    {
+     "chunk_id": "c00268",
+     "quote": "회사가 제1항에 따라 계약을 해지한 경우 회사는 그 취지를 계약자에게 통지하고 제33조(해약환급금) 제1항에 따른 해약환급금을 지급합니다.",
+     "status": "exact",
+     "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)",
+     "title": "제31조 중대사유로 인한 해지",
+     "pages": [
+      72
+     ],
+     "text": ""
+    }
+   ],
+   "cite_valid": 1.0,
+   "base_hit": true,
+   "retr_hit": true,
+   "cite_hit": true
+  },
+  {
+   "dialog": "q198",
+   "turn": 0,
+   "user": "보험 광고 책자에서 본 내용이랑 실제 약관이 다르면 누구 말이 맞는 건가요?",
+   "gold": "q198",
+   "sec": 10.5,
+   "error": null,
+   "tool_calls": [
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "보험 광고 또는 설명 자료와 약관 내용이 다를 경우 약관이 우선 적용되는지",
+      "section": "자동"
+     },
+     "result_ids": [
+      "c00277",
+      "c00034",
+      "c00065",
+      "c00046",
+      "c00079"
+     ]
+    },
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "안내자료 상품 설명서와 약관의 내용이 다를 때 효력",
+      "section": "자동"
+     },
+     "result_ids": [
+      "c00277",
+      "c00065",
+      "c00034",
+      "c00015",
+      "c00054"
+     ]
+    }
+   ],
+   "usage": {
+    "input_tokens": 4,
+    "output_tokens": 1761,
+    "cache_read_input_tokens": 7703,
+    "cache_creation_input_tokens": 5877,
+    "answer_cache_hit": false
+   },
+   "answer": "결론부터 말씀드리면, 회사가 만든 보험안내자료(광고 책자 포함)와 약관 내용이 다르면 **계약자에게 유리한 내용**으로 계약이 성립된 것으로 봅니다. 즉 약관과 안내자료 중 고객에게 더 유리한 쪽이 적용됩니다[1]. 다만 이 조항은 보험설계사 등이 모집 과정에서 쓴 회사 제작 안내자료를 대상으로 하며, 개인이 임의로 만든 자료나 광고가 무조건 우선한다는 뜻은 아닙니다. 또한 보험상품의 중요한 사항은 회사가 설명하고 계약자가 이해했음을 서명·기명날인·녹취 등으로 확인받아야 하며, 설명서·약관 등을 제공한 사실에 대한 입증 책임은 회사에 있습니다[1]. 실제 보장 여부는 심사 결과에 따라 달라질 수 있으니, 가입 전에 불일치하는 부분을 상담원에게 서면으로 확인해 두시기를 권합니다.",
+   "answer_type": "answered",
+   "citations": [
+    {
+     "chunk_id": "c00277",
+     "quote": "보험설계사 등이 모집과정에서 사용한 회사 제작의 보험안내자료(계약의 청약을 권유하기 위해 만든 자료 등을 말합니다) 내용이 이 약관의 내용과 다른 경우에는 계약자에게 유리한 내용으로 계약이 성립된 것으로 봅니다.",
+     "status": "exact",
+     "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)",
+     "title": "제40조 설명서 교부 및 보험안내자료 등의 효력",
+     "pages": [
+      75
+     ],
+     "text": ""
+    },
+    {
+     "chunk_id": "c00277",
+     "quote": "회사는 일반금융소비자에게 청약을 권유하거나 일반금융소비자가 설명을 요청하는 경우 보험상품에 관한 중요한 사항을 계약자가 이해할 수 있도록 설명하고 계약자가 이해하였음을 서명(전자서명법 제2조 제2호(<별첨1> 참조)에 따른 전자서명을 포함), 기명날인 또는 녹취 등을 통해 확인받아야 하며, 설명서를 제공하여야 합니다.",
+     "status": "exact",
+     "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)",
+     "title": "제40조 설명서 교부 및 보험안내자료 등의 효력",
+     "pages": [
+      75
+     ],
+     "text": ""
+    }
+   ],
+   "cite_valid": 1.0,
+   "base_hit": true,
+   "retr_hit": true,
+   "cite_hit": true
+  },
+  {
+   "dialog": "q209",
+   "turn": 0,
+   "user": "가입 때 건강 서류를 보고 보험사가 승낙했는데 그 서류에 적힌 병으로 사고가 났다면 계약을 해지하거나 보장을 줄일 수 있나요?",
+   "gold": "q209",
+   "sec": 11.7,
+   "error": null,
+   "tool_calls": [
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "계약 전 알릴 의무 위반 시 계약 해지 및 보장 축소, 청약 시 건강 서류 고지 내용과 실제 사고 원인 불일치",
+      "section": "자동"
+     },
+     "result_ids": [
+      "c00191",
+      "c00065",
+      "c00189",
+      "c00373",
+      "c00371"
+     ]
+    },
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "보험계약 해지 및 보험금 삭감 지급 사유 계약 전 알릴 의무 위반 시 보험사 권리",
+      "section": "자동"
+     },
+     "result_ids": [
+      "c00193",
+      "c00065",
+      "c00190",
+      "c01345",
+      "c00187"
+     ]
+    }
+   ],
+   "usage": {
+    "input_tokens": 4,
+    "output_tokens": 1759,
+    "cache_read_input_tokens": 7732,
+    "cache_creation_input_tokens": 6407,
+    "answer_cache_hit": false
+   },
+   "answer": "원칙적으로는 해지하거나 보장을 줄일 수 없습니다. 보험사가 건강진단서 사본 등 건강 서류를 보고 승낙했고, 그 서류에 적힌 사항으로 보험금 지급사유가 생겼다면 계약 전 알릴 의무 위반을 이유로 한 해지나 보장 제한이 막힙니다 [1][2]. 다만 계약자나 피보험자가 제출한 서류의 중요한 내용을 고의로 사실과 다르게 작성한 경우에는 해지하거나 보장을 제한할 수 있습니다 [1]. 실제 적용은 사고 내용과 서류 작성 경위에 따라 심사 결과가 달라질 수 있습니다.",
+   "answer_type": "answered",
+   "citations": [
+    {
+     "chunk_id": "c00187",
+     "quote": "그러나 다음 중 한 가지에 해당되는 때에는 계약을 해지하거나 보장을 제한할 수 없습니다.",
+     "status": "exact",
+     "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)",
+     "title": "제14조 계약 전 알릴 의무 위반의 효과",
+     "pages": [
+      53,
+      54
+     ],
+     "text": ""
+    },
+    {
+     "chunk_id": "c00189",
+     "quote": "건강진단서 사본 등에 명기되어 있는 사항으로 보험금 지급사유가 발생하였을 때(계약자 또는 피보험자가 회사에 제출한 기초자료의 내용 중 중요사항을 고의로 사실과 다르게 작성한 때에는 계약을 해지하거나 보장을 제한할 수 있습니다)",
+     "status": "exact",
+     "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)",
+     "title": "제14조 계약 전 알릴 의무 위반의 효과",
+     "pages": [
+      53,
+      54
+     ],
+     "text": ""
+    }
+   ],
+   "cite_valid": 1.0,
+   "base_hit": true,
+   "retr_hit": true,
+   "cite_hit": true
+  },
+  {
+   "dialog": "q215",
+   "turn": 0,
+   "user": "단체 할인 받는 보험을 가족형으로 들면 배우자랑 부모님도 같이 넣을 수 있나요?",
+   "gold": "q215",
+   "sec": 7.3,
+   "error": null,
+   "tool_calls": [
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "신한단체취급보험료할인특약 가족형 가입 시 배우자와 부모를 피보험자로 추가할 수 있는지",
+      "section": "신한단체취급보험료할인특약II"
+     },
+     "result_ids": []
+    },
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "단체취급 보험료 할인 대상 가족 범위 배우자 부모 피보험자",
+      "section": "자동"
+     },
+     "result_ids": [
+      "c00776",
+      "c00773",
+      "c00770",
+      "c00779",
+      "c00761"
+     ]
+    }
+   ],
+   "usage": {
+    "input_tokens": 4,
+    "output_tokens": 1110,
+    "cache_read_input_tokens": 7705,
+    "cache_creation_input_tokens": 3838,
+    "answer_cache_hit": false
+   },
+   "answer": "네, 가능합니다. 단체 할인(신한단체취급보험료할인특약Ⅱ)을 배우자형·가족형으로 가입하면 주피보험자의 배우자, 자녀, 부모, 배우자의 부모를 종피보험자로 넣을 수 있습니다. 따라서 배우자와 부모님도 종피보험자로 포함할 수 있습니다[1]. 다만 주피보험자가 대상단체(회사, 사업장, 동업자단체 등 5인 이상 단체)의 구성원이어야 하고, 이 특약을 적용받으려면 대상단체 구성원을 피보험자로 하는 주계약 피보험자가 5인 이상이어야 합니다[2]. 조건을 충족하면 제2회 이후 영업보험료의 5%가 할인되며, 일시납은 할인이 적용되지 않습니다[1]. 실제 적용 여부는 가입 심사에 따라 달라질 수 있습니다.",
+   "answer_type": "answered",
+   "citations": [
+    {
+     "chunk_id": "c00776",
+     "quote": "배우자형 및 가족형의 경우 주피보험자의 배우자, 자녀, 부모, 배우자의부모를 종피보험자로 할 수 있습니다.",
+     "status": "exact",
+     "section": "신한단체취급보험료할인특약Ⅱ",
+     "title": "제1조  특약의 적용범위",
+     "pages": [
+      195,
+      196
+     ],
+     "text": ""
+    },
+    {
+     "chunk_id": "c00770",
+     "quote": "이 특약은 주계약의 피보험자가 다음 중 한가지의 단체(이하 “대상단체”라 합니다)에 소속되어야 합니다.",
+     "status": "exact",
+     "section": "신한단체취급보험료할인특약Ⅱ",
+     "title": "제1조  특약의 적용범위",
+     "pages": [
+      195,
+      196
+     ],
+     "text": ""
+    }
+   ],
+   "cite_valid": 1.0,
+   "base_hit": true,
+   "retr_hit": true,
+   "cite_hit": true
+  },
+  {
+   "dialog": "q216",
+   "turn": 0,
+   "user": "지급이 늦어질 때 미리 받을 수 있는 돈은 예상 금액의 몇 퍼센트까지인가요?",
+   "gold": "q216",
+   "sec": 6.5,
+   "error": null,
+   "tool_calls": [
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "보험금 지급이 지연될 때 미리 받을 수 있는 가지급금의 예상 금액 대비 비율 한도",
+      "section": "자동"
+     },
+     "result_ids": [
+      "c00175",
+      "c00179",
+      "c00172",
+      "c00300",
+      "c00746"
+     ]
+    }
+   ],
+   "usage": {
+    "input_tokens": 4,
+    "output_tokens": 775,
+    "cache_read_input_tokens": 7706,
+    "cache_creation_input_tokens": 3640,
+    "answer_cache_hit": false
+   },
+   "answer": "약관에 따르면 보험금 지급이 늦어질 때 미리 받을 수 있는 가지급보험금은 회사가 추정하는 보험금의 50% 이내입니다. 보험금 지급사유를 조사·확인하느라 지급기일 안에 지급하기 어려우면, 회사는 보험수익자의 청구에 따라 추정 보험금의 50% 상당액을 가지급보험금으로 지급합니다.[1][2] 다만 실제 지급 여부와 금액은 심사 결과에 따라 달라질 수 있습니다.",
+   "answer_type": "answered",
+   "citations": [
+    {
+     "chunk_id": "c00172",
+     "quote": "보험금 가지급제도(회사가 추정하는 보험금의 50% 이내를 지급)에 대하여 피보험자 또는 보험수익자에게 즉시 통지합니다.",
+     "status": "exact",
+     "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)",
+     "title": "제8조  보험금 등의 지급절차",
+     "pages": [
+      48,
+      49
+     ],
+     "text": ""
+    },
+    {
+     "chunk_id": "c00179",
+     "quote": "회사는 보험수익자의 청구에 따라 회사가 추정하는 보험금의 50% 상당액을 가지급보험금으로 지급합니다.",
+     "status": "exact",
+     "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)",
+     "title": "제8조  보험금 등의 지급절차",
+     "pages": [
+      48,
+      49
+     ],
+     "text": ""
+    }
+   ],
+   "cite_valid": 1.0,
+   "base_hit": true,
+   "retr_hit": true,
+   "cite_hit": true
+  },
+  {
+   "dialog": "q217",
+   "turn": 0,
+   "user": "보험료를 몇 달째 못 내고 있으면 회사가 어떻게 하고, 계속 안 내면 어떻게 되나요?",
+   "gold": "q217",
+   "sec": 14.9,
+   "error": null,
+   "tool_calls": [
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "보험료를 납입하지 않을 때 회사의 납입최고(독촉)와 계약 해지 절차",
+      "section": "자동"
+     },
+     "result_ids": [
+      "c00260",
+      "c00255",
+      "c00253",
+      "c00068",
+      "c00257"
+     ]
+    },
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "보험료 납입 연체 시 계약 효력 상실 및 해약환급금 지급",
+      "section": "자동"
+     },
+     "result_ids": [
+      "c00260",
+      "c00194",
+      "c00261",
+      "c00071",
+      "c00255"
+     ]
+    }
+   ],
+   "usage": {
+    "input_tokens": 6,
+    "output_tokens": 2855,
+    "cache_read_input_tokens": 17889,
+    "cache_creation_input_tokens": 8461,
+    "answer_cache_hit": false
+   },
+   "answer": "보험료가 연체되면 회사는 먼저 서면(등기우편 등), 전화(음성녹음) 또는 전자문서로 납입을 독촉하는 안내를 보냅니다. 이때 납입최고(독촉)기간은 14일 이상(보험기간이 1년 미만이면 7일 이상)으로 정해지며, 그 기간 안에 연체보험료를 내야 한다는 내용이 고지됩니다[1]. 납입최고(독촉)기간이 끝나는 날까지 내지 않으면, 그 다음 날에 계약이 해지됩니다[2]. 다만 해지 전에 발생한 보험금 지급사유는 보장됩니다[2]. 해지되면 해약환급금이 있을 경우 이를 지급합니다[3]. 해지되었더라도 해약환급금을 받지 않았다면 해지일부터 3년 이내에 회사가 정한 절차로 부활(효력회복)을 청약할 수 있고, 이때 연체보험료에 이자를 더해 내야 하며 건강상태 등에 따라 승낙이 거절되거나 보장이 일부 제한될 수 있습니다[4]. 실제 처리 결과는 회사 심사에 따라 달라질 수 있습니다.",
+   "answer_type": "answered",
+   "citations": [
+    {
+     "chunk_id": "c00253",
+     "quote": "회사는 14일(보험기간이 1년 미만인 경우에는 7일) 이상의 기간을 납입최고(독촉)기간",
+     "status": "exact",
+     "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)",
+     "title": "제27조 보험료의 납입이 연체되는 경우 납입최고(독촉)와 계약의 해지",
+     "pages": [
+      68,
+      69
+     ],
+     "text": ""
+    },
+    {
+     "chunk_id": "c00255",
+     "quote": "납입최고(독촉)기간이 끝나는 날까지 보험료를 납입하지 않을 경우 납입최고(독촉)기간이 끝나는 날의 다음 날에 계약이 해지된다는 내용",
+     "status": "exact",
+     "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)",
+     "title": "제27조 보험료의 납입이 연체되는 경우 납입최고(독촉)와 계약의 해지",
+     "pages": [
+      68,
+      69
+     ],
+     "text": ""
+    },
+    {
+     "chunk_id": "c00260",
+     "quote": "제1항에 따라 계약이 해지된 경우에는 제33조(해약환급금) 제1항에 따른 해약환급금을 계약자에게 지급합니다.",
+     "status": "exact",
+     "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)",
+     "title": "제27조 보험료의 납입이 연체되는 경우 납입최고(독촉)와 계약의 해지",
+     "pages": [
+      68,
+      69
+     ],
+     "text": ""
+    },
+    {
+     "chunk_id": "c00261",
+     "quote": "해지된 날부터 3년 이내에 회사가 정한 절차에 따라 계약의 부활(효력회복)을 청약할 수 있습니다",
+     "status": "exact",
+     "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)",
+     "title": "제28조 보험료의 납입을 연체하여 해지된 계약의 부활(효력회복)",
+     "pages": [
+      69,
+      70
+     ],
+     "text": ""
+    }
+   ],
+   "cite_valid": 1.0,
+   "base_hit": true,
+   "retr_hit": true,
+   "cite_hit": true
+  },
+  {
+   "dialog": "q225",
+   "turn": 0,
+   "user": "보험금 지급이 늦어져 지급기일이 지난 뒤 31일째부터 60일째까지는 이자를 어떤 이율로 계산하나요?",
+   "gold": "q225",
+   "sec": 7.3,
+   "error": null,
+   "tool_calls": [
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "보험금 지급기일이 지난 후 31일째부터 60일째까지 적용되는 지연이자 이율",
+      "section": "자동"
+     },
+     "result_ids": [
+      "c00300",
+      "c00579",
+      "c00746",
+      "c01387",
+      "c00296"
+     ]
+    }
+   ],
+   "usage": {
+    "input_tokens": 4,
+    "output_tokens": 913,
+    "cache_read_input_tokens": 7716,
+    "cache_creation_input_tokens": 3478,
+    "answer_cache_hit": false
+   },
+   "answer": "지급기일이 지난 뒤 31일째부터 60일째까지는 '보험계약대출이율에 가산이율 4.0%를 더한 이율'로 계산합니다. 같은 약관의 기간별 기준에 따르면 61일~90일은 보험계약대출이율 + 6.0%, 91일 이후는 보험계약대출이율 + 8.0%가 적용됩니다. 지급이자는 연단위 복리로 계산하며, 계약자 등의 책임 있는 사유로 지급이 지연된 기간의 이자는 지급되지 않을 수 있습니다. 실제 지급 금액은 심사 결과에 따라 달라질 수 있습니다. [1]",
+   "answer_type": "answered",
+   "citations": [
+    {
+     "chunk_id": "c00300",
+     "quote": "지급기일의 31일 이후부터 60일 이내 기간보험계약대출이율 + 가산이율(4.0%)",
+     "status": "exact",
+     "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)",
+     "title": "부표1｜보험금 지급기준표",
+     "pages": [
+      78,
+      79,
+      80,
+      81
+     ],
+     "text": ""
+    }
+   ],
+   "cite_valid": 1.0,
+   "base_hit": true,
+   "retr_hit": true,
+   "cite_hit": true
+  },
+  {
+   "dialog": "q234",
+   "turn": 0,
+   "user": "통장 자동이체를 신청해 뒀는데 잔액이 없어서 돈이 안 빠졌다면 첫 달 보험료를 낸 걸로 쳐 주나요?",
+   "gold": "q234",
+   "sec": 8.9,
+   "error": null,
+   "tool_calls": [
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "자동이체 계좌 잔액 부족으로 보험료가 출금되지 않은 경우 보험료 납입으로 보는지 여부",
+      "section": "자동"
+     },
+     "result_ids": [
+      "c00235",
+      "c00247",
+      "c00250",
+      "c00034",
+      "c00257"
+     ]
+    },
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "제1회 보험료 납입 방법 및 자동이체 출금 실패 시 처리",
+      "section": "자동"
+     },
+     "result_ids": [
+      "c00235",
+      "c00200",
+      "c01376",
+      "c00251",
+      "c01390"
+     ]
+    }
+   ],
+   "usage": {
+    "input_tokens": 4,
+    "output_tokens": 1083,
+    "cache_read_input_tokens": 7725,
+    "cache_creation_input_tokens": 5776,
+    "answer_cache_hit": false
+   },
+   "answer": "약관 기준으로는 잔액 부족으로 자동이체가 안 된 경우 첫 달 보험료를 낸 것으로 보지 않습니다. 제24조 제1항은 자동이체 신청에 필요한 정보를 회사에 제공한 때를 제1회 보험료를 받은 때로 보되, 계약자의 책임 있는 사유로 자동이체가 불가능하면 보험료가 납입되지 않은 것으로 본다고 정하고 있습니다. 잔액 부족은 계약자가 관리해야 할 사유에 해당할 가능성이 높아, 이 경우 첫 달 보험료는 미납으로 처리될 수 있습니다. 다만 실제 처리는 회사의 확인에 따르므로, 출금 실패 사실을 빨리 확인하고 보험료를 직접 납입하는 것이 안전합니다.",
+   "answer_type": "answered",
+   "citations": [
+    {
+     "chunk_id": "c00235",
+     "quote": "계약자의 책임 있는 사유로 자동이체 또는 매출승인이 불가능한 경우에는 보험료가 납입되지 않은 것으로 봅니다.",
+     "status": "exact",
+     "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)",
+     "title": "제24조 제1회 보험료 및 회사의 보장개시",
+     "pages": [
+      65,
+      66,
+      67
+     ],
+     "text": ""
+    }
+   ],
+   "cite_valid": 1.0,
+   "base_hit": true,
+   "retr_hit": true,
+   "cite_hit": true
+  },
+  {
+   "dialog": "q241",
+   "turn": 0,
+   "user": "예전에 병원 다닌 이력을 담당 설계사한테만 말하고 서류엔 안 적었어요. 회사는 이걸 어떻게 보나요?",
+   "gold": "q241",
+   "sec": 11.7,
+   "error": null,
+   "tool_calls": [
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "계약 전 알릴 의무 위반 시 계약 해지 및 보험금 지급 거절 기준",
+      "section": "자동"
+     },
+     "result_ids": [
+      "c00187",
+      "c00194",
+      "c00065",
+      "c01345",
+      "c00191"
+     ]
+    },
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "설계사에게 구두로 한 고지는 계약 전 알릴 의무 이행으로 인정되는지",
+      "section": "자동"
+     },
+     "result_ids": [
+      "c00067",
+      "c01345",
+      "c00191",
+      "c00669",
+      "c00510"
+     ]
+    }
+   ],
+   "usage": {
+    "input_tokens": 4,
+    "output_tokens": 2114,
+    "cache_read_input_tokens": 7718,
+    "cache_creation_input_tokens": 6504,
+    "answer_cache_hit": false
+   },
+   "answer": "약관 기준으로 보면, 설계사에게만 말하고 청약서(서류)에 적지 않은 병력은 회사에 알리지 않은 것으로 간주됩니다. 약관 안내자료는 과거 질병 치료사실을 설계사에게만 알린 경우 \"보험회사에 알리지 않은 것으로 간주되므로 반드시 청약서에 서면으로 알리라\"고 명시하고 있고, 실제 민원 사례에서도 설계사에게만 말한 고지혈증·당뇨병이 인정되지 않아 계약이 해지된 것으로 나옵니다. 다만 설계사는 원칙적으로 회사를 대신해 고지를 받을 권한이 없어, 이 부분은 개별 상황에 따라 다르게 판단될 수 있습니다. 회사는 중요한 사실을 고의 또는 중과실로 다르게 알린 경우 계약을 해지하거나 보장을 제한할 수 있습니다. 해지는 회사가 위반 사실을 안 날부터 1개월, 계약 체결일부터 3년 안에서만 가능하고, 보장개시 후 2년(질병은 진단계약 기준 1년)이 지났거나 계약 후 3년이 지나면 해지·보장제한이 제한됩니다. 또한 위반 사실이 보험금 지급사유 발생에 영향을 미쳤음을 회사가 증명하지 못하면 해지 이전에 발생한 보험금은 지급됩니다. 실제 지급 여부는 심사 결과에 따라 달라질 수 있으니, 지금이라도 청약서 또는 정정 절차를 통해 서면으로 정확히 알리는 것을 상담 담당자나 회사에 확인해 보시기 바랍니다.",
+   "answer_type": "answered",
+   "citations": [
+    {
+     "chunk_id": "c00067",
+     "quote": "청약서의 질문사항과 과거 질병 치료사실 등에 대하여 보험설계사에게만 알린 경우 보험회사에 알리지 않은 것으로 간주되므로, 반드시 청약서에 서면으로 알리시기 바랍니다.",
+     "status": "exact",
+     "section": "안내자료(주계약 약관 앞부분)",
+     "title": "23쪽",
+     "pages": [
+      23
+     ],
+     "text": ""
+    },
+    {
+     "chunk_id": "c00067",
+     "quote": "A씨는 고지혈증, 당뇨병으로 90일간 투약처방 받은 사실을 보험설계사에게만 알려주고, 청약서에 기재하지 않은 채 ◦◦질병보험에 가입하였으며",
+     "status": "exact",
+     "section": "안내자료(주계약 약관 앞부분)",
+     "title": "23쪽",
+     "pages": [
+      23
+     ],
+     "text": ""
+    },
+    {
+     "chunk_id": "c00067",
+     "quote": "보험설계사는 독자적으로 보험회사를 대리하여 보험계약을 체결할 권한이나 고지의무를 수령할 권한이 없음",
+     "status": "exact",
+     "section": "안내자료(주계약 약관 앞부분)",
+     "title": "23쪽",
+     "pages": [
+      23
+     ],
+     "text": ""
+    },
+    {
+     "chunk_id": "c00187",
+     "quote": "회사가 최초계약 체결 당시에 그 사실을 알았거나 과실로 인하여 알지 못하였을 때",
+     "status": "exact",
+     "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)",
+     "title": "제14조 계약 전 알릴 의무 위반의 효과",
+     "pages": [
+      53,
+      54
+     ],
+     "text": ""
+    },
+    {
+     "chunk_id": "c00187",
+     "quote": "회사가 그 사실을 안 날부터 1개월 이상 지났거나 또는 보장개시일부터 보험금 지급사유가 발생하지 않고 2년(진단계약의 경우 질병에 대하여는 1년)이 지났을 때",
+     "status": "exact",
+     "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)",
+     "title": "제14조 계약 전 알릴 의무 위반의 효과",
+     "pages": [
+      53,
+      54
+     ],
+     "text": ""
+    },
+    {
+     "chunk_id": "c00187",
+     "quote": "최초계약 체결일부터 3년이 지났을 때",
+     "status": "exact",
+     "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)",
+     "title": "제14조 계약 전 알릴 의무 위반의 효과",
+     "pages": [
+      53,
+      54
+     ],
+     "text": ""
+    },
+    {
+     "chunk_id": "c00194",
+     "quote": "제13조(계약 전 알릴 의무)의 계약 전 알릴 의무를 위반한 사실이 보험금 지급사유 발생에 영향을 미쳤음을 회사가 증명하지 못한 경우에는 제1항에도 불구하고 계약의 해지 또는 보장을 제한하기 이전까지 발생한 해당보험금을 지급합니다.",
+     "status": "exact",
+     "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)",
+     "title": "제14조 계약 전 알릴 의무 위반의 효과",
+     "pages": [
+      53,
+      54
+     ],
+     "text": ""
+    },
+    {
+     "chunk_id": "c00191",
+     "quote": "다만, 보험설계사 등의 행위가 없었다 하더라도 계약자 또는 피보험자가 사실대로 고지하지 않거나 부실한 고지를 했다고 인정되는 경우에는 계약을 해지하거나 보장을 제한할 수 있습니다.",
+     "status": "exact",
+     "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)",
+     "title": "제14조 계약 전 알릴 의무 위반의 효과",
+     "pages": [
+      53,
+      54
+     ],
+     "text": ""
+    }
+   ],
+   "cite_valid": 1.0,
+   "base_hit": true,
+   "retr_hit": true,
+   "cite_hit": true
+  },
+  {
+   "dialog": "q249",
+   "turn": 0,
+   "user": "내 신용정보가 사실과 달라서 바로잡아 달라고 했고 그 요구가 정당하다고 인정되면, 회사가 손보고 결과를 알려주기까지 며칠 안에 해야 하나요?",
+   "gold": "q249",
+   "sec": 7.0,
+   "error": null,
+   "tool_calls": [
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "계약자가 신용정보의 사실과 다른 내용의 정정을 요구하고 그 요구가 정당하다고 인정되면 회사가 정정 처리하고 결과를 통지하는 기간",
+      "section": "자동"
+     },
+     "result_ids": [
+      "c00015",
+      "c00019",
+      "c00007",
+      "c00189",
+      "c00268"
+     ]
+    }
+   ],
+   "usage": {
+    "input_tokens": 4,
+    "output_tokens": 891,
+    "cache_read_input_tokens": 7739,
+    "cache_creation_input_tokens": 3564,
+    "answer_cache_hit": false
+   },
+   "answer": "신용정보 정정 요구가 정당하다고 인정되면, 회사는 해당 정보의 제공·이용을 중단하고 사실 여부를 조사한 뒤, 사실과 다르거나 확인할 수 없는 정보는 삭제하거나 정정하고 **7일 이내**에 알려 드린다고 안내자료에 나와 있습니다. 처리 결과에 이의가 있으면 금융위원회에 시정을 요청할 수 있습니다. 다만 이 내용은 안내자료의 개인신용정보 관련 안내 문구이며, 실제 처리 기간은 접수 상황에 따라 달라질 수 있습니다[1].",
+   "answer_type": "answered",
+   "citations": [
+    {
+     "chunk_id": "c00015",
+     "quote": "그 요구가 정당한 사유가 있다고 인정되면, 고객님의 해당 정보에 대해 제공 및 이용을 중단한 후 사실 인지를 조사하여 사실과 다르거나 확인할 수 없는 신용정보는 삭제하거나 정정한 후 7일 이내에 알려 드립니다.",
+     "status": "exact",
+     "section": "안내자료(주계약 약관 앞부분)",
+     "title": "4쪽",
+     "pages": [
+      4
+     ],
+     "text": ""
+    }
+   ],
+   "cite_valid": 1.0,
+   "base_hit": true,
+   "retr_hit": true,
+   "cite_hit": true
+  }
+ ]
+}
