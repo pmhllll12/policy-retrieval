@@ -3,14 +3,19 @@
 대회에서 만든 약관 검색 시스템(BM25 + bge-m3 + ko-reranker) 위에 Claude(`claude-opus-5-5`)를 얹은 상담 챗봇.
 
 ## 실행
+기본 백엔드는 **headless**(API 키 없이 Claude Code 구독, 아래 "헤드리스 백엔드" 참고).
 ```bash
-# API 키 (코드에 넣지 말 것)
-$env:ANTHROPIC_API_KEY = "sk-ant-..."      # PowerShell
-
-python chatbot/cli.py --debug              # 터미널
-streamlit run chatbot/app.py               # 웹 UI
-python chatbot/eval_chat.py --judge        # 멀티턴 시나리오 평가
-python chatbot/eval_chat.py --single --limit=30 --judge   # gold.json 단일턴 평가
+python chatbot/cli.py --model=claude-haiku-5-5 --debug   # 터미널
+streamlit run chatbot/app.py                             # 웹 UI
+python chatbot/eval_chat.py --model=claude-haiku-5-5 --effort=low   # 멀티턴 시나리오 평가
+```
+API 키 버전은 `--backend=api`를 붙인다 (LLM 심사 `--judge`는 API 키 버전에서만).
+```bash
+$env:ANTHROPIC_API_KEY = "sk-ant-..."      # PowerShell, 코드에 넣지 말 것
+python chatbot/cli.py --backend=api --debug
+streamlit run chatbot/app.py -- --backend=api
+python chatbot/eval_chat.py --backend=api --judge
+python chatbot/eval_chat.py --backend=api --single --limit=30 --judge   # gold.json 단일턴 평가
 ```
 
 ## 파일
@@ -42,9 +47,9 @@ python chatbot/eval_chat.py --single --limit=30 --judge   # gold.json 단일턴 
 ## 헤드리스 백엔드 (API 키 없이, Claude Code 구독)
 
 ```bash
-python chatbot/cli.py --backend=headless --model=claude-haiku-5-5 --debug
-streamlit run chatbot/app.py -- --backend=headless
-python chatbot/eval_chat.py --backend=headless --model=claude-haiku-5-5 --effort=low
+python chatbot/cli.py --model=claude-haiku-5-5 --debug
+streamlit run chatbot/app.py
+python chatbot/eval_chat.py --model=claude-haiku-5-5 --effort=low
 ```
 검색 MCP 서버(`mcp_server.py`, http://127.0.0.1:8765/mcp)는 없으면 자동으로 뜬다(모델 로딩 ~40초, 로그 `cache/mcp_server.log`).
 ※ 구독 로그인은 본인 개발·시연용. 다른 사람이 쓰는 서비스로 배포하려면 API 키 버전을 쓸 것.

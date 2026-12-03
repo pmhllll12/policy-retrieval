@@ -1,4 +1,4 @@
-"""웹 챗봇 UI: streamlit run chatbot/app.py  [-- --backend=headless]"""
+"""웹 챗봇 UI: streamlit run chatbot/app.py  [-- --backend=api]  (기본: headless)"""
 import argparse
 import os
 import sys
@@ -10,7 +10,7 @@ from bot import MODEL, PolicyChatbot  # noqa: E402
 from engine import PolicyRetriever  # noqa: E402
 
 _ap = argparse.ArgumentParser()
-_ap.add_argument("--backend", choices=["api", "headless"], default="api")
+_ap.add_argument("--backend", choices=["api", "headless"], default="headless")
 BACKEND = _ap.parse_known_args()[0].backend
 
 st.set_page_config(page_title="치아보험 약관 상담 챗봇", page_icon="🦷")

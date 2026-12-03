@@ -1,4 +1,4 @@
-"""터미널 챗봇: python chatbot/cli.py [--backend=api|headless] [--model=claude-opus-5-5] [--effort=medium] [--debug]
+"""터미널 챗봇: python chatbot/cli.py [--backend=headless|api] [--model=claude-opus-5-5] [--effort=medium] [--debug]
 headless: API 키 없이 Claude Code(claude -p) 구독으로 실행
 명령: /reset 대화 초기화, /quit 종료
 """
@@ -15,7 +15,7 @@ from engine import PolicyRetriever  # noqa: E402
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--backend", choices=["api", "headless"], default="api")
+    ap.add_argument("--backend", choices=["api", "headless"], default="headless")
     ap.add_argument("--model", default=MODEL)
     ap.add_argument("--effort", default="medium", choices=["low", "medium", "high", "xhigh", "max"])
     ap.add_argument("--debug", action="store_true", help="도구 호출·토큰 사용량 표시")

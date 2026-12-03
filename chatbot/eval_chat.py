@@ -2,9 +2,9 @@
 
   python chatbot/eval_chat.py                       # 멀티턴 시나리오(scenarios.json) 평가
   python chatbot/eval_chat.py --single --limit=20   # gold.json 단일턴 질문 평가
-  python chatbot/eval_chat.py --judge               # + LLM 심사(정답성·근거성)
   python chatbot/eval_chat.py --tag=effort_low --effort=low   # 설정 바꿔 비교
-  python chatbot/eval_chat.py --backend=headless --model=claude-haiku-5-5   # API 키 없이 (Claude Code 구독)
+  python chatbot/eval_chat.py --model=claude-haiku-5-5   # 기본 backend=headless (Claude Code 구독)
+  python chatbot/eval_chat.py --backend=api --judge      # API 키 버전 + LLM 심사
 
 턴별 지표
 - base_hit   : (LLM 없이) 사용자 발화를 그대로 검색했을 때 상위 5개에 정답 근거가 있는가 → 비교 기준선
@@ -83,7 +83,7 @@ def main():
     ap.add_argument("--single", action="store_true", help="gold.json 단일턴 평가")
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--only", default="", help="쉼표로 시나리오 id 일부만")
-    ap.add_argument("--backend", choices=["api", "headless"], default="api")
+    ap.add_argument("--backend", choices=["api", "headless"], default="headless")
     ap.add_argument("--no-answer-cache", action="store_true", help="headless 답변 캐시 끄기")
     ap.add_argument("--layout", choices=["stable", "naive"], default="stable", help="headless 기록 배치 (캐시 비교 실험)")
     ap.add_argument("--model", default=MODEL)
