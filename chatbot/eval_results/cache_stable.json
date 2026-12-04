@@ -1,0 +1,828 @@
+{
+ "args": {
+  "single": false,
+  "limit": 0,
+  "only": "S1_보험료납입흐름,S3_치과담보_생략질문,S10_표준하체_생략",
+  "backend": "headless",
+  "no_answer_cache": true,
+  "layout": "stable",
+  "model": "claude-haiku-5-5",
+  "effort": "low",
+  "judge": false,
+  "tag": "cache_stable"
+ },
+ "summary": {
+  "turns": 11,
+  "errors": 2,
+  "base_hit": 0.6,
+  "retr_hit": 0.8,
+  "cite_hit": 0.8,
+  "cite_valid": 1.0,
+  "type_ok": null,
+  "followup_base_hit": 0.5,
+  "followup_retr_hit": 0.75,
+  "avg_tool_calls": 2.27,
+  "avg_sec": 15.7,
+  "input_tokens": 76,
+  "output_tokens": 29596,
+  "cache_read_input_tokens": 268025,
+  "cache_creation_input_tokens": 82974
+ },
+ "rows": [
+  {
+   "dialog": "S1_보험료납입흐름",
+   "turn": 0,
+   "user": "보험료를 미리 몇 달치 한꺼번에 낼 수도 있나요?",
+   "gold": "q016",
+   "sec": 7.4,
+   "error": null,
+   "tool_calls": [
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "보험료를 여러 달치 한꺼번에 미리 납입(선납)할 수 있는지 여부",
+      "section": "자동"
+     },
+     "result_ids": [
+      "c00246",
+      "c00401",
+      "c00539",
+      "c00893",
+      "c00072"
+     ]
+    },
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "보험료 납입 방법 및 선납 가능 기간",
+      "section": "자동"
+     },
+     "result_ids": [
+      "c00400",
+      "c00538",
+      "c00707",
+      "c00246",
+      "c00893"
+     ]
+    }
+   ],
+   "usage": {
+    "input_tokens": 4,
+    "output_tokens": 810,
+    "cache_read_input_tokens": 8472,
+    "cache_creation_input_tokens": 4871,
+    "answer_cache_hit": false
+   },
+   "answer": "네, 가능합니다. 주계약 제25조에 따르면 계약자는 당월분을 제외하고 6개월분 이하의 보험료를 미리 낼 수 있습니다[1]. 다만 선납보험료는 약정한 보험료의 배수로 내야 합니다[1]. 예를 들어 월 보험료가 정해져 있다면 그 금액의 정수배 단위로 납입하는 방식입니다. 구체적인 선납 가능 금액과 방법은 계약 내용과 회사 절차에 따라 달라질 수 있으니 확인이 필요합니다.",
+   "answer_type": "answered",
+   "citations": [
+    {
+     "chunk_id": "c00246",
+     "quote": "계약자는 당월분을 제외하여 6개월분 이하의 보험료를 선납할 수 있으며, 선납보험료는 약정한 보험료의 배수로 납입하여야 합니다.",
+     "status": "exact",
+     "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)",
+     "title": "제25조 제2회 이후 보험료의 납입",
+     "pages": [
+      67
+     ],
+     "text": ""
+    }
+   ],
+   "cite_valid": 1.0,
+   "base_hit": true,
+   "retr_hit": true,
+   "cite_hit": true
+  },
+  {
+   "dialog": "S1_보험료납입흐름",
+   "turn": 1,
+   "user": "반대로 보험료를 계속 못 내면 회사가 어떻게 하고 언제 계약이 끝나요?",
+   "gold": "q162",
+   "sec": 14.2,
+   "error": null,
+   "tool_calls": [
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "보험료를 계속 내지 못했을 때(납입 연체) 회사가 취하는 조치와 계약이 해지되는 시점",
+      "section": "주계약(ThePride신한우리아이치아보험PlusIII)"
+     },
+     "result_ids": []
+    },
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "제2회 이후 보험료 납입 연체 시 계약 효력 상실 및 납입 유예 기간"
+     },
+     "result_ids": [
+      "c00252",
+      "c00712",
+      "c00403",
+      "c00034",
+      "c00068"
+     ]
+    },
+    {
+     "name": "read_clause",
+     "input": {
+      "chunk_id": "c00252"
+     },
+     "result_ids": [
+      "c00252"
+     ]
+    },
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "보험료를 납입하지 않아 해지된 계약의 부활(효력회복) 청약 조건과 기간",
+      "section": "주계약(ThePride신한우리아이치아보험PlusIII)"
+     },
+     "result_ids": []
+    },
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "보험료를 납입하지 않아 해지된 계약의 부활(효력회복) 청약 조건과 기간",
+      "section": "자동"
+     },
+     "result_ids": [
+      "c00071",
+      "c00261",
+      "c00265",
+      "c00202",
+      "c00263"
+     ]
+    }
+   ],
+   "usage": {
+    "input_tokens": 8,
+    "output_tokens": 1994,
+    "cache_read_input_tokens": 26909,
+    "cache_creation_input_tokens": 9155,
+    "answer_cache_hit": false
+   },
+   "answer": "보험료를 제2회 이후 납입기일까지 내지 않으면, 회사는 14일 이상(보험기간 1년 미만이면 7일 이상)의 납입최고(독촉)기간을 정해 계약자에게 연체보험료를 내야 한다는 내용과, 그 기간이 끝나도 내지 않으면 기간 종료 다음 날에 계약이 해지된다는 내용을 서면·전화·전자문서 등으로 알려줍니다[1]. 이 기간 안에 내지 않으면 계약은 해지되고, 해지 전에 생긴 보험금 지급사유는 그대로 보장됩니다. 해지되면 해약환급금에서 보험계약대출 원금과 이자가 즉시 차감됩니다[1]. 해지된 날부터 3년 이내에 해약환급금을 받지 않았다면 회사가 정한 절차에 따라 부활(효력회복)을 청약할 수 있으며, 이때 연체보험료에 이자를 더해 내야 하고 회사의 승낙이 필요합니다[2][3]. 실제 해지 시점과 부활 승낙 여부는 납입 상황과 심사에 따라 달라질 수 있습니다.\n\n근거:\n[1] c00252 제27조 보험료의 납입이 연체되는 경우 납입최고(독촉)와 계약의 해지 ①: \"납입최고(독촉)기간이 끝나는 날까지 보험료를 납입하지 않을 경우 납입최고(독촉)기간이 끝나는 날의 다음 날에 계약이 해지된다는 내용\"\n[2] c00261 제28조 보험료의 납입을 연체하여 해지된 계약의 부활(효력회복) ①: \"해지된 날부터 3년 이내에 회사가 정한 절차에 따라 계약의 부활(효력회복)을 청약할 수 있습니다.\"\n[3] c00071 안내자료 25쪽 (6): \"회사가 정한 절차에 따라 보험계약의 부활(효력회복)을 청약할 수 있습니다\" / 주의사항: \"합리적인 사유가 있는 경우 부활(효력회복)을 거절하거나 보장의 일부를 제한할 수 있습니다.\"",
+   "answer_type": "answered",
+   "citations": [
+    {
+     "chunk_id": "c00252",
+     "quote": "납입최고(독촉)기간이 끝나는 날까지 보험료를 납입하지 않을 경우 납입최고(독촉)기간이 끝나는 날의 다음 날에 계약이 해지된다는 내용",
+     "status": "exact",
+     "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)",
+     "title": "제27조 보험료의 납입이 연체되는 경우 납입최고(독촉)와 계약의 해지",
+     "pages": [
+      68,
+      69
+     ],
+     "text": ""
+    },
+    {
+     "chunk_id": "c00261",
+     "quote": "해지된 날부터 3년 이내에 회사가 정한 절차에 따라 계약의 부활(효력회복)을 청약할 수 있습니다.",
+     "status": "exact",
+     "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)",
+     "title": "제28조 보험료의 납입을 연체하여 해지된 계약의 부활(효력회복)",
+     "pages": [
+      69,
+      70
+     ],
+     "text": ""
+    },
+    {
+     "chunk_id": "c00071",
+     "quote": "합리적인 사유가 있는 경우 부활(효력회복)을 거절하거나 보장의 일부를 제한할 수 있습니다.",
+     "status": "exact",
+     "section": "안내자료(주계약 약관 앞부분)",
+     "title": "25쪽",
+     "pages": [
+      25
+     ],
+     "text": ""
+    }
+   ],
+   "cite_valid": 1.0,
+   "base_hit": true,
+   "retr_hit": true,
+   "cite_hit": true
+  },
+  {
+   "dialog": "S1_보험료납입흐름",
+   "turn": 2,
+   "user": "그렇게 끝난 계약은 몇 년 안에 되살릴 수 있어요?",
+   "gold": "q201",
+   "sec": 6.7,
+   "error": null,
+   "tool_calls": [
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "보험료 연체로 해지된 계약의 부활(효력회복)을 청약할 수 있는 기간은 해지된 날부터 얼마 이내인가",
+      "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)"
+     },
+     "result_ids": [
+      "c00261",
+      "c00265",
+      "c00202",
+      "c00263",
+      "c00109"
+     ]
+    }
+   ],
+   "usage": {
+    "input_tokens": 4,
+    "output_tokens": 838,
+    "cache_read_input_tokens": 10469,
+    "cache_creation_input_tokens": 4399,
+    "answer_cache_hit": false
+   },
+   "answer": "해지된 계약은 해지된 날부터 3년 이내에 부활(효력회복)을 청약할 수 있습니다[1]. 단, 해약환급금을 받지 않은 경우에만 해당하며(보험계약대출 등으로 차감되었거나 해약환급금이 없는 경우 포함), 회사가 부활을 승낙하면 청약일까지의 연체보험료에 이자를 더해 내야 합니다[1]. 부활 청약 후에도 회사의 승낙과 심사가 필요하므로 실제 부활 가능 여부는 달라질 수 있습니다.",
+   "answer_type": "answered",
+   "citations": [
+    {
+     "chunk_id": "c00261",
+     "quote": "계약자는 해지된 날부터 3년 이내에 회사가 정한 절차에 따라 계약의 부활(효력회복)을 청약할 수 있습니다.",
+     "status": "exact",
+     "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)",
+     "title": "제28조 보험료의 납입을 연체하여 해지된 계약의 부활(효력회복)",
+     "pages": [
+      69,
+      70
+     ],
+     "text": ""
+    }
+   ],
+   "cite_valid": 1.0,
+   "base_hit": true,
+   "retr_hit": true,
+   "cite_hit": true
+  },
+  {
+   "dialog": "S1_보험료납입흐름",
+   "turn": 3,
+   "user": "그때 특약은 따로 말 안 하면 어떻게 돼요?",
+   "gold": "q243",
+   "sec": 15.8,
+   "error": null,
+   "tool_calls": [
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "주계약이 해지되거나 부활(효력회복)될 때 특약도 함께 해지 또는 부활되는지",
+      "section": "자동"
+     },
+     "result_ids": [
+      "c00264",
+      "c00262",
+      "c00195",
+      "c00202",
+      "c01357"
+     ]
+    },
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "부활(효력회복) 청약 시 특약의 부활 여부와 특약 별도 청약 필요성",
+      "section": "주계약(ThePride신한우리아이치아보험PlusIII)"
+     },
+     "result_ids": []
+    },
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "주계약이 해지되면 이 특약도 함께 해지되고 특약 효력이 상실되는지",
+      "section": "크라운치료보장특약A10"
+     },
+     "result_ids": [
+      "c00544",
+      "c00555",
+      "c00531",
+      "c00565",
+      "c00540"
+     ]
+    },
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "주계약 부활 시 특약을 부활하려면 별도 청약과 회사 승낙이 필요한지",
+      "section": "자동"
+     },
+     "result_ids": [
+      "c00265",
+      "c00262",
+      "c00198",
+      "c00106",
+      "c00108"
+     ]
+    }
+   ],
+   "usage": {
+    "input_tokens": 6,
+    "output_tokens": 2470,
+    "cache_read_input_tokens": 22394,
+    "cache_creation_input_tokens": 9720,
+    "answer_cache_hit": false
+   },
+   "answer": "특약을 따로 신청하지 않으면, 주계약과 함께 부활을 청약한 것으로 봅니다. 크라운치료보장특약A10 기준으로, 보험료를 내지 않아 주계약이 해지되면 그 특약도 함께 해지되지만, 특약 보험료를 다 낸 뒤 주계약 보험료 연체로 해지되고 해약환급금을 받지 않은 경우에는 특약이 해지되지 않습니다[1]. 주계약을 부활할 때 계약자가 별도 신청을 하지 않으면 특약도 동시에 부활 청약한 것으로 보며, 특약은 주계약 부활이 승낙된 경우에만 함께 부활됩니다[2]. 다만 특약 보험료 연체로 특약만 해지된 경우에는 해지일부터 3년 이내에 특약을 따로 부활 청약할 수 있습니다[2]. 이 내용은 크라운치료보장특약A10 조항이며, 보철·임플란트 특약은 이번에 확인하지 않았으니 해당 특약 약관을 함께 확인하시기 바랍니다. 실제 부활 여부는 회사 승낙과 심사에 따라 달라질 수 있습니다.",
+   "answer_type": "partial",
+   "citations": [
+    {
+     "chunk_id": "c00544",
+     "quote": "보험료를 납입하지 않아 주계약이 해지된 경우에는 이 특약도 해지합니다. 다만, 이 특약의 보험료 납입이 완료된 이후에 주계약의 보험료를 납입하지 않아 주계약이 해지되었으나 해약환급금을 받지 않은 경우",
+     "status": "exact",
+     "section": "크라운치료보장특약A10",
+     "title": "제19조 보험료의 납입이 연체되는 경우 납입최고(독촉)와 특약의 해지",
+     "pages": [
+      140,
+      141
+     ],
+     "text": ""
+    },
+    {
+     "chunk_id": "c00555",
+     "quote": "주계약의 부활(효력회복)청약시 계약자로부터 별도의 신청이 없을 때에는 이 특약도 동시에 부활(효력회복)을 청약한 것으로 봅니다.",
+     "status": "exact",
+     "section": "크라운치료보장특약A10",
+     "title": "제20조 보험료의 납입을 연체하여 해지된 특약의 부활(효력회복)",
+     "pages": [
+      141,
+      142
+     ],
+     "text": ""
+    }
+   ],
+   "cite_valid": 1.0,
+   "base_hit": false,
+   "retr_hit": true,
+   "cite_hit": true
+  },
+  {
+   "dialog": "S3_치과담보_생략질문",
+   "turn": 0,
+   "user": "스케일링 받으면 보험금이 얼마 나와요?",
+   "gold": "q032",
+   "sec": 13.1,
+   "error": null,
+   "tool_calls": [
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "스케일링(치석제거) 치료 시 보험금 지급 기준과 금액",
+      "section": "자동"
+     },
+     "result_ids": [
+      "c00283",
+      "c00284",
+      "c00282",
+      "c00299",
+      "c00127"
+     ]
+    },
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "치석제거 스케일링 보험금 지급률 부표 보험금 지급기준표",
+      "section": "자동"
+     },
+     "result_ids": [
+      "c00284",
+      "c00282",
+      "c00283",
+      "c00299",
+      "c00288"
+     ]
+    }
+   ],
+   "usage": {
+    "input_tokens": 6,
+    "output_tokens": 2319,
+    "cache_read_input_tokens": 18005,
+    "cache_creation_input_tokens": 6780,
+    "answer_cache_hit": false
+   },
+   "answer": "스케일링(치석제거) 치료를 받으면 보험가입금액의 0.1%를 받으실 수 있습니다[1]. 예를 들어 가입금액이 1,000만 원이면 10만 원입니다. 이 보험금은 치주질환(잇몸질환) 치료를 위한 스케일링을 진단받고, 건강보험이 적용되는 치과에서 받았을 때 지급되며, 치료 1회당 연간 1회를 한도로 합니다[1]. 또한 치석제거(스케일링) 치료보장개시일부터 90일이 지난 날 이후에 받아야 보장됩니다[2]. 실제 지급 여부와 금액은 심사 결과에 따라 달라질 수 있습니다.",
+   "answer_type": "answered",
+   "citations": [
+    {
+     "chunk_id": "c00283",
+     "quote": "치석제거(스케일링) 치료보험금보험기간 중 피보험자가 「치석제거(스케일링)치료보장개시일 이후에 치주질환(잇몸질환)치료를 위한 치석제거(스케일링)를 진단확정 받고",
+     "status": "exact",
+     "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)",
+     "title": "부표1｜보험금 지급기준표",
+     "pages": [
+      78,
+      79,
+      80,
+      81
+     ],
+     "text": ""
+    },
+    {
+     "chunk_id": "c00288",
+     "quote": "치석제거(스케일링)치료보장개시일 및 파노라마촬영보장개시일은 최초계약의 계약일 또는 최초계약 및 갱신계약의 부활(효력회복)일부터 그 날을 포함하여 90일이 지난 날의 다음날로 합니다.",
+     "status": "exact",
+     "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)",
+     "title": "부표1｜보험금 지급기준표",
+     "pages": [
+      78,
+      79,
+      80,
+      81
+     ],
+     "text": ""
+    }
+   ],
+   "cite_valid": 1.0,
+   "base_hit": true,
+   "retr_hit": true,
+   "cite_hit": true
+  },
+  {
+   "dialog": "S3_치과담보_생략질문",
+   "turn": 1,
+   "user": "파노라마 찍는 건요?",
+   "gold": "q233",
+   "sec": 25.6,
+   "error": null,
+   "tool_calls": [
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "파노라마촬영 보험금 지급 기준과 보장 조건",
+      "section": "자동"
+     },
+     "result_ids": [
+      "c00285",
+      "c00157",
+      "c00283",
+      "c00122",
+      "c00127"
+     ]
+    }
+   ],
+   "usage": {
+    "input_tokens": 12,
+    "output_tokens": 5956,
+    "cache_read_input_tokens": 48707,
+    "cache_creation_input_tokens": 9355,
+    "answer_cache_hit": false
+   },
+   "answer": "파노라마 촬영을 받으면 보험가입금액의 0.05%를 받으실 수 있습니다[1]. 예를 들어 가입금액이 1,000만 원이면 5만 원입니다. 국민건강보험 또는 의료급여 항목에 해당하는 파노라마 촬영을 의료기관 중 치과에서 받았을 때 지급되며, 촬영 1회당 연간 1회를 한도로 합니다[1]. 보장은 파노라마촬영보장개시일 이후에 파노라마 촬영을 진단확정 받은 경우에만 해당하고, 이 개시일은 계약일 또는 부활일부터 90일이 지난 날의 다음날입니다[2]. 실제 지급 여부와 금액은 심사 결과에 따라 달라질 수 있습니다.",
+   "answer_type": "answered",
+   "citations": [
+    {
+     "chunk_id": "c00285",
+     "quote": "의료기관 중 치과에서 국민건강보험법에 정한 보험급여 또는 의료급여법에서 정한 의료급여 항목에 해당하는 파노라마 촬영」을 받았을 때(촬영 1회당, 연간 1회를 한도로 함)보험가입금액의 0.05%",
+     "status": "exact",
+     "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)",
+     "title": "부표1｜보험금 지급기준표",
+     "pages": [
+      78,
+      79,
+      80,
+      81
+     ],
+     "text": ""
+    },
+    {
+     "chunk_id": "c00288",
+     "quote": "치석제거(스케일링)치료보장개시일 및 파노라마촬영보장개시일은 최초계약의 계약일 또는 최초계약 및 갱신계약의 부활(효력회복)일부터 그 날을 포함하여 90일이 지난 날의 다음날로 합니다.",
+     "status": "exact",
+     "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)",
+     "title": "부표1｜보험금 지급기준표",
+     "pages": [
+      78,
+      79,
+      80,
+      81
+     ],
+     "text": ""
+    }
+   ],
+   "cite_valid": 1.0,
+   "base_hit": true,
+   "retr_hit": true,
+   "cite_hit": true
+  },
+  {
+   "dialog": "S3_치과담보_생략질문",
+   "turn": 2,
+   "user": "이 뽑는 건요? 애들 젖니랑 어른 이 따로 알려주세요",
+   "gold": "q110",
+   "sec": 11.2,
+   "error": null,
+   "tool_calls": [
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "발치 치료 보험금 영구치 어른 이 발치 보장 기준",
+      "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)"
+     },
+     "result_ids": [
+      "c00282",
+      "c00124",
+      "c00154",
+      "c00290",
+      "c00163"
+     ]
+    },
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "유치 발치 젖니 뽑은 경우 보험금 지급 제외",
+      "section": "자동"
+     },
+     "result_ids": [
+      "c00154",
+      "c00143",
+      "c00146",
+      "c00054",
+      "c00322"
+     ]
+    }
+   ],
+   "usage": {
+    "input_tokens": 4,
+    "output_tokens": 1672,
+    "cache_read_input_tokens": 10322,
+    "cache_creation_input_tokens": 6603,
+    "answer_cache_hit": false
+   },
+   "answer": "발치(이 뽑기) 치료를 받으면 치료한 치아 1개당 보험금이 나오며, 젖니(유치)와 어른 이(영구치)의 지급액이 다릅니다. 유치는 보험가입금액의 0.2%, 영구치는 보험가입금액의 1%입니다[1]. 예를 들어 가입금액이 1,000만 원이면 젖니는 20만 원, 어른 이는 10만 원입니다. 다만 치아관련 질병 또는 재해가 직접적인 원인이어야 하고, 발치치료보장개시일 이후에 발치치료를 진단확정 받은 경우에만 해당합니다[2]. 연간 보장 한도는 최초계약 2년 미만일 때 유치 연간 3개, 영구치 연간 3개이며, 2년 이후와 갱신계약에서는 개수 제한이 없습니다[3]. 실제 지급 여부와 금액은 심사 결과에 따라 달라질 수 있습니다.",
+   "answer_type": "answered",
+   "citations": [
+    {
+     "chunk_id": "c00282",
+     "quote": "유 치보험가입금액의 0.2%영구치보험가입금액의 1%",
+     "status": "exact",
+     "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)",
+     "title": "부표1｜보험금 지급기준표",
+     "pages": [
+      78,
+      79,
+      80,
+      81
+     ],
+     "text": ""
+    },
+    {
+     "chunk_id": "c00282",
+     "quote": "(치료치아 1개당)",
+     "status": "exact",
+     "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)",
+     "title": "부표1｜보험금 지급기준표",
+     "pages": [
+      78,
+      79,
+      80,
+      81
+     ],
+     "text": ""
+    },
+    {
+     "chunk_id": "c00154",
+     "quote": "영구치 연간 3개",
+     "status": "exact",
+     "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)",
+     "title": "제4조  보험금 지급에 관한 세부규정",
+     "pages": [
+      41,
+      42,
+      43,
+      44,
+      45
+     ],
+     "text": ""
+    }
+   ],
+   "cite_valid": 1.0,
+   "base_hit": false,
+   "retr_hit": true,
+   "cite_hit": true
+  },
+  {
+   "dialog": "S3_치과담보_생략질문",
+   "turn": 3,
+   "user": "교정 때문에 뽑은 것도 되나요?",
+   "gold": "q137",
+   "sec": 9.4,
+   "error": null,
+   "tool_calls": [
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "교정치료 목적으로 발치한 치아도 발치치료 보험금을 지급하는지",
+      "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)"
+     },
+     "result_ids": [
+      "c00147",
+      "c00144",
+      "c00124",
+      "c00154",
+      "c01337"
+     ]
+    },
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "발치치료보험금 지급 제외 사유 교정치료 목적 면책",
+      "section": "자동"
+     },
+     "result_ids": [
+      "c00147",
+      "c00638",
+      "c00351",
+      "c00353",
+      "c00054"
+     ]
+    }
+   ],
+   "usage": {
+    "input_tokens": 4,
+    "output_tokens": 1058,
+    "cache_read_input_tokens": 12029,
+    "cache_creation_input_tokens": 6708,
+    "answer_cache_hit": false
+   },
+   "answer": "교정을 목적으로 한 발치는 발치치료보험금이 지급되지 않습니다. 약관에는 라미네이트, 잇몸성형 등 미용 목적이나 치아교정을 목적으로 치료하는 경우에는 치료보험금을 지급하지 않는다고 되어 있습니다[1]. 다만 교정 목적이 아니라 치아관련 질병이나 재해가 직접적인 원인이어서 발치한 경우라면 다른 지급 조건을 충족하는지 따져볼 수 있으니, 실제 지급 여부는 심사 결과에 따라 달라질 수 있습니다.",
+   "answer_type": "answered",
+   "citations": [
+    {
+     "chunk_id": "c00147",
+     "quote": "라미네이트, 잇몸성형 등 미용 상의 치료나 치아교정을 목적으로 치료하는 경우",
+     "status": "exact",
+     "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)",
+     "title": "제4조  보험금 지급에 관한 세부규정",
+     "pages": [
+      41,
+      42,
+      43,
+      44,
+      45
+     ],
+     "text": ""
+    }
+   ],
+   "cite_valid": 1.0,
+   "base_hit": true,
+   "retr_hit": false,
+   "cite_hit": false
+  },
+  {
+   "dialog": "S10_표준하체_생략",
+   "turn": 0,
+   "user": "표준하체인수특약이 붙으면 뭐가 달라지는 거예요?",
+   "gold": null,
+   "sec": 26.4,
+   "error": "응답 실패(error_max_structured_output_retries): None",
+   "tool_calls": [
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "표준하체인수특약이 적용되면 보장이나 보험료 등 무엇이 달라지는지",
+      "section": "표준하체인수특약"
+     },
+     "result_ids": [
+      "c00893",
+      "c00877",
+      "c00891",
+      "c00872",
+      "c00896"
+     ]
+    },
+    {
+     "name": "read_clause",
+     "input": {
+      "chunk_id": "c00877"
+     },
+     "result_ids": [
+      "c00877"
+     ]
+    }
+   ],
+   "usage": {
+    "input_tokens": 12,
+    "output_tokens": 4792,
+    "cache_read_input_tokens": 44310,
+    "cache_creation_input_tokens": 8183,
+    "answer_cache_hit": false
+   }
+  },
+  {
+   "dialog": "S10_표준하체_생략",
+   "turn": 1,
+   "user": "그게 붙은 계약은 나중에 못 바꾸는 내용도 있어요?",
+   "gold": "q073",
+   "sec": 9.0,
+   "error": null,
+   "tool_calls": [
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "계약 체결 후 변경할 수 없는 내용이나 변경 제한 사항"
+     },
+     "result_ids": [
+      "c00891",
+      "c00187",
+      "c00215",
+      "c00218",
+      "c00682"
+     ]
+    }
+   ],
+   "usage": {
+    "input_tokens": 4,
+    "output_tokens": 1319,
+    "cache_read_input_tokens": 7690,
+    "cache_creation_input_tokens": 3717,
+    "answer_cache_hit": false
+   },
+   "answer": "\"그게\"가 어떤 특약을 가리키는지 제가 정확히 알 수 없어 확인이 필요합니다. 다만 약관에서 특약이 붙은 계약의 변경 제한을 찾아보니, '표준하체인수특약'이 부가된 경우에는 보험종목, 보험기간 또는 보험료 납입기간, 감액완납보험·연장정기보험으로의 변경을 할 수 없다고 되어 있습니다[1]. 반면 주계약은 회사의 승낙을 얻어 보험료 납입방법, 보험가입금액, 계약자 등을 변경할 수 있다고 정하고 있습니다[2]. 어떤 특약을 말씀하시는지 알려주시면 그 특약의 변경 조건을 확인해 드리겠습니다. 실제 변경 가능 여부는 회사 심사에 따라 달라질 수 있습니다.",
+   "answer_type": "clarify",
+   "citations": [
+    {
+     "chunk_id": "c00891",
+     "quote": "이 특약이 부가된 경우에는 다음에 정한 “해당계약”의 계약내용을 변경할 수 없습니다. 1. 보험종목의 변경 2. 보험기간 또는 보험료 납입기간의 변경",
+     "status": "exact",
+     "section": "표준하체인수특약",
+     "title": "제6조  특약내용의 변경 등",
+     "pages": [
+      227
+     ],
+     "text": ""
+    },
+    {
+     "chunk_id": "c00215",
+     "quote": "계약자는 회사의 승낙을 얻어 다음의 사항을 변경할 수 있습니다. 이 경우 승낙을 서면으로 알리거나 보험증권의 뒷면에 기재하여 드립니다.",
+     "status": "exact",
+     "section": "주계약(ThePride신한우리아이치아보험PlusⅢ)",
+     "title": "제20조 계약내용의 변경 등",
+     "pages": [
+      60,
+      61
+     ],
+     "text": ""
+    }
+   ],
+   "cite_valid": 1.0,
+   "base_hit": false,
+   "retr_hit": true,
+   "cite_hit": true
+  },
+  {
+   "dialog": "S10_표준하체_생략",
+   "turn": 2,
+   "user": "초기 기간에 병으로 보험금 받을 일이 생기면 원래랑 어떻게 다르게 줘요?",
+   "gold": "q054",
+   "sec": 33.7,
+   "error": "응답 실패(error_max_structured_output_retries): None",
+   "tool_calls": [
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "계약 초기 일정 기간 내 질병으로 보험금 지급 시 감액 또는 지급 제한 규정",
+      "section": "자동"
+     },
+     "result_ids": [
+      "c00057",
+      "c00155",
+      "c01347",
+      "c00158",
+      "c00130"
+     ]
+    },
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "보장개시일 이후 일정 기간 내 질병 진단 시 보험금 지급하지 않는 면책기간",
+      "section": "주계약(ThePride신한우리아이치아보험PlusIII)"
+     },
+     "result_ids": []
+    },
+    {
+     "name": "search_policy",
+     "input": {
+      "query": "치아 질병으로 치료 시 최초계약일부터 1년 미만 보험금 삭감 지급 기준표 부표1",
+      "section": "자동"
+     },
+     "result_ids": [
+      "c01365",
+      "c00155",
+      "c00158",
+      "c00286",
+      "c00284"
+     ]
+    }
+   ],
+   "usage": {
+    "input_tokens": 12,
+    "output_tokens": 6368,
+    "cache_read_input_tokens": 58718,
+    "cache_creation_input_tokens": 13483,
+    "answer_cache_hit": false
+   },
+   "base_hit": false,
+   "retr_hit": false,
+   "cite_hit": false
+  }
+ ]
+}

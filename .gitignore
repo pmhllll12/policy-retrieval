@@ -12,3 +12,7 @@ debug_top*.json
 disagree_pick.json
 pages_raw.txt
 submission_v*.json
+
+# exp/ 실험 중간 산출물 (exp/*.py 로 다시 만들 수 있음)
+exp/*.json
+exp/b.txt
