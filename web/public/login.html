@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>로그인 · 서비스 이름</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="login">
+    <section class="brand" aria-hidden="true">
+      <div class="logo"><i></i>서비스 이름</div>
+      <h1>업무와 일정을 한곳에서,<br>Agent가 함께 관리합니다</h1>
+      <p>메뉴에서 업무를 고르고, 가운데에서 일하고,<br>오른쪽 Agent에게 무엇이든 물어보세요.</p>
+      <div class="preview"><div class="bar"></div><div class="menu"></div><div class="work"></div><div class="chat"></div></div>
+      <div class="copy">© 서비스 이름</div>
+    </section>
+
+    <section class="form-side">
+      <form class="card" id="loginForm" novalidate>
+        <h2>로그인</h2>
+        <p class="sub">계정 정보를 입력해 주세요.</p>
+
+        <div class="alert" id="alert" role="alert"></div>
+
+        <div class="field" id="emailField">
+          <label for="email">이메일</label>
+          <div class="input">
+            <input id="email" name="email" type="email" placeholder="name@example.com" autocomplete="username" autofocus required>
+          </div>
+          <div class="hint">이메일 형식을 확인해 주세요.</div>
+        </div>
+
+        <div class="field" id="passwordField">
+          <label for="password">비밀번호</label>
+          <div class="input has-toggle">
+            <input id="password" name="password" type="password" placeholder="비밀번호를 입력하세요" autocomplete="current-password" required>
+            <button type="button" class="toggle" id="toggle" aria-label="비밀번호 보기" aria-pressed="false">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>
+                <line id="slash" x1="3" y1="3" x2="21" y2="21" style="display:none"/>
+              </svg>
+            </button>
+          </div>
+          <div class="hint">비밀번호를 입력해 주세요.</div>
+        </div>
+
+        <div class="row">
+          <label class="check"><input type="checkbox" id="remember" checked> 로그인 상태 유지</label>
+          <a href="#" data-soon="비밀번호 찾기">비밀번호 찾기</a>
+        </div>
+
+        <button class="btn btn-primary" id="submit" type="submit">
+          <span class="spinner" aria-hidden="true"></span><span class="label">로그인</span>
+        </button>
+
+        <div class="divider">또는</div>
+
+        <button class="btn btn-outline" type="button" data-soon="회사 계정(SSO) 로그인">
+          <span class="mark">S</span>회사 계정(SSO)으로 로그인
+        </button>
+
+        <p class="signup">아직 계정이 없으신가요? <a href="#" data-soon="회원가입">회원가입</a></p>
+      </form>
+      <div class="legal"><a href="#">이용약관</a> · <a href="#">개인정보처리방침</a> · <a href="#">고객센터</a></div>
+    </section>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+
+  <script>
+    const $ = (id) => document.getElementById(id);
+    const form = $("loginForm"), email = $("email"), pw = $("password"), btn = $("submit"), alertBox = $("alert");
+    const EMAIL_RE = /^[^@\s]+@[^@\s]+\.[^@\s]+$/;
+
+    function setInvalid(field, on, msg) {
+      field.classList.toggle("invalid", on);
+      if (msg) field.querySelector(".hint").textContent = msg;
+      field.querySelector("input").setAttribute("aria-invalid", on ? "true" : "false");
+    }
+    function showAlert(msg) { alertBox.textContent = msg; alertBox.classList.toggle("show", !!msg); }
+    function toast(msg) {
+      const t = $("toast"); t.textContent = msg; t.classList.add("show");
+      clearTimeout(toast.timer); toast.timer = setTimeout(() => t.classList.remove("show"), 2200);
+    }
+    function loading(on) {
+      btn.disabled = on; btn.classList.toggle("loading", on);
+      btn.querySelector(".label").textContent = on ? "로그인 중…" : "로그인";
+    }
+
+    // 입력하면 오류 표시 지우기
+    email.addEventListener("input", () => { setInvalid($("emailField"), false); showAlert(""); });
+    pw.addEventListener("input", () => { setInvalid($("passwordField"), false); showAlert(""); });
+
+    // 비밀번호 보기/숨기기
+    $("toggle").addEventListener("click", (e) => {
+      const show = pw.type === "password";
+      pw.type = show ? "text" : "password";
+      e.currentTarget.setAttribute("aria-pressed", show);
+      e.currentTarget.setAttribute("aria-label", show ? "비밀번호 숨기기" : "비밀번호 보기");
+      $("slash").style.display = show ? "" : "none";
+      pw.focus();
+    });
+
+    // 아직 없는 기능
+    document.querySelectorAll("[data-soon]").forEach((el) =>
+      el.addEventListener("click", (e) => { e.preventDefault(); toast(`${el.dataset.soon} 기능은 준비 중입니다.`); }));
+
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      showAlert("");
+      const v = { email: email.value.trim(), password: pw.value };
+      let ok = true;
+      if (!EMAIL_RE.test(v.email)) { setInvalid($("emailField"), true, v.email ? "이메일 형식을 확인해 주세요." : "이메일을 입력해 주세요."); ok = false; }
+      if (!v.password) { setInvalid($("passwordField"), true); ok = false; }
+      if (!ok) { (form.querySelector(".invalid input")).focus(); return; }
+
+      loading(true);
+      try {
+        const res = await fetch("/api/login", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ ...v, remember: $("remember").checked }),
+        });
+        const data = await res.json().catch(() => ({}));
+        if (res.ok) { location.href = data.redirect || "/app"; return; }
+        if (data.field) setInvalid($(data.field + "Field"), true, data.error);
+        else showAlert(data.error || "로그인하지 못했습니다. 잠시 후 다시 시도해 주세요.");
+        pw.select();
+      } catch {
+        showAlert("서버에 연결할 수 없습니다. 서버가 켜져 있는지 확인해 주세요.");
+      }
+      loading(false);
+    });
+  </script>
+</body>
+</html>

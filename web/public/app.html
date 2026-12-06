@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>대시보드 · 서비스 이름</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="app">
+    <header>
+      <div class="logo"><i></i>서비스 이름</div>
+      <input class="search" type="search" placeholder="🔍  검색어를 입력하세요" aria-label="검색">
+      <div class="user">
+        <span id="userName">…</span>
+        <div class="avatar" id="avatar">나</div>
+        <button class="logout" id="logout">로그아웃</button>
+      </div>
+    </header>
+
+    <nav aria-label="메뉴">
+      <div class="group">메뉴</div>
+      <a href="#" class="on">대시보드</a>
+      <a href="#">업무 목록</a>
+      <a href="#">문서 관리</a>
+      <a href="#">보고서</a>
+      <a href="#">일정</a>
+      <hr>
+      <div class="group">관리</div>
+      <a href="#">사용자</a>
+      <a href="#">설정</a>
+    </nav>
+
+    <main>
+      <h1>업무 영역</h1>
+      <div class="crumb">홈 › 대시보드</div>
+      <div class="panel">
+        <p id="welcome">로그인되었습니다.</p>
+      </div>
+    </main>
+
+    <aside aria-label="Agent 채팅">
+      <div class="chat-head"><span class="ai">AI</span>Agent 채팅</div>
+      <div class="chat-log" id="log">
+        <div class="msg bot">안녕하세요! 무엇을 도와드릴까요?</div>
+      </div>
+      <form class="chat-form" id="chat">
+        <input id="chatInput" placeholder="메시지를 입력하세요…" aria-label="메시지" autocomplete="off">
+        <button aria-label="보내기">↑</button>
+      </form>
+    </aside>
+  </div>
+
+  <script>
+    const $ = (id) => document.getElementById(id);
+
+    fetch("/api/me").then(async (r) => {
+      if (r.status === 401) return (location.href = "/login");
+      const me = await r.json();
+      $("userName").textContent = me.name;
+      $("avatar").textContent = me.name.slice(0, 1);
+      $("welcome").textContent = `${me.name}님(${me.email}), 로그인되었습니다. 여기가 업무 영역입니다.`;
+    });
+
+    $("logout").addEventListener("click", async () => {
+      await fetch("/api/logout", { method: "POST" });
+      location.href = "/login";
+    });
+
+    // 채팅 영역 자리 표시 (Agent 연결 전)
+    $("chat").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const text = $("chatInput").value.trim();
+      if (!text) return;
+      const add = (cls, t) => { const d = document.createElement("div"); d.className = "msg " + cls; d.textContent = t; $("log").append(d); d.scrollIntoView(); };
+      add("me", text);
+      add("bot", "Agent는 아직 연결되지 않았습니다.");
+      $("chatInput").value = "";
+    });
+  </script>
+</body>
+</html>
