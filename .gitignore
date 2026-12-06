@@ -16,3 +16,7 @@ submission_v*.json
 # exp/ 실험 중간 산출물 (exp/*.py 로 다시 만들 수 있음)
 exp/*.json
 exp/b.txt
+
+# design/ 레이아웃 그림 (render_layout.py 가 개인 일정으로 만듦 — 공개 저장소라 올리지 않음)
+design/web_ui_layout.svg
+design/web_ui_layout.png
