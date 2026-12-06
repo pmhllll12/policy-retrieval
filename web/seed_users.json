@@ -1,0 +1,8 @@
+[
+  {
+    "email": "demo@example.com",
+    "name": "데모 사용자",
+    "password": "demo-pass-2026",
+    "_note": "로컬 시험용 데모 계정입니다. 실제 비밀번호로 쓰지 마세요. users.json 이 없을 때만 이 내용으로 계정을 만듭니다."
+  }
+]

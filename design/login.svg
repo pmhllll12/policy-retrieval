@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMin meet" font-family="'Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <defs>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1F2A44"/>
+      <stop offset="1" stop-color="#2D3F6B"/>
+    </linearGradient>
+    <clipPath id="left"><rect width="640" height="900"/></clipPath>
+  </defs>
+  <rect width="1440" height="900" fill="#F4F6FA"/>
+
+  <!-- ===== 왼쪽: 서비스 소개 (폭 640) ===== -->
+  <rect x="0" y="0" width="640" height="900" fill="url(#brand)"/>
+  <g clip-path="url(#left)">
+    <circle cx="600" cy="120" r="180" fill="#4C8DFF" opacity="0.08"/>
+    <circle cx="80" cy="820" r="220" fill="#7B5CFF" opacity="0.10"/>
+  </g>
+
+  <rect x="80" y="80" width="40" height="40" rx="10" fill="#4C8DFF"/>
+  <text x="136" y="108" font-size="22" font-weight="700" fill="#FFFFFF">서비스 이름</text>
+
+  <text x="80" y="250" font-size="36" font-weight="700" fill="#FFFFFF">업무와 일정을 한곳에서,</text>
+  <text x="80" y="300" font-size="36" font-weight="700" fill="#FFFFFF">Agent가 함께 관리합니다</text>
+  <text x="80" y="348" font-size="16" fill="#AEB9D3">메뉴에서 업무를 고르고, 가운데에서 일하고,</text>
+  <text x="80" y="374" font-size="16" fill="#AEB9D3">오른쪽 Agent에게 무엇이든 물어보세요.</text>
+
+  <!-- 메인 화면 미리보기 (헤더 / 메뉴 / 업무 / 채팅) -->
+  <g transform="translate(80 440)">
+    <rect width="480" height="300" rx="14" fill="#FFFFFF" opacity="0.97"/>
+    <rect width="480" height="30" rx="14" fill="#2E3B5C"/>
+    <rect y="16" width="480" height="14" fill="#2E3B5C"/>
+    <rect x="12" y="9" width="12" height="12" rx="3" fill="#4C8DFF"/>
+    <rect x="160" y="9" width="160" height="12" rx="6" fill="#4A5A80"/>
+    <rect x="0" y="30" width="80" height="270" fill="#F7F8FB"/>
+    <rect x="10" y="46" width="60" height="12" rx="4" fill="#DCE7FF"/>
+    <rect x="10" y="68" width="50" height="8" rx="4" fill="#DDE2EB"/>
+    <rect x="10" y="86" width="56" height="8" rx="4" fill="#DDE2EB"/>
+    <rect x="10" y="104" width="44" height="8" rx="4" fill="#DDE2EB"/>
+    <rect x="96" y="46" width="80" height="34" rx="6" fill="#F4F6FA"/>
+    <rect x="184" y="46" width="80" height="34" rx="6" fill="#F4F6FA"/>
+    <rect x="96" y="90" width="248" height="194" rx="6" fill="#F4F6FA"/>
+    <rect x="108" y="106" width="200" height="8" rx="4" fill="#DDE2EB"/>
+    <rect x="108" y="126" width="160" height="8" rx="4" fill="#DDE2EB"/>
+    <rect x="108" y="146" width="180" height="8" rx="4" fill="#DDE2EB"/>
+    <rect x="360" y="30" width="120" height="270" fill="#FBFAFF"/>
+    <rect x="370" y="46" width="90" height="26" rx="8" fill="#F1EDFF"/>
+    <rect x="390" y="82" width="80" height="20" rx="8" fill="#4C8DFF"/>
+    <rect x="370" y="112" width="96" height="36" rx="8" fill="#F1EDFF"/>
+    <rect x="370" y="258" width="100" height="28" rx="8" fill="#F4F6FA" stroke="#E1E5EE"/>
+  </g>
+  <text x="80" y="840" font-size="13" fill="#7F8CAB">© 서비스 이름</text>
+
+  <!-- ===== 오른쪽: 로그인 카드 ===== -->
+  <rect x="800" y="130" width="480" height="640" rx="20" fill="#FFFFFF" stroke="#E1E5EE"/>
+
+  <text x="848" y="200" font-size="28" font-weight="700" fill="#1F2A44">로그인</text>
+  <text x="848" y="230" font-size="14" fill="#8A94A8">계정 정보를 입력해 주세요.</text>
+
+  <!-- 이메일 -->
+  <text x="848" y="282" font-size="13" font-weight="700" fill="#3A4256">이메일</text>
+  <rect x="848" y="294" width="384" height="48" rx="10" fill="#FFFFFF" stroke="#4C8DFF" stroke-width="2"/>
+  <text x="866" y="324" font-size="14" fill="#A0A8B8">name@example.com</text>
+
+  <!-- 비밀번호 -->
+  <text x="848" y="374" font-size="13" font-weight="700" fill="#3A4256">비밀번호</text>
+  <rect x="848" y="386" width="384" height="48" rx="10" fill="#FFFFFF" stroke="#D5DAE5"/>
+  <text x="866" y="416" font-size="14" fill="#A0A8B8">비밀번호를 입력하세요</text>
+  <!-- 보기 아이콘 -->
+  <ellipse cx="1206" cy="410" rx="10" ry="6" fill="none" stroke="#8A94A8" stroke-width="1.6"/>
+  <circle cx="1206" cy="410" r="2.5" fill="#8A94A8"/>
+
+  <!-- 로그인 유지 / 비밀번호 찾기 -->
+  <rect x="848" y="456" width="18" height="18" rx="4" fill="#4C8DFF"/>
+  <path d="M852 465 l4 4 l7 -8" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="876" y="470" font-size="13" fill="#3A4256">로그인 상태 유지</text>
+  <text x="1232" y="470" font-size="13" fill="#4C8DFF" text-anchor="end">비밀번호 찾기</text>
+
+  <!-- 로그인 버튼 -->
+  <rect x="848" y="500" width="384" height="52" rx="10" fill="#4C8DFF"/>
+  <text x="1040" y="532" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">로그인</text>
+
+  <!-- 구분선 -->
+  <line x1="848" y1="592" x2="1004" y2="592" stroke="#E1E5EE"/>
+  <text x="1040" y="597" font-size="12" fill="#A0A8B8" text-anchor="middle">또는</text>
+  <line x1="1076" y1="592" x2="1232" y2="592" stroke="#E1E5EE"/>
+
+  <!-- SSO -->
+  <rect x="848" y="620" width="384" height="48" rx="10" fill="#FFFFFF" stroke="#D5DAE5"/>
+  <rect x="932" y="634" width="20" height="20" rx="5" fill="#1F2A44"/>
+  <text x="942" y="649" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">S</text>
+  <text x="964" y="649" font-size="14" font-weight="700" fill="#3A4256">회사 계정(SSO)으로 로그인</text>
+
+  <!-- 회원가입 -->
+  <text x="1040" y="722" font-size="13" fill="#8A94A8" text-anchor="middle">아직 계정이 없으신가요?  <tspan fill="#4C8DFF" font-weight="700">회원가입</tspan></text>
+
+  <text x="1040" y="840" font-size="12" fill="#A0A8B8" text-anchor="middle">이용약관 · 개인정보처리방침 · 고객센터</text>
+</svg>
